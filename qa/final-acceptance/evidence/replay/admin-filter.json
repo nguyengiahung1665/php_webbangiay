@@ -1,0 +1,26 @@
+[
+  {
+    "id": "TC_AP_001",
+    "viewport": "1440x900",
+    "steps": "Enter search into real form; click Search; select category with onchange submit; inspect query and every result row",
+    "observed": "{\"query\":\"?search=QA+shoe&category_id=1\",\"category\":\"QA category 1\",\"rows\":1,\"all_rows_match\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:57:24.480380+00:00"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "390x844",
+    "steps": "Enter search into real form; click Search; select category with onchange submit; inspect query and every result row",
+    "observed": "{\"query\":\"?search=QA+shoe&category_id=1\",\"category\":\"QA category 1\",\"rows\":1,\"all_rows_match\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:57:24.480380+00:00"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "320x568",
+    "steps": "Enter search into real form; click Search; select category with onchange submit; inspect query and every result row",
+    "observed": "{\"query\":\"?search=QA+shoe&category_id=1\",\"category\":\"QA category 1\",\"rows\":1,\"all_rows_match\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:57:24.480380+00:00"
+  }
+]

@@ -1,0 +1,49 @@
+﻿BÁO CÁO KIỂM THỬ SNEAKERSHOP BẰNG TESTSPRITE CLI
+Ngày 26/11/2026, múi giờ UTC+7
+Địa chỉ tiền kiểm http://127.0.0.1:8000
+
+KẾT QUẢ TIỀN KIỂM
+
+- Đạt — Cài đặt TestSprite CLI. testsprite.cmd --version trả 0.18.0, mã thoát 0.
+- Bị chặn — Xác minh đăng nhập TestSprite. auth status và project list trả EPERM khi đọc C:\Users\ADMIN\.testsprite\credentials. doctor ghi nhận không có API key đọc được để kiểm tra kết nối hoặc quyền mở tunnel.
+- Đạt — Truy cập website. Ban đầu cổng 8000 chưa có máy chủ. Sau khi khởi động với cấu hình QA, GET / và GET /up trả HTTP 200. Tiêu đề trang chủ là “Giày thể thao chính hãng — SneakerShop”.
+- Đạt — Tách biệt cơ sở dữ liệu. Laravel kết nối tới schema sneakershop_upgrade_http trên 127.0.0.1:3307. Truy vấn SELECT DATABASE(), @@port, @@datadir xác nhận thư mục dữ liệu qa/mysql-data.
+
+Máy chủ QA được khởi động riêng ở cổng 8000. Cấu hình QA dùng mail driver array, broadcasting và Gemini đặt null. Mọi truy cập ứng dụng trong lượt này dùng MySQL QA. Không sửa mã nguồn, không ghi vào cơ sở dữ liệu chính và không thực hiện giao dịch ngân hàng.
+
+TRẠNG THÁI TESTCASE
+
+Các mã bên dưới dùng để theo dõi phạm vi trong báo cáo. Xác thực CLI bị chặn trước khi lấy danh sách dự án, tạo testcase trên TestSprite và mở tunnel. HTTP 200 là bằng chứng tiền kiểm môi trường. Tổng cộng có 0 Đạt, 0 Không đạt, 1 Bị chặn và 22 Chưa chạy.
+
+Mã     | Vai trò        | Chức năng và kết quả cần quan sát                                           | Trạng thái
+-------|----------------|-----------------------------------------------------------------------------|--------------
+G01    | Guest          | Trang chủ mở được, ảnh sản phẩm hiển thị, “Mua sắm ngay” mở danh mục         | Bị chặn
+G02    | Guest          | Giao diện desktop và mobile, menu hoạt động, không tràn ngang                | Chưa chạy
+G03    | Guest          | Đăng ký hợp lệ tạo tài khoản và vào được cửa hàng                            | Chưa chạy
+G04    | Guest          | Đăng ký trùng email hoặc sai dữ liệu hiển thị lỗi tại trường liên quan       | Chưa chạy
+G05    | Guest          | Tìm theo tên cho kết quả liên quan và hiển thị trạng thái không có kết quả   | Chưa chạy
+G06    | Guest          | Tìm bằng ảnh hiển thị kết quả tương tự với ảnh sản phẩm QA đã biết            | Chưa chạy
+G07    | Guest          | Lọc danh mục, thương hiệu, size và giá thu hẹp danh sách đúng                 | Chưa chạy
+G08    | Guest          | Chi tiết sản phẩm hiển thị ảnh, giá, màu, size và trạng thái tồn kho          | Chưa chạy
+G09    | Guest          | Mở giỏ hàng khi chưa đăng nhập chuyển đến trang đăng nhập                    | Chưa chạy
+G10    | Guest          | Chatbot trả lời câu hỏi hỗ trợ hoặc gợi ý sản phẩm có trong danh mục         | Chưa chạy
+C01    | Customer       | Sai mật khẩu hiển thị lỗi, mật khẩu hợp lệ vào được tài khoản                | Chưa chạy
+C02    | Customer       | Đăng xuất kết thúc phiên đăng nhập                                           | Chưa chạy
+C03    | Customer       | Thêm đúng biến thể vào giỏ, thay đổi số lượng và xóa cập nhật tổng tiền       | Chưa chạy
+C04    | Customer       | Đặt COD tạo mã đơn và hiển thị đơn trong lịch sử                             | Chưa chạy
+C05    | Customer       | Đặt chuyển khoản hiển thị hướng dẫn, số tiền, nội dung và QR QA              | Chưa chạy
+C06    | Customer       | Báo đã chuyển khoản đưa thanh toán sang trạng thái chờ xác minh              | Chưa chạy
+C07    | Customer       | Lịch sử, chi tiết, trạng thái đơn và thao tác hủy đơn hợp lệ                 | Chưa chạy
+C08    | Customer VIP   | Hồ sơ hiện hạng VIP và checkout áp dụng quyền lợi theo hạng QA                | Chưa chạy
+A01    | Admin/Customer | Admin vào được dashboard, Customer bị từ chối khi mở trang quản trị         | Chưa chạy
+A02    | Admin          | Tạo, sửa và xóa sản phẩm QA mới, đối chiếu với danh mục công khai             | Chưa chạy
+A03    | Admin          | Quản lý danh mục, thương hiệu và danh sách khách hàng QA                     | Chưa chạy
+A04    | Admin          | Cập nhật trạng thái đơn COD, Customer thấy trạng thái mới                    | Chưa chạy
+A05    | Admin          | Xác minh chuyển khoản mô phỏng, Customer thấy trạng thái đã thanh toán       | Chưa chạy
+
+BẰNG CHỨNG
+
+- testsprite-cli-preflight.json lưu lệnh, mã thoát và chẩn đoán của CLI.
+- http-preflight.json lưu thời điểm, URL, mã HTTP, tiêu đề và độ dài phản hồi.
+- mysql-qa.json lưu tên schema, cổng và thư mục dữ liệu từ kết nối Laravel.
+- Phiên này chưa có Run ID, Result ID, dashboard, ảnh chụp hay video TestSprite vì chưa có lượt chạy được gửi đi.

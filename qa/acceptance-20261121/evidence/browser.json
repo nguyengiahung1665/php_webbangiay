@@ -1,0 +1,419 @@
+[
+  {
+    "id": "LAYOUT /admin",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/tao",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/1/sua",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc/tao",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu/tao",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/don-hang",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "1440x900",
+    "steps": "Verify Chart instance and drawn canvas pixels",
+    "actual": "page.waitForFunction: Timeout 8000ms exceeded.",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "1440x900",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": "locator.innerText: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').first()\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "1440x900",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": "locator.innerText: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').first()\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "1440x900",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": "locator.innerText: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').first()\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AC_001",
+    "viewport": "1440x900",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": "locator.innerText: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').first()\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/tao",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/1/sua",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc/tao",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu/tao",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/don-hang",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "390x844",
+    "steps": "Verify Chart instance and drawn canvas pixels",
+    "actual": {
+      "width": 248,
+      "height": 200,
+      "nonblank": true,
+      "points": 7
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "390x844",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "1\t\n\tQA shoe 01\tQA category 1\tQA brand 1\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "after": "11\t\n\tQA shoe 11\tQA category 11\tQA brand 11\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "390x844",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "QAREV-web-5bcdca95\tQA Review\tqa-review-web-5bcdca95@qa.example\t0900000001\t600,000₫\tHoàn thành\t21/11/2026 00:58\tChi tiết",
+      "after": "QA-SEED-11\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t21/11/2026 00:53\tChi tiết",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "390x844",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "1\tQA brand 1\tqa-brand-1\t11\tHiện\tSửa Xóa",
+      "after": "11\tQA brand 11\tqa-brand-11\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AC_001",
+    "viewport": "390x844",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "1\tQA category 1\tqa-category-1\t11\tHiện\tSửa Xóa",
+      "after": "11\tQA category 11\tqa-category-11\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/tao",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/1/sua",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc/tao",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu/tao",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/don-hang",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "320x568",
+    "steps": "Verify Chart instance and drawn canvas pixels",
+    "actual": {
+      "width": 178,
+      "height": 201,
+      "nonblank": true,
+      "points": 7
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "320x568",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "1\t\n\tQA shoe 01\tQA category 1\tQA brand 1\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "after": "11\t\n\tQA shoe 11\tQA category 11\tQA brand 11\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "320x568",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "QAREV-web-5bcdca95\tQA Review\tqa-review-web-5bcdca95@qa.example\t0900000001\t600,000₫\tHoàn thành\t21/11/2026 00:58\tChi tiết",
+      "after": "QA-SEED-11\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t21/11/2026 00:53\tChi tiết",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "320x568",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "1\tQA brand 1\tqa-brand-1\t11\tHiện\tSửa Xóa",
+      "after": "11\tQA brand 11\tqa-brand-11\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AC_001",
+    "viewport": "320x568",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "1\tQA category 1\tqa-category-1\t11\tHiện\tSửa Xóa",
+      "after": "11\tQA category 11\tqa-category-11\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "TC_AP_012",
+    "viewport": "1440x900",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AC_007",
+    "viewport": "1440x900",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AB_007",
+    "viewport": "1440x900",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AP_012",
+    "viewport": "1440x900",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AP_012",
+    "viewport": "390x844",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AC_007",
+    "viewport": "390x844",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AB_007",
+    "viewport": "390x844",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AP_012",
+    "viewport": "390x844",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AP_012",
+    "viewport": "320x568",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AC_007",
+    "viewport": "320x568",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AB_007",
+    "viewport": "320x568",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AP_012",
+    "viewport": "320x568",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  }
+]

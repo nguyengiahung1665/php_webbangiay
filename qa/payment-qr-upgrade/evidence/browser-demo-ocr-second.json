@@ -1,0 +1,7 @@
+[
+  {
+    "name": "Demo OCR wrong amount",
+    "result": "failed",
+    "message": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.transfer-notice').filter({ hasText: /Số tiền trong ảnh không khớp/ }) to be visible\u001b[22m\n"
+  }
+]

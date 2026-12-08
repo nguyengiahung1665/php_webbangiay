@@ -1,0 +1,200 @@
+[
+  {
+    "id": "TC_DASH_002 TC_DASH_003",
+    "steps": "Đối chiếu KPI/biểu đồ 7 ngày và 5 đơn mới với truy vấn MySQL, bấm mở đơn gần đây",
+    "actual": "Expected values to be strictly deep-equal:",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AO_002",
+    "steps": "Đọc chi tiết đơn pending và bấm mở form đổi trạng thái, rồi đóng không lưu",
+    "actual": "The expression evaluated to a falsy value:",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_RT_001",
+    "viewport": "1440x900",
+    "steps": "Mở và đóng chuông thông báo, đo hộp hiển thị trong viewport",
+    "actual": {
+      "panelWidth": 390,
+      "viewport": 1440,
+      "closed": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AU_001 TC_AU_002",
+    "viewport": "1440x900",
+    "steps": "Kiểm cột và vai trò của bảng người dùng, bấm trang 2, so ID và đối chiếu user mới nhất với DB",
+    "actual": {
+      "heads": [
+        "ID",
+        "TÊN",
+        "EMAIL",
+        "SĐT",
+        "ĐỊA CHỈ",
+        "ADMIN",
+        "NGÀY TẠO",
+        "TRẠNG THÁI",
+        "SỐ ĐƠN",
+        "TỔNG HOÀN THÀNH"
+      ],
+      "pageOne": [
+        "29",
+        "28",
+        "26",
+        "27",
+        "25",
+        "24",
+        "23",
+        "22",
+        "21",
+        "18",
+        "19",
+        "20",
+        "14",
+        "15",
+        "16"
+      ],
+      "pageTwo": [
+        "17",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "4",
+        "5",
+        "6",
+        "7",
+        "1",
+        "2",
+        "3"
+      ],
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_ORD_001 AUDIT_ORDER_HISTORY",
+    "viewport": "1440x900",
+    "steps": "Mở lịch sử khách và chi tiết đơn có SKU đã đổi và sản phẩm đã xóa mềm. Đối chiếu snapshot MySQL và API",
+    "actual": {
+      "sql": {
+        "code": "DH20261122NGREWA5M",
+        "status": "pending",
+        "total": 529999,
+        "sku": "UI-SKU-1440-1795337858548",
+        "size": "42",
+        "color": "Black",
+        "name": "UI Shoe 1440-1795337858548",
+        "price": 499999,
+        "quantity": 1,
+        "productIsDeleted": true
+      },
+      "apiHttp": 200,
+      "uiItem": "UI Shoe 1440-1795337858548\nSize 42 - Black · SL 1\n499,999₫",
+      "orderID": 46,
+      "width": 1440,
+      "fromList": false
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_ORD_003",
+    "viewport": "1440x900",
+    "steps": "Bấm trang 2 lịch sử khách A, so mã hiển thị giữa 2 trang với truy vấn sở hữu DB",
+    "actual": {
+      "pageOne": 10,
+      "pageTwo": 10,
+      "owned": 34,
+      "overlap": 0
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_002",
+    "steps": "Đọc chi tiết đơn pending và bấm mở form đổi trạng thái, rồi đóng không lưu",
+    "actual": "The expression evaluated to a falsy value:",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_RT_001",
+    "viewport": "390x844",
+    "steps": "Mở và đóng chuông thông báo, đo hộp hiển thị trong viewport",
+    "actual": {
+      "panelWidth": 350,
+      "viewport": 390,
+      "closed": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_ORD_001 AUDIT_ORDER_HISTORY",
+    "viewport": "390x844",
+    "steps": "Mở lịch sử khách và chi tiết đơn có SKU đã đổi và sản phẩm đã xóa mềm. Đối chiếu snapshot MySQL và API",
+    "actual": {
+      "sql": {
+        "code": "DH20261122NGREWA5M",
+        "status": "pending",
+        "total": 529999,
+        "sku": "UI-SKU-1440-1795337858548",
+        "size": "42",
+        "color": "Black",
+        "name": "UI Shoe 1440-1795337858548",
+        "price": 499999,
+        "quantity": 1,
+        "productIsDeleted": true
+      },
+      "apiHttp": 200,
+      "uiItem": "UI Shoe 1440-1795337858548\nSize 42 - Black · SL 1\n499,999₫",
+      "orderID": 46,
+      "width": 415,
+      "fromList": false
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_002",
+    "steps": "Đọc chi tiết đơn pending và bấm mở form đổi trạng thái, rồi đóng không lưu",
+    "actual": "The expression evaluated to a falsy value:",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_RT_001",
+    "viewport": "320x568",
+    "steps": "Mở và đóng chuông thông báo, đo hộp hiển thị trong viewport",
+    "actual": {
+      "panelWidth": 280,
+      "viewport": 320,
+      "closed": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_ORD_001 AUDIT_ORDER_HISTORY",
+    "viewport": "320x568",
+    "steps": "Mở lịch sử khách và chi tiết đơn có SKU đã đổi và sản phẩm đã xóa mềm. Đối chiếu snapshot MySQL và API",
+    "actual": {
+      "sql": {
+        "code": "DH20261122NGREWA5M",
+        "status": "pending",
+        "total": 529999,
+        "sku": "UI-SKU-1440-1795337858548",
+        "size": "42",
+        "color": "Black",
+        "name": "UI Shoe 1440-1795337858548",
+        "price": 499999,
+        "quantity": 1,
+        "productIsDeleted": true
+      },
+      "apiHttp": 200,
+      "uiItem": "UI Shoe 1440-1795337858548\nSize 42 - Black · SL 1\n499,999₫",
+      "orderID": 46,
+      "width": 415,
+      "fromList": false
+    },
+    "status": "Đạt"
+  }
+]

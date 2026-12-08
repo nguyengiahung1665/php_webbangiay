@@ -1,0 +1,427 @@
+﻿"Sheet","Dòng Excel","Mã TC","Tình huống","Ca kiểm thử","Điều kiện trước","Các bước kiểm thử","Dữ liệu kiểm thử","Kết quả mong đợi","Điều kiện sau"
+"Trang chủ","4","TC_HOME_001","Giao diện","Banner và nội dung đầu trang","Có dữ liệu mẫu, mở trang chủ.","1. Mở /
+2. Quan sát banner và nút Mua sắm ngay
+3. Bấm nút","Desktop 1440 px","Tiêu đề “BƯỚC RA. BỨT PHÁ.” và CTA đọc được; nút mở /san-pham.","Đến danh sách sản phẩm."
+"Trang chủ","5","TC_HOME_002","Giao diện","Các cụm sản phẩm","Có dữ liệu mẫu, mở trang chủ.","1. Cuộn từ đầu đến chân trang
+2. So các thẻ với chi tiết","Mới nhất, nổi bật, sale, đang được săn đón, bán chạy","Các cụm có dữ liệu hiển thị tiêu đề, thẻ, giá và ảnh hoặc ảnh dự phòng; bấm thẻ mở đúng sản phẩm.","Không đổi dữ liệu."
+"Trang chủ","6","TC_HOME_003","Điều hướng","Danh mục và thương hiệu","Có dữ liệu mẫu, mở trang chủ.","1. Bấm một danh mục ở trang chủ
+2. Quay lại và bấm một thương hiệu","Slug của danh mục và hãng đang hoạt động","Trang đích hiển thị sản phẩm tương ứng, không lẫn nhóm khác.","Bộ lọc phản ánh liên kết đã chọn."
+"Trang chủ","7","TC_HOME_004","Điều hướng","CTA Sale và bán chạy","Có dữ liệu mẫu, mở trang chủ.","1. Bấm Khám phá Sale
+2. Quay lại
+3. Bấm Xem tất cả ở Bán chạy nhất","sale=1; sort=best_selling","Sale có tiêu đề SALE, chỉ hiện sản phẩm giảm giá; liên kết bán chạy áp dụng đúng chế độ sắp xếp.","Không đổi dữ liệu."
+"Trang chủ","8","TC_HOME_005","Trạng thái rỗng","Không có sản phẩm hoạt động","Có dữ liệu mẫu, mở trang chủ. DB thử riêng","1. Mở / trên DB thử không có sản phẩm hoạt động","Ẩn toàn bộ sản phẩm","Thấy “Sản phẩm đang được cập nhật”; bố cục và điều hướng vẫn dùng được.","Khôi phục dữ liệu sau test."
+"Trang chủ","9","TC_HOME_006","Liên hệ","Đăng ký nhận tin qua email","Có dữ liệu mẫu, mở trang chủ.","1. Cuộn tới Đừng bỏ lỡ nhịp mới
+2. Bấm Đăng ký","Thiết bị có ứng dụng email mặc định","Mở liên kết mailto với người nhận và chủ đề; không kỳ vọng đăng ký vào DB.","Không gửi email thật."
+"Điều hướng và responsive","4","TC_UI_001","Giao diện","Header desktop","Mở web trên trình duyệt, đã tải CSS/JS.","1. Mở /
+2. Mở danh sách Thương hiệu
+3. Chọn hãng
+4. Bấm logo","1440 px; hãng đang hoạt động","Dropdown mở được, liên kết lọc đúng hãng, logo về trang chủ; icon và nhãn không chồng lấn.","Ở trang chủ."
+"Điều hướng và responsive","5","TC_UI_002","Giao diện","Menu mobile","Mở web trên trình duyệt, đã tải CSS/JS.","1. Đổi viewport
+2. Mở menu hamburger
+3. Đóng bằng nút đóng
+4. Mở lại và chọn mục","390 px và 320 px","Menu mở/đóng được, nút không bị che, không tràn ngang; điều hướng đúng.","Menu không che trang đích."
+"Điều hướng và responsive","6","TC_UI_003","Giao diện","Tìm kiếm mobile","Mở web trên trình duyệt, đã tải CSS/JS.","1. Bấm biểu tượng tìm kiếm
+2. Nhập từ khóa
+3. Bấm Tìm","390 px; từ khóa tên sản phẩm","Ô nhập và nút tìm nhìn thấy, trang đích giữ từ khóa và cho kết quả liên quan.","Ở danh sách đã tìm."
+"Điều hướng và responsive","7","TC_UI_004","Giao diện","Điều hướng theo phiên","Mở web trên trình duyệt, đã tải CSS/JS.","1. So header khi là khách và khi đã đăng nhập
+2. Mở menu tài khoản","Khách; khách hàng; admin","Khách truy cập đăng nhập; tài khoản đã đăng nhập thấy liên kết tài khoản/đơn hàng; mục quản trị dành cho admin.","Không đổi dữ liệu."
+"Điều hướng và responsive","8","TC_UI_005","Giao diện","Footer và hỗ trợ","Mở web trên trình duyệt, đã tải CSS/JS.","1. Cuộn tới footer
+2. Kiểm tra link Sản phẩm, Tài khoản, điện thoại và email","Desktop và mobile","Cột footer không chồng nhau; link web đi đúng màn hình; điện thoại/email là tel/mailto.","Không gọi hoặc gửi thật."
+"Điều hướng và responsive","9","TC_UI_006","Giao diện","Thông báo và điều hướng bàn phím","Mở web trên trình duyệt, đã tải CSS/JS.","1. Dùng Tab trên header và biểu mẫu
+2. Thực hiện thao tác tạo thông báo","Tab, Enter; thêm giỏ hợp lệ","Có thể nhận biết focus; nút/link dùng được; thông báo đọc được, không che nút thao tác chính.","Ghi ảnh nếu có chồng lấn."
+"Đăng nhập và đăng xuất","4","TC_LOGIN_001","Giao diện","Hiển thị form đăng nhập","Có tài khoản seed; bắt đầu ở phiên khách trừ khi nêu khác.","1. Mở /dang-nhap
+2. Quan sát nhãn, trường và liên kết
+3. Kiểm tra trên mobile","390 px và desktop","Email, mật khẩu, nút gửi, liên kết đăng ký và quên mật khẩu thấy rõ; mật khẩu mặc định được che.","Không phát sinh phiên."
+"Đăng nhập và đăng xuất","5","TC_LOGIN_002","Luồng đúng","Đăng nhập khách hàng","Có tài khoản seed; bắt đầu ở phiên khách trừ khi nêu khác.","1. Nhập email và mật khẩu
+2. Gửi","user@webanhang.com / 12345678","Đăng nhập, về trang chủ nếu không có URL đích; header chuyển sang trạng thái đã đăng nhập.","Có phiên khách hàng."
+"Đăng nhập và đăng xuất","6","TC_LOGIN_003","Luồng đúng","Đăng nhập admin và quay lại đích","Có tài khoản seed; bắt đầu ở phiên khách trừ khi nêu khác.","1. Mở /admin khi chưa đăng nhập
+2. Đăng nhập bằng admin","admin@webanhang.com / 12345678","Sau đăng nhập được đưa tới /admin đã yêu cầu; sidebar quản trị hiển thị.","Có phiên admin."
+"Đăng nhập và đăng xuất","7","TC_LOGIN_004","Dữ liệu sai","Mật khẩu không đúng","Có tài khoản seed; bắt đầu ở phiên khách trừ khi nêu khác.","1. Nhập email hợp lệ và mật khẩu sai
+2. Gửi","user@webanhang.com / sai12345","Hiện lỗi đăng nhập; không chuyển vào vùng yêu cầu xác thực; mật khẩu không hiện lại.","Chưa đăng nhập."
+"Đăng nhập và đăng xuất","8","TC_LOGIN_005","Dữ liệu sai","Email sai và trường trống","Có tài khoản seed; bắt đầu ở phiên khách trừ khi nêu khác.","1. Thử gửi với email sai định dạng
+2. Lặp lại khi bỏ trống email/mật khẩu","abc; rỗng","Có thông báo kiểm tra đầu vào của form hoặc máy chủ; không xác thực thành công.","Không phát sinh phiên."
+"Đăng nhập và đăng xuất","9","TC_LOGIN_006","Phiên","Đăng xuất và thử quay lại trang riêng","Có tài khoản seed; bắt đầu ở phiên khách trừ khi nêu khác.","1. Đăng nhập
+2. Chọn Đăng xuất
+3. Mở lại /thong-tin","Tài khoản khách hàng","Về trang chủ sau đăng xuất; truy cập trực tiếp trang riêng yêu cầu đăng nhập.","Phiên cũ không truy cập trang riêng."
+"Đăng ký","4","TC_REG_001","Giao diện","Form đăng ký trên mobile","Phiên khách; dùng email kiểm thử mới.","1. Mở form
+2. Cuộn đến nút gửi
+3. Bấm liên kết đăng nhập","390 px","Các trường và nút không bị cắt; có trường xác nhận mật khẩu; link tới /dang-nhap.","Không tạo tài khoản."
+"Đăng ký","5","TC_REG_002","Luồng đúng","Đăng ký và đăng nhập tự động","Phiên khách; dùng email kiểm thử mới.","1. Điền tên, email, mật khẩu, xác nhận
+2. Gửi","Nguyễn Test; qa.reg01@example.test; Qatest123","Về trang chủ với phiên mới; tên tài khoản xuất hiện ở khu vực tài khoản.","Tạo đúng một tài khoản."
+"Đăng ký","6","TC_REG_003","Dữ liệu sai","Email đã tồn tại","Phiên khách; dùng email kiểm thử mới.","1. Điền form với email seed
+2. Gửi","user@webanhang.com","Hiện lỗi email trùng; không tạo thêm người dùng.","Tài khoản cũ không đổi."
+"Đăng ký","7","TC_REG_004","Dữ liệu sai","Biên mật khẩu và xác nhận","Phiên khách; dùng email kiểm thử mới.","1. Gửi với mật khẩu 5 ký tự
+2. Thử 6 ký tự nhưng xác nhận khác","abc12; abc123 / abc124","Form từ chối cả hai; thông báo phù hợp với lỗi độ dài hoặc xác nhận.","Không tạo tài khoản."
+"Quên và đặt lại mật khẩu","4","TC_RESET_001","Giao diện","Màn hình yêu cầu liên kết","Có tài khoản QA và kênh mail thử/log; bật worker nếu dùng queue.","1. Từ đăng nhập bấm Quên mật khẩu
+2. Xem ô email và nút gửi","390 px","Nhãn, ô email, nút gửi và thông báo không bị cắt.","Chưa đổi mật khẩu."
+"Quên và đặt lại mật khẩu","5","TC_RESET_002","Luồng đúng","Nhận liên kết và đặt mật khẩu mới","Có tài khoản QA và kênh mail thử/log; bật worker nếu dùng queue.","1. Gửi email của tài khoản
+2. Mở link nhận được
+3. Điền mật khẩu mới và xác nhận
+4. Thử đăng nhập mới/cũ","Email QA; Qanew123","Hiện thông báo gửi link và đổi thành công; mật khẩu mới đăng nhập được, mật khẩu cũ không được.","Tài khoản dùng mật khẩu mới."
+"Quên và đặt lại mật khẩu","6","TC_RESET_003","Dữ liệu sai","Email lỗi hoặc không tồn tại","Có tài khoản QA và kênh mail thử/log; bật worker nếu dùng queue.","1. Gửi email sai định dạng
+2. Thử email hợp lệ không có tài khoản","abc; unknown.qa@example.test","Không báo đã gửi thành công cho yêu cầu lỗi; hiện phản hồi của form.","Không đổi tài khoản."
+"Quên và đặt lại mật khẩu","7","TC_RESET_004","Dữ liệu sai","Token giả hoặc đã dùng","Có tài khoản QA và kênh mail thử/log; bật worker nếu dùng queue.","1. Mở link thay token
+2. Gửi mật khẩu
+3. Lặp lại bằng link đã dùng","Token không hợp lệ hoặc tái sử dụng","Không đặt lại được; có lỗi phù hợp; mật khẩu hợp lệ gần nhất vẫn dùng được.","Không thay đổi mật khẩu."
+"Tìm kiếm và bộ lọc","4","TC_CAT_001","Giao diện","Lưới sản phẩm và bộ lọc","Có sản phẩm hoạt động và biến thể có thể bán.","1. Mở danh sách desktop
+2. Đổi sang mobile
+3. Mở rồi đóng bộ lọc","1440 px và 390 px","Thẻ có ảnh, tên và giá; bộ lọc có danh mục, hãng, size, màu, khoảng giá; bộ lọc mobile mở/đóng và không che trang sau khi đóng.","Không đổi dữ liệu."
+"Tìm kiếm và bộ lọc","5","TC_CAT_002","Tìm kiếm","Khớp tên, thương hiệu hoặc danh mục","Có sản phẩm hoạt động và biến thể có thể bán.","1. Tìm lần lượt theo một phần tên giày, hãng, danh mục
+2. Đối chiếu kết quả","Từ khóa lấy từ dữ liệu hiện có","Sản phẩm trả về khớp ít nhất một trường; từ khóa còn trên giao diện.","Không đổi dữ liệu."
+"Tìm kiếm và bộ lọc","6","TC_CAT_003","Tìm kiếm","Không có kết quả","Có sản phẩm hoạt động và biến thể có thể bán.","1. Tìm từ khóa không tồn tại
+2. Dùng thao tác xóa lọc nếu có","QA_KHONG_CO_998","Hiện trạng thái không tìm thấy, không vỡ lưới; người dùng có đường quay lại danh sách.","Không đổi dữ liệu."
+"Tìm kiếm và bộ lọc","7","TC_CAT_004","Bộ lọc","Danh mục kết hợp thương hiệu","Có sản phẩm hoạt động và biến thể có thể bán.","1. Chọn danh mục và hãng
+2. Áp dụng
+3. Mở chi tiết các kết quả","Một cặp có ít nhất 1 mẫu khớp","Chỉ sản phẩm thỏa cả hai; trạng thái đã chọn được giữ trên trang.","Không đổi dữ liệu."
+"Tìm kiếm và bộ lọc","8","TC_CAT_005","Bộ lọc","Size và màu phải cùng biến thể","Có sản phẩm hoạt động và biến thể có thể bán.","1. Chuẩn bị 2 sản phẩm theo dữ liệu
+2. Lọc size 42 và Đen","A: 42 Trắng + 41 Đen; B: 42 Đen còn hàng","Chỉ B khớp; A không xuất hiện vì không có biến thể cùng size và màu.","Khôi phục fixture sau test."
+"Tìm kiếm và bộ lọc","9","TC_CAT_006","Bộ lọc","Không dùng tồn kho hết hoặc biến thể tắt","Có sản phẩm hoạt động và biến thể có thể bán.","1. Lọc size/màu của biến thể không thể bán
+2. Đối chiếu với biến thể còn hàng","Size 43 Đỏ: tồn 0 hoặc tắt; size 42 Đen: tồn 3","Biến thể không bán được không tạo kết quả khớp; không hiện lựa chọn chỉ tồn tại ở biến thể không bán được.","Không đổi dữ liệu."
+"Tìm kiếm và bộ lọc","10","TC_CAT_007","Bộ lọc","Biên giá theo giá bán sản phẩm","Có sản phẩm hoạt động và biến thể có thể bán.","1. Nhập Từ và Đến cùng một giá
+2. So với thẻ kết quả","Giá gốc 900.000; giá sale 600.000; từ/đến 600.000","Sản phẩm sale nằm trong biên; thẻ hiện giá đúng; sản phẩm ngoài biên không xuất hiện.","Không đổi dữ liệu."
+"Tìm kiếm và bộ lọc","11","TC_CAT_008","Bộ lọc","Sale, nổi bật và sản phẩm ẩn","Có sản phẩm hoạt động và biến thể có thể bán.","1. Mở danh sách sale
+2. Mở danh sách featured
+3. Tìm tên sản phẩm ẩn","sale=1; featured=1; sản phẩm status tắt","Tập sale có giá giảm; tập nổi bật có cờ nổi bật; sản phẩm ẩn không xuất hiện.","Không đổi dữ liệu."
+"Tìm kiếm và bộ lọc","12","TC_CAT_009","Sắp xếp","Các lựa chọn thứ tự","Có sản phẩm hoạt động và biến thể có thể bán.","1. Chọn lần lượt các tùy chọn sắp xếp hiển thị
+2. So thứ tự với dữ liệu","Mới nhất, giá tăng/giảm, tên, bán chạy (theo số dòng đơn)","Thứ tự phù hợp lựa chọn; giá dùng giá sale nếu có; lựa chọn không làm mất lọc đang dùng.","Không đổi dữ liệu."
+"Tìm kiếm và bộ lọc","13","TC_CAT_010","Phân trang","Giữ điều kiện khi chuyển trang","Có sản phẩm hoạt động và biến thể có thể bán.","1. Tạo kết quả trên 12 mẫu
+2. Áp dụng một lọc
+3. Chuyển trang 2","Ít nhất 13 kết quả","Trang 1 tối đa 12 sản phẩm; trang 2 giữ query lọc và không lặp mục trang 1.","Ở trang 2."
+"Chi tiết sản phẩm","4","TC_PDP_001","Giao diện","Thông tin chi tiết và gallery","Có sản phẩm công khai với nhiều ảnh và biến thể.","1. Mở chi tiết
+2. Bấm ảnh phụ
+3. Cuộn đến mô tả và sản phẩm liên quan","Sản phẩm có ảnh phụ và có sản phẩm cùng danh mục","Ảnh chính đổi đúng; tên, giá, mô tả, đánh giá và nhóm liên quan đọc được; không lặp chính sản phẩm đang xem.","Không đổi dữ liệu."
+"Chi tiết sản phẩm","5","TC_PDP_002","Biến thể","Chọn màu và size hợp lệ","Có sản phẩm công khai với nhiều ảnh và biến thể.","1. Chọn màu rồi size
+2. Đổi sang tổ hợp khác
+3. Quan sát giá, SKU/tồn nếu hiển thị","Hai tổ hợp có tồn và giá khác nhau","Lựa chọn đang chọn rõ; giá và tồn hiển thị đúng biến thể theo giao diện; gửi đúng ID biến thể khi thêm.","Không đổi tồn trước khi đặt."
+"Chi tiết sản phẩm","6","TC_PDP_003","Biến thể","Tổ hợp không có hàng","Có sản phẩm công khai với nhiều ảnh và biến thể.","1. Chọn màu và kiểm tra size không có hoặc hết tồn
+2. Thử thêm giỏ","Biến thể hết hàng; tổ hợp không tồn tại","Lựa chọn không khả dụng hoặc thao tác bị chặn; không thêm nhầm biến thể khác.","Giỏ không đổi."
+"Chi tiết sản phẩm","7","TC_PDP_004","Giao diện","Điều khiển số lượng và mobile","Có sản phẩm công khai với nhiều ảnh và biến thể.","1. Mở chi tiết ở 390 px
+2. Bấm + và −
+3. Cuộn tới đánh giá","Số lượng 1; biến thể còn 3","Không giảm dưới 1; ảnh, nút mua, bộ chọn và đánh giá không bị tràn ngang.","Không đổi dữ liệu."
+"Chi tiết sản phẩm","8","TC_PDP_005","Điều hướng","Slug ẩn hoặc không tồn tại","Có sản phẩm công khai với nhiều ảnh và biến thể.","1. Mở URL sản phẩm ẩn
+2. Mở slug giả","Slug sản phẩm ẩn; qa-khong-co","Không lộ chi tiết sản phẩm ẩn; trả 404 cho URL không hợp lệ.","Không đổi dữ liệu."
+"Giỏ hàng","4","TC_CART_001","Giao diện","Giỏ rỗng","Đăng nhập A; có biến thể còn hàng; dùng giỏ QA.","1. Mở /gio-hang khi chưa có dòng hàng
+2. Bấm liên kết mua sắm","Giỏ 0 dòng","Hiện trạng thái giỏ trống và lối quay lại danh sách; không có tổng tiền gây hiểu nhầm.","Giỏ vẫn rỗng."
+"Giỏ hàng","5","TC_CART_002","Thêm","Thêm đúng size và màu","Đăng nhập A; có biến thể còn hàng; dùng giỏ QA.","1. Mở chi tiết
+2. Chọn biến thể và số lượng 2
+3. Thêm giỏ","Size 42 Đen, tồn ≥ 2","Giỏ hiển thị đúng tên, size, màu, số lượng và phản hồi thành công.","Tạo một dòng đúng biến thể."
+"Giỏ hàng","6","TC_CART_003","Thêm","Gộp cùng biến thể, tách biến thể khác","Đăng nhập A; có biến thể còn hàng; dùng giỏ QA.","1. Thêm cùng SKU hai lần
+2. Thêm SKU khác cùng sản phẩm","SKU A: 1 + 1; SKU B: 1; tồn đủ","SKU A gộp thành 2; SKU B là dòng riêng; bộ đếm/tổng cập nhật tương ứng.","Giỏ có 2 dòng."
+"Giỏ hàng","7","TC_CART_004","Cập nhật","Đổi số lượng và tổng","Đăng nhập A; có biến thể còn hàng; dùng giỏ QA.","1. Đổi số lượng dòng từ 1 thành 3
+2. Lưu
+3. Tải lại","Tồn ≥ 3","Giỏ lưu số lượng mới; thành tiền và tổng được tính lại; không ảnh hưởng dòng khác.","Dòng có 3."
+"Giỏ hàng","8","TC_CART_005","Dữ liệu sai","Chặn vượt tồn và biên số lượng","Đăng nhập A; có biến thể còn hàng; dùng giỏ QA.","1. Thử tăng quá tồn
+2. Thử 0 và 100 bằng request nếu UI chặn","Tồn 3; số lượng 4, 0, 100","Báo lỗi phù hợp; không lưu số lượng không hợp lệ.","Số lượng cũ giữ nguyên."
+"Giỏ hàng","9","TC_CART_006","Dữ liệu sai","Thiếu biến thể hoặc ID không thuộc sản phẩm","Đăng nhập A; có biến thể còn hàng; dùng giỏ QA.","1. Thử gửi form không chọn biến thể
+2. Gửi lại với biến thể của sản phẩm khác qua DevTools","product_id A + variant_id B","Hiện yêu cầu chọn hoặc báo biến thể không hợp lệ; không thêm dòng.","Giỏ không đổi."
+"Giỏ hàng","10","TC_CART_007","Xóa","Xóa dòng khỏi giỏ","Đăng nhập A; có biến thể còn hàng; dùng giỏ QA.","1. Bấm xóa một dòng
+2. Xác nhận nếu hiện hộp thoại
+3. Tải lại","Giỏ có hai dòng","Chỉ dòng đã chọn biến mất; tổng giảm; phản hồi thành công không che giao diện.","Còn dòng kia."
+"Giỏ hàng","11","TC_CART_008","Phân quyền","Khách và truy cập mục giỏ người khác","Đăng nhập A; có biến thể còn hàng; dùng giỏ QA.","1. Mở /gio-hang khi chưa đăng nhập
+2. Đăng nhập B
+3. Gửi cập nhật/xóa ID của A","Hai trình duyệt; ID dòng của A","Khách bị yêu cầu đăng nhập; B không sửa/xóa được dòng A.","Giỏ A giữ nguyên."
+"Giỏ hàng","12","TC_CART_009","Hồi quy giá","Đối chiếu giá biến thể từ chi tiết đến đặt hàng","Đăng nhập A; có biến thể còn hàng; dùng giỏ QA.","1. Chọn SKU có giá khác sản phẩm
+2. So chi tiết, giỏ, checkout và đơn","Giá sản phẩm 500.000; giá SKU 650.000","Các màn hình phải nhất quán với giá đã hiển thị khi chọn SKU; nếu lệch ghi màn hình và số tiền. Mã checkout web hiện tính theo giá sản phẩm.","Đánh dấu Không đạt nếu giá không nhất quán."
+"Đặt hàng COD","4","TC_CHK_001","Giao diện","Form giao hàng và tóm tắt","Đăng nhập A và có giỏ hợp lệ trừ khi nêu khác.","1. Mở checkout desktop
+2. Chuyển 390 px
+3. Cuộn đến nút đặt hàng","Một SKU còn hàng","Trường người nhận, địa chỉ, ghi chú, COD và tổng đơn nhìn rõ; không có luồng thanh toán online giả định.","Chưa tạo đơn."
+"Đặt hàng COD","5","TC_CHK_002","Địa chỉ","Tỉnh và phường phụ thuộc nhau","Đăng nhập A và có giỏ hợp lệ trừ khi nêu khác.","1. Chọn một tỉnh và phường
+2. Đổi tỉnh
+3. Kiểm tra danh sách và chọn lại","Hai tỉnh và phường lấy từ danh sách thật","Phường cũ bị bỏ chọn; danh sách chỉ chứa phường thuộc tỉnh mới.","Chưa tạo đơn."
+"Đặt hàng COD","6","TC_CHK_003","Địa chỉ","Chặn cặp địa chỉ không hợp lệ","Đăng nhập A và có giỏ hợp lệ trừ khi nêu khác.","1. Dùng DevTools thay province_code hoặc ward_code
+2. Gửi form","Mã tỉnh giả; phường của tỉnh khác","Báo lỗi đúng trường; không tạo đơn; không giữ kho.","Giỏ giữ nguyên."
+"Đặt hàng COD","7","TC_CHK_004","Dữ liệu sai","Trường bắt buộc và định dạng email","Đăng nhập A và có giỏ hợp lệ trừ khi nêu khác.","1. Bỏ trống lần lượt tên, điện thoại, địa chỉ
+2. Thử email lỗi","Email abc; trường rỗng","Hiện lỗi phù hợp, giữ dữ liệu hợp lệ theo form; không tạo đơn.","Giỏ giữ nguyên."
+"Đặt hàng COD","8","TC_CHK_005","Phí giao hàng","Biên 500.000 đồng","Đăng nhập A và có giỏ hợp lệ trừ khi nêu khác.","1. Chuẩn bị lần lượt hai giỏ
+2. Mở checkout và đối chiếu tổng","499.999đ → phí 30.000đ; 500.000đ → phí 0đ","Tổng lần lượt 529.999đ và 500.000đ; giao diện phí rõ ràng.","Chưa tạo đơn."
+"Đặt hàng COD","9","TC_CHK_006","Luồng đúng","Tạo đơn COD và màn hình thành công","Đăng nhập A và có giỏ hợp lệ trừ khi nêu khác.","1. Điền người nhận và địa chỉ hợp lệ
+2. Đặt hàng
+3. Mở giỏ và chi tiết đơn","1 dòng × 2; đủ tồn; ghi chú tùy chọn","Thấy mã đơn và màn hình thành công; đơn chờ xử lý, COD, địa chỉ ghép đủ; giỏ rỗng; tồn giảm 2.","Đúng một đơn được tạo."
+"Đặt hàng COD","10","TC_CHK_007","Tồn kho","Giỏ có hàng nhưng tồn đã giảm","Đăng nhập A và có giỏ hợp lệ trừ khi nêu khác.","1. A mở checkout
+2. Admin hạ tồn dưới số lượng A
+3. A gửi đơn","Giỏ 2, tồn còn 1","Hiện lỗi thiếu hàng; không tạo đơn dở dang; không trừ kho ở dòng khác nếu rollback.","Giỏ A còn."
+"Đặt hàng COD","11","TC_CHK_008","Tồn kho","Hai người mua món cuối","Đăng nhập A và có giỏ hợp lệ trừ khi nêu khác.","1. Hai tài khoản có cùng SKU trong giỏ
+2. Gửi gần đồng thời","Tồn 1, A và B mỗi người mua 1","Chỉ một đơn thành công; người còn lại nhận lỗi; tồn không âm.","Tồn 0; một đơn mới."
+"Đặt hàng COD","12","TC_CHK_009","Trạng thái rỗng","Không cho đặt khi giỏ trống","Đăng nhập A và có giỏ hợp lệ trừ khi nêu khác.","1. Xóa hết giỏ
+2. Mở trực tiếp /dat-hang","Giỏ 0 dòng","Về giỏ và có thông báo giỏ trống.","Không tạo đơn."
+"Đặt hàng COD","13","TC_CHK_010","Phân quyền","Không xem thành công của người khác","Đăng nhập A và có giỏ hợp lệ trừ khi nêu khác.","1. Đặt bằng A
+2. Lấy URL thành công
+3. Mở bằng B","ID đơn A","B nhận 404; không lộ mã và thông tin người nhận.","Đơn A không đổi."
+"Đơn hàng khách","4","TC_ORD_001","Giao diện","Danh sách và chi tiết đơn","Đăng nhập A.","1. Mở Đơn hàng
+2. Bấm một đơn
+3. So với dữ liệu đặt","A có đơn COD","Danh sách có mã/trạng thái/tổng; chi tiết có người nhận, địa chỉ, dòng hàng và số tiền đúng; mobile đọc được.","Không đổi đơn."
+"Đơn hàng khách","5","TC_ORD_002","Giao diện","Trạng thái chưa có đơn","Đăng nhập A.","1. Mở danh sách bằng tài khoản mới","Không có đơn","Hiện thông báo rỗng; có lối quay lại mua sắm nếu giao diện cung cấp.","Không tạo đơn."
+"Đơn hàng khách","6","TC_ORD_003","Phân trang","Chuyển trang lịch sử","Đăng nhập A.","1. Mở danh sách
+2. Chuyển trang 2","A có ≥11 đơn","Trang 1 tối đa 10 đơn; trang 2 chỉ chứa đơn của A; không lặp ID.","Không đổi đơn."
+"Đơn hàng khách","7","TC_ORD_004","Phân quyền","Đơn của người khác và ID không tồn tại","Đăng nhập A.","1. Mở URL đơn B bằng A
+2. Thử ID không tồn tại","ID đơn B; ID giả","Trả 404, không lộ dữ liệu cá nhân.","Không đổi đơn."
+"Yêu thích","4","TC_WISH_001","Giao diện","Trạng thái rỗng","Có sản phẩm đang bán.","1. Đăng nhập tài khoản chưa yêu thích
+2. Mở /yeu-thich","0 mục; 390 px","Hiện giao diện rỗng, có điều hướng mua sắm; không vỡ bố cục.","Không đổi dữ liệu."
+"Yêu thích","5","TC_WISH_002","Bật tắt","Thêm từ thẻ và kiểm tra chi tiết","Có sản phẩm đang bán.","1. Bấm tim trên thẻ
+2. Mở chi tiết
+3. Mở /yeu-thich
+4. Tải lại","Sản phẩm A chưa được thích","Tim chuyển trạng thái; A xuất hiện một lần trong danh sách và vẫn còn sau tải lại.","A được lưu cho người hiện tại."
+"Yêu thích","6","TC_WISH_003","Bật tắt","Bỏ thích","Có sản phẩm đang bán.","1. Bấm tim của A trong danh sách hoặc chi tiết
+2. Tải lại /yeu-thich","A đã yêu thích","Tim hết trạng thái chọn; A biến mất khỏi danh sách.","Mục yêu thích bị xóa."
+"Yêu thích","7","TC_WISH_004","Phân quyền","Khách và danh sách riêng tư","Có sản phẩm đang bán.","1. Thử bấm tim khi chưa đăng nhập
+2. Đăng nhập B
+3. Mở yêu thích","A đã thích sản phẩm, B chưa thích","Khách được yêu cầu đăng nhập; B không thấy mục của A.","Danh sách A không đổi."
+"Đánh giá sản phẩm","4","TC_REV_001","Giao diện","Sao và nội dung đánh giá","Có sản phẩm công khai và tài khoản kiểm thử.","1. Mở chi tiết có đánh giá
+2. Cuộn đến Đánh giá sản phẩm
+3. Mở một sản phẩm chưa có đánh giá","Có/không có đánh giá","Điểm, sao, nội dung đọc được; sản phẩm chưa có đánh giá hiển thị trạng thái rỗng.","Không đổi dữ liệu."
+"Đánh giá sản phẩm","5","TC_REV_002","Luồng đúng","Khách đã mua gửi đánh giá","Có sản phẩm công khai và tài khoản kiểm thử.","1. Đăng nhập người đã có đơn chứa sản phẩm
+2. Chọn 5 sao và nhập nhận xét
+3. Gửi","5 sao; “Giày vừa chân”","Có thông báo cảm ơn; đánh giá xuất hiện cùng điểm và nội dung đúng.","Tạo một đánh giá."
+"Đánh giá sản phẩm","6","TC_REV_003","Quyền và trùng","Người chưa mua hoặc đã đánh giá","Có sản phẩm công khai và tài khoản kiểm thử.","1. Thử gửi bằng tài khoản chưa mua
+2. Gửi lần 2 bằng tài khoản đã đánh giá (request nếu UI ẩn)","Cùng sản phẩm A","Chưa mua hoặc trùng bị từ chối; số đánh giá không tăng.","Không tạo bản ghi."
+"Đánh giá sản phẩm","7","TC_REV_004","Dữ liệu sai","Biên sao và độ dài","Có sản phẩm công khai và tài khoản kiểm thử.","1. Với người đủ điều kiện, thử sao 0, 6 và nhận xét 501 ký tự","rating=0/6; comment 501 ký tự","Bị chặn bởi UI hoặc máy chủ; không có đánh giá không hợp lệ.","Không đổi dữ liệu."
+"Đánh giá sản phẩm","8","TC_REV_005","Hồi quy","POST trực tiếp khi chưa đăng nhập","Có sản phẩm công khai và tài khoản kiểm thử.","1. Lấy CSRF của phiên khách
+2. POST vào endpoint đánh giá","Cookie và token của phiên khách; slug hợp lệ","Không tạo đánh giá, không nên trả lỗi 500. Route web trong ZIP không gắn middleware auth; ghi mã HTTP thực tế.","Không đổi dữ liệu."
+"Hồ sơ cá nhân","4","TC_PRO_001","Giao diện","Form thông tin cá nhân","Đăng nhập tài khoản QA.","1. Mở hồ sơ
+2. Kiểm tra thông tin được nạp
+3. Đổi sang 390 px","Tài khoản có hồ sơ","Tên, điện thoại, giới tính và khu vực địa chỉ rõ; khối đổi mật khẩu tách biệt.","Không đổi dữ liệu."
+"Hồ sơ cá nhân","5","TC_PRO_002","Cập nhật","Lưu thông tin hợp lệ","Đăng nhập tài khoản QA.","1. Sửa tên/điện thoại
+2. Chọn giới tính, tỉnh, phường và địa chỉ
+3. Lưu
+4. Tải lại","Nguyễn Test; 0901234567; địa chỉ hợp lệ","Hiện thông báo cập nhật; tải lại vẫn thấy dữ liệu mới.","Hồ sơ QA đổi."
+"Hồ sơ cá nhân","6","TC_PRO_003","Dữ liệu sai","Bỏ trống và sai quan hệ địa chỉ","Đăng nhập tài khoản QA.","1. Xóa tên
+2. Thử lưu
+3. Gửi cặp tỉnh/phường không khớp qua DevTools","Tên rỗng; phường thuộc tỉnh khác","Hiện lỗi đúng trường; dữ liệu đã lưu trước đó không bị ghi đè.","Hồ sơ cũ giữ nguyên."
+"Hồ sơ cá nhân","7","TC_PRO_004","Giao diện","Phường thay đổi theo tỉnh","Đăng nhập tài khoản QA.","1. Chọn tỉnh và phường
+2. Đổi tỉnh
+3. Lưu tỉnh và phường mới
+4. Tải lại","Hai tỉnh có phường khác nhau","Không giữ phường cũ sau đổi tỉnh; tải lại đúng cặp đã lưu.","Địa chỉ QA đổi."
+"Hồ sơ cá nhân","8","TC_PRO_005","Dữ liệu sai","Số điện thoại không hợp lệ","Đã đăng nhập; các trường khác hợp lệ.","1. Nhập số sai và lưu.
+2. Thử lại bằng số hợp lệ có +84.","abc; +84901234567","Số sai bị từ chối; số +84 đúng định dạng được lưu; có thông báo phù hợp.","Hồ sơ dùng số hợp lệ."
+"Đổi mật khẩu","4","TC_PWD_001","Giao diện","Trường đổi mật khẩu","Đăng nhập tài khoản QA có mật khẩu hiện tại đã biết.","1. Mở hồ sơ
+2. Cuộn đến Đổi mật khẩu
+3. Dùng Tab qua các trường","390 px và desktop","Có mật khẩu hiện tại, mật khẩu mới và xác nhận; ký tự được che, nút lưu thao tác được.","Không đổi mật khẩu."
+"Đổi mật khẩu","5","TC_PWD_002","Luồng đúng","Đổi mật khẩu và đăng nhập lại","Đăng nhập tài khoản QA có mật khẩu hiện tại đã biết.","1. Điền mật khẩu hiện tại và mới
+2. Lưu
+3. Đăng xuất
+4. Thử mật khẩu cũ rồi mới","Qatest123 → Qatest456","Hiện thông báo thành công; mật khẩu cũ không dùng được, mật khẩu mới dùng được.","QA dùng mật khẩu mới."
+"Đổi mật khẩu","6","TC_PWD_003","Dữ liệu sai","Mật khẩu hiện tại sai hoặc xác nhận không khớp","Đăng nhập tài khoản QA có mật khẩu hiện tại đã biết.","1. Gửi với mật khẩu hiện tại sai
+2. Lặp lại với xác nhận sai và mật khẩu mới dưới 6 ký tự","wrong; abc12; xác nhận khác","Hiện lỗi phù hợp; không lưu mật khẩu mới.","Mật khẩu cũ giữ nguyên."
+"Chatbot Sneaker AI","4","TC_BOT_001","Giao diện","Mở và đóng khung chat","Mở giao diện khách hàng; cần cấu hình Gemini hợp lệ cho ca luồng đúng.","1. Mở trang chủ
+2. Bấm nút chat
+3. Đóng bằng nút trong khung
+4. Mở lại","1440 px, 390 px, 320 px","Thấy tiêu đề Sneaker AI, khung tin, ô nhập, nút gửi/đóng; không che nút đến mức không thể dùng.","Khung chat còn dùng được."
+"Chatbot Sneaker AI","5","TC_BOT_002","Luồng đúng","Tư vấn theo danh mục thực","Mở giao diện khách hàng; cần cấu hình Gemini hợp lệ cho ca luồng đúng.","1. Chọn một mẫu còn hàng trong danh mục
+2. Hỏi tên, size và ngân sách
+3. Đối chiếu câu trả lời với web","Hỏi size 42 hoặc biến thể có thật trong tối đa 100 sản phẩm gửi sang Gemini","Tin của khách và phản hồi hiển thị; gợi ý có thể đối chiếu với hàng đang bán; không so chuỗi câu trả lời cố định.","Không tạo đơn hoặc đổi giỏ."
+"Chatbot Sneaker AI","6","TC_BOT_003","Dữ liệu sai","Tin nhắn trống hoặc quá dài","Mở giao diện khách hàng; cần cấu hình Gemini hợp lệ cho ca luồng đúng.","1. Gửi rỗng hoặc chỉ khoảng trắng
+2. Thử dán 501 ký tự
+3. Gửi POST JSON vượt giới hạn nếu cần","message rỗng; 500 và 501 ký tự","UI không gửi rỗng; ô có maxlength 500; máy chủ từ chối 501 bằng 422. Kiểm tra 500 được chấp nhận nếu dịch vụ sẵn sàng.","Không thay đổi dữ liệu cửa hàng."
+"Chatbot Sneaker AI","7","TC_BOT_004","Lỗi dịch vụ","Gemini không khả dụng","Mở giao diện khách hàng; cần cấu hình Gemini hợp lệ cho ca luồng đúng.","1. Trên môi trường thử, dùng cấu hình Gemini không hợp lệ
+2. Gửi tin
+3. Quan sát sau lỗi","Khóa thử không hợp lệ; không ghi khóa vào Excel","Endpoint trả 503 và thông báo lỗi thân thiện trên khung chat; có thể thử lại.","Khôi phục cấu hình."
+"Chatbot Sneaker AI","8","TC_BOT_005","Giới hạn","Giới hạn tần suất gửi","Mở giao diện khách hàng; cần cấu hình Gemini hợp lệ cho ca luồng đúng.","1. Gửi 21 request cùng phiên/IP trong 1 phút trên máy thử
+2. Quan sát request cuối","CSRF hợp lệ; có thể giả lập Gemini","Request vượt giới hạn trả 429; giao diện không bị kẹt ở trạng thái chờ.","Chờ hết cửa sổ giới hạn trước ca khác."
+"Chatbot Sneaker AI","9","TC_BOT_006","An toàn giao diện","Tin nhắn chứa HTML chỉ là văn bản","Mở giao diện khách hàng; cần cấu hình Gemini hợp lệ cho ca luồng đúng.","1. Gửi chuỗi có thẻ HTML vô hại
+2. Quan sát bong bóng chat","<b>QA</b>","Không chèn thẻ thành phần tử giao diện; nội dung được xử lý như văn bản.","Không đổi giao diện ngoài khung."
+"Chatbot Sneaker AI","10","TC_BOT_007","Hồi quy","Route thử chatbot thiếu view","Mở giao diện khách hàng; cần cấu hình Gemini hợp lệ cho ca luồng đúng.","1. Mở /chatbot-test
+2. Ghi mã HTTP
+3. Thử nút chat tại /","Route có trong ZIP; không có chatbot-test.blade.php","Trang test không nên lỗi 500 nếu được giữ lại; mã nguồn hiện thiếu view nên cần ghi lỗi nếu tái hiện. Nút chat ở / là luồng chính.","Không đổi dữ liệu."
+"Quyền và giao diện admin","4","TC_ACL_001","Phân quyền","Khách mở quản trị","Chuẩn bị phiên khách, A và admin riêng.","1. Mở /admin và URL tạo sản phẩm trong phiên khách","Không cookie đăng nhập","Chuyển tới đăng nhập, không hiển thị nội dung quản trị.","Không đổi dữ liệu."
+"Quyền và giao diện admin","5","TC_ACL_002","Phân quyền","Khách hàng không vào admin","Chuẩn bị phiên khách, A và admin riêng.","1. Đăng nhập A
+2. Mở /admin và /admin/nguoi-dung
+3. Thử POST xóa với CSRF hợp lệ","A không có is_admin","Admin middleware trả 404, kể cả khi gửi request trực tiếp; không đổi dữ liệu.","Không có thao tác admin."
+"Quyền và giao diện admin","6","TC_ACL_003","Giao diện","Sidebar, mục đang chọn và quay lại shop","Chuẩn bị phiên khách, A và admin riêng.","1. Đăng nhập admin
+2. Mở từng mục sidebar
+3. Bấm Về cửa hàng","1440 px và 390 px","Mục hiện tại nổi bật; mỗi mục đúng trang; nút và bảng không bị cắt mất không thể thao tác.","Về giao diện cửa hàng."
+"Dashboard admin","4","TC_DASH_001","Giao diện","Thẻ KPI và biểu đồ","Đăng nhập admin, có dữ liệu đơn với nhiều trạng thái.","1. Mở dashboard
+2. Kiểm tra tiêu đề, chú thích, biểu đồ và bảng","1440 px và 390 px","Thẻ doanh thu, đơn hàng, sản phẩm, người dùng đọc được; biểu đồ và bảng không đè nhau.","Không đổi dữ liệu."
+"Dashboard admin","5","TC_DASH_002","Số liệu","Đối chiếu doanh thu và trạng thái","Đăng nhập admin, có dữ liệu đơn với nhiều trạng thái.","1. Tạo fixture
+2. Mở dashboard
+3. So tổng, doanh thu theo ngày và số đơn mỗi trạng thái","Một completed 600.000đ hôm nay; một pending 700.000đ","Chỉ completed vào doanh thu; biểu đồ 7 ngày tính theo ngày tạo đơn; tổng đơn gồm cả pending.","Không đổi dữ liệu khi xem."
+"Dashboard admin","6","TC_DASH_003","Điều hướng","Đơn hàng gần đây","Đăng nhập admin, có dữ liệu đơn với nhiều trạng thái.","1. Tạo trên 5 đơn
+2. Tải lại dashboard
+3. Bấm một đơn gần đây","≥6 đơn có thời điểm tạo khác nhau","Hiện tối đa 5 đơn mới nhất; liên kết mở đúng đơn nếu có.","Ở chi tiết đơn được chọn."
+"Sản phẩm admin","4","TC_AP_001","Giao diện","Bảng sản phẩm và bộ lọc","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Mở danh sách
+2. Tìm theo tên
+3. Chọn danh mục
+4. Chuyển trang nếu đủ kết quả","Tên QA; danh mục thật; ≥11 mẫu để kiểm tra phân trang","Bảng tên, giá và thao tác đọc được; kết quả khớp tên/danh mục; tối đa 10 dòng/trang. Ghi lỗi nếu phân trang làm mất lọc.","Không đổi dữ liệu."
+"Sản phẩm admin","5","TC_AP_002","Giao diện","Form tạo và sửa","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Mở tạo
+2. Thêm dòng biến thể
+3. Xóa dòng vừa thêm
+4. Mở sửa sản phẩm có ảnh","Desktop và 390 px","Nhãn, trạng thái, giá, ảnh và vùng biến thể thao tác được; form sửa nạp đúng giá trị hiện có.","Không lưu."
+"Sản phẩm admin","6","TC_AP_003","Tạo","Tạo sản phẩm công khai có ảnh và SKU","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Điền thông tin
+2. Tải ảnh đại diện và gallery
+3. Thêm biến thể
+4. Lưu
+5. Kiểm tra shop","QA Giày 01; 900.000đ; sale 800.000đ; SKU QA42; 42 Đen tồn 3; JPG <2 MB","Báo thêm thành công; sản phẩm có ở admin và shop khi bật trạng thái; gallery và biến thể đúng.","Tạo một sản phẩm."
+"Sản phẩm admin","7","TC_AP_004","Dữ liệu sai","Giá và trường bắt buộc","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Bỏ tên/danh mục/hãng
+2. Thử giá âm và sale bằng giá gốc","Giá -1; giá 100.000 và sale 100.000","Không lưu; hiện lỗi tương ứng; dữ liệu hợp lệ có thể sửa tiếp.","Không tạo/sửa bản ghi."
+"Sản phẩm admin","8","TC_AP_005","Dữ liệu sai","SKU trùng và tồn kho sai","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Thử SKU trùng trong form và với sản phẩm khác
+2. Thử tồn -1 và 1,5","QA42; -1; 1,5","Không lưu biến thể lỗi; không ghi một phần sản phẩm nếu lưu thất bại.","Giữ dữ liệu cũ."
+"Sản phẩm admin","9","TC_AP_006","Dữ liệu sai","Loại ảnh hoặc dung lượng sai","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Tải tệp .txt hoặc ảnh >2 MB ở ảnh đại diện/gallery
+2. Gửi","test.txt; jpg 3 MB","Có lỗi tệp; không gắn ảnh không hợp lệ.","Ảnh cũ giữ nguyên."
+"Sản phẩm admin","10","TC_AP_007","Cập nhật","Thay thumbnail, thêm và xóa ảnh gallery","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Mở sửa
+2. Đổi thumbnail
+3. Thêm một ảnh, chọn xóa một ảnh cũ
+4. Lưu
+5. Mở chi tiết shop","Ảnh hợp lệ, storage link đúng","Ảnh đại diện mới và gallery khớp sau tải lại; ảnh được chọn xóa không còn hiển thị.","Gallery và thumbnail cập nhật."
+"Sản phẩm admin","11","TC_AP_008","Cập nhật","Bật, tắt, bỏ dòng và thêm biến thể","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Sửa tồn một SKU
+2. Tắt/bỏ một SKU khác
+3. Thêm SKU mới
+4. Lưu","Ba SKU, trong đó có biến thể dùng trong đơn QA","SKU được chỉnh đúng; biến thể bị bỏ/tắt không bán được; không làm mất thông tin đơn cũ.","Biến thể không còn trong form được vô hiệu hóa theo dịch vụ."
+"Sản phẩm admin","12","TC_AP_009","Cập nhật","Không sửa biến thể của sản phẩm khác","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Gửi ID biến thể B trong form sửa A qua DevTools","Sản phẩm A/B khác nhau","Báo biến thể không thuộc sản phẩm; B không đổi; không ghi một phần cập nhật.","A và B giữ dữ liệu trước đó."
+"Sản phẩm admin","13","TC_AP_010","Hiển thị","Ẩn và đánh dấu nổi bật","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Sửa trạng thái và cờ nổi bật
+2. Lưu
+3. Đối chiếu danh sách, URL trực tiếp, trang chủ","Sản phẩm có thể bán","Sản phẩm ẩn không có ở shop; khi bật lại và đặt nổi bật, xuất hiện trong bộ lọc nổi bật.","Trạng thái phản ánh lần lưu cuối."
+"Sản phẩm admin","14","TC_AP_011","Xóa","Hủy xác nhận rồi xóa sản phẩm thử","Đăng nhập admin; có danh mục và thương hiệu QA.","1. Bấm xóa
+2. Hủy nếu có hộp thoại
+3. Bấm lại và xác nhận
+4. Mở shop và đơn cũ","Sản phẩm QA có đơn thử","Hủy không thay đổi; xác nhận loại sản phẩm khỏi danh sách bán và vô hiệu biến thể; dữ liệu đã chốt trên đơn vẫn đọc được.","Sản phẩm bị xóa mềm."
+"Sản phẩm admin","15","TC_AP_012","Giao diện","Cảnh báo thay đổi chưa lưu","Admin; mở form tạo hoặc sửa.","1. Sửa một trường nhưng không lưu.
+2. Bấm Hủy.
+3. Chọn Tiếp tục chỉnh sửa.
+4. Bấm Hủy lại và chọn Thoát không lưu.","Sửa tên thành QA Chưa lưu.","Hộp thoại “Thay đổi chưa được lưu” có hai lựa chọn; tiếp tục giữ dữ liệu nhập, thoát quay về danh sách mà không ghi dữ liệu.","Dữ liệu trong DB không đổi."
+"Danh mục admin","4","TC_AC_001","Giao diện","Danh sách, form và phân trang","Đăng nhập admin; dùng dữ liệu QA.","1. Mở danh sách
+2. Mở form tạo và sửa
+3. Thử chuyển trang","≥11 danh mục; 390 px và desktop","Nhãn, trường, nút và thao tác đọc được; form sửa nạp dữ liệu; danh sách tối đa 10 dòng/trang.","Không đổi dữ liệu."
+"Danh mục admin","5","TC_AC_002","Tạo","Tạo danh mục hợp lệ","Đăng nhập admin; dùng dữ liệu QA.","1. Bấm tạo
+2. Điền tên; thử mô tả tiếng Việt
+3. Lưu","QA danh mục 01","Có thông báo thành công; thấy mục mới trong danh sách và đối chiếu đường dẫn shop khi hoạt động.","Tạo một bản ghi."
+"Danh mục admin","6","TC_AC_003","Cập nhật","Sửa tên và trạng thái","Đăng nhập admin; dùng dữ liệu QA.","1. Mở sửa
+2. Đổi tên và trạng thái
+3. Lưu
+4. Mở lại form và đối chiếu shop","QA danh mục 02; bật/tắt","Tên/trạng thái đúng sau tải lại; đối chiếu mục đang hoạt động trên điều hướng/bộ lọc shop.","Bản ghi QA cập nhật."
+"Danh mục admin","7","TC_AC_004","Dữ liệu sai","Tên rỗng hoặc quá dài","Đăng nhập admin; dùng dữ liệu QA.","1. Thử gửi tên rỗng
+2. Thử chuỗi 256 ký tự","Tên rỗng; 256 ký tự","Form từ chối; thông báo phù hợp; không lưu dữ liệu lỗi.","Bản ghi cũ giữ nguyên."
+"Danh mục admin","8","TC_AC_005","Xóa","Chặn xóa mục có sản phẩm","Đăng nhập admin; dùng dữ liệu QA.","1. Chọn xóa danh mục có sản phẩm
+2. Xác nhận nếu có","Mục có ít nhất 1 sản phẩm liên kết","Báo không thể xóa; mục và sản phẩm liên kết còn nguyên.","Không xóa."
+"Danh mục admin","9","TC_AC_006","Xóa","Xóa mục không liên kết","Đăng nhập admin; dùng dữ liệu QA.","1. Bấm xóa mục QA không có sản phẩm
+2. Xác nhận nếu có
+3. Tải lại danh sách","Mục QA không có sản phẩm","Có thông báo thành công; mục không còn trong bảng.","Mục bị xóa."
+"Danh mục admin","10","TC_AC_007","Giao diện","Cảnh báo thay đổi chưa lưu","Admin; mở form tạo hoặc sửa.","1. Sửa một trường nhưng không lưu.
+2. Bấm Hủy.
+3. Chọn Tiếp tục chỉnh sửa.
+4. Bấm Hủy lại và chọn Thoát không lưu.","Sửa tên thành QA Chưa lưu.","Hộp thoại “Thay đổi chưa được lưu” có hai lựa chọn; tiếp tục giữ dữ liệu nhập, thoát quay về danh sách mà không ghi dữ liệu.","Dữ liệu trong DB không đổi."
+"Thương hiệu admin","4","TC_AB_001","Giao diện","Danh sách, form và phân trang","Đăng nhập admin; dùng dữ liệu QA.","1. Mở danh sách
+2. Mở form tạo và sửa
+3. Thử chuyển trang","≥11 thương hiệu; 390 px và desktop","Nhãn, trường, nút và thao tác đọc được; form sửa nạp dữ liệu; danh sách tối đa 10 dòng/trang.","Không đổi dữ liệu."
+"Thương hiệu admin","5","TC_AB_002","Tạo","Tạo thương hiệu hợp lệ","Đăng nhập admin; dùng dữ liệu QA.","1. Bấm tạo
+2. Điền tên
+3. Lưu","QA thương hiệu 01","Có thông báo thành công; thấy mục mới trong danh sách và đối chiếu đường dẫn shop khi hoạt động.","Tạo một bản ghi."
+"Thương hiệu admin","6","TC_AB_003","Cập nhật","Sửa tên và trạng thái","Đăng nhập admin; dùng dữ liệu QA.","1. Mở sửa
+2. Đổi tên và trạng thái
+3. Lưu
+4. Mở lại form và đối chiếu shop","QA thương hiệu 02; bật/tắt","Tên/trạng thái đúng sau tải lại; đối chiếu mục đang hoạt động trên điều hướng/bộ lọc shop.","Bản ghi QA cập nhật."
+"Thương hiệu admin","7","TC_AB_004","Dữ liệu sai","Tên rỗng hoặc quá dài","Đăng nhập admin; dùng dữ liệu QA.","1. Thử gửi tên rỗng
+2. Thử chuỗi 256 ký tự","Tên rỗng; 256 ký tự","Form từ chối; thông báo phù hợp; không lưu dữ liệu lỗi.","Bản ghi cũ giữ nguyên."
+"Thương hiệu admin","8","TC_AB_005","Xóa","Chặn xóa mục có sản phẩm","Đăng nhập admin; dùng dữ liệu QA.","1. Chọn xóa thương hiệu có sản phẩm
+2. Xác nhận nếu có","Mục có ít nhất 1 sản phẩm liên kết","Báo không thể xóa; mục và sản phẩm liên kết còn nguyên.","Không xóa."
+"Thương hiệu admin","9","TC_AB_006","Xóa","Xóa mục không liên kết","Đăng nhập admin; dùng dữ liệu QA.","1. Bấm xóa mục QA không có sản phẩm
+2. Xác nhận nếu có
+3. Tải lại danh sách","Mục QA không có sản phẩm","Có thông báo thành công; mục không còn trong bảng.","Mục bị xóa."
+"Thương hiệu admin","10","TC_AB_007","Giao diện","Cảnh báo thay đổi chưa lưu","Admin; mở form tạo hoặc sửa.","1. Sửa một trường nhưng không lưu.
+2. Bấm Hủy.
+3. Chọn Tiếp tục chỉnh sửa.
+4. Bấm Hủy lại và chọn Thoát không lưu.","Sửa tên thành QA Chưa lưu.","Hộp thoại “Thay đổi chưa được lưu” có hai lựa chọn; tiếp tục giữ dữ liệu nhập, thoát quay về danh sách mà không ghi dữ liệu.","Dữ liệu trong DB không đổi."
+"Đơn hàng admin","4","TC_AO_001","Giao diện","Bảng, lọc và phân trang","Admin và dữ liệu đơn QA; ghi tồn trước từng ca.","1. Mở danh sách
+2. Lọc từng trạng thái
+3. Chuyển trang nếu có
+4. Mở chi tiết","≥16 đơn cùng trạng thái để kiểm tra trang 2","Bảng, bộ lọc và badge đọc được; danh sách tối đa 15 dòng/trang; kết quả đúng trạng thái. Ghi lỗi nếu mất lọc khi chuyển trang.","Không đổi đơn."
+"Đơn hàng admin","5","TC_AO_002","Giao diện","Chi tiết đơn và hộp đổi trạng thái","Admin và dữ liệu đơn QA; ghi tồn trước từng ca.","1. Mở chi tiết đơn
+2. So người nhận và dòng hàng
+3. Quan sát tùy chọn trạng thái","Đơn COD có biến thể","Thông tin giao hàng, SKU/size/màu nếu hiển thị, tổng và trạng thái nhất quán; có 4 trạng thái hợp lệ.","Chưa đổi đơn."
+"Đơn hàng admin","6","TC_AO_003","Cập nhật","Chờ xử lý → xử lý → hoàn thành","Admin và dữ liệu đơn QA; ghi tồn trước từng ca.","1. Lưu lần lượt trạng thái
+2. Kiểm tra danh sách, chi tiết và tồn","pending → processing → completed","Badge và thông báo cập nhật; không trừ kho lần nữa.","Đơn hoàn thành."
+"Đơn hàng admin","7","TC_AO_004","Tồn kho","Hủy và không hoàn kho hai lần","Admin và dữ liệu đơn QA; ghi tồn trước từng ca.","1. Hủy đơn
+2. Ghi tồn
+3. Lưu hủy thêm lần nữa","Số lượng 2 đã giữ chỗ","Lần đầu cộng 2 vào đúng SKU; lần hai không cộng thêm.","Đơn đã hủy."
+"Đơn hàng admin","8","TC_AO_005","Tồn kho","Khôi phục khi đủ tồn","Admin và dữ liệu đơn QA; ghi tồn trước từng ca.","1. Đổi đơn đã hủy về xử lý
+2. Kiểm tra tồn","Tồn ≥ số lượng đơn","Trạng thái mới lưu; giữ lại đúng số lượng trong đơn.","Đơn xử lý, tồn giảm tương ứng."
+"Đơn hàng admin","9","TC_AO_006","Tồn kho","Không khôi phục nếu thiếu hàng","Admin và dữ liệu đơn QA; ghi tồn trước từng ca.","1. Giảm tồn một SKU
+2. Thử khôi phục đơn đã hủy nhiều dòng","Một dòng không đủ tồn","Hiện lỗi thiếu hàng; rollback cả các dòng còn đủ; trạng thái vẫn hủy.","Tồn và trạng thái không đổi."
+"Đơn hàng admin","10","TC_AO_007","Dữ liệu sai","Trạng thái hoặc ID không hợp lệ","Admin và dữ liệu đơn QA; ghi tồn trước từng ca.","1. Gửi trạng thái giả bằng DevTools
+2. Mở chi tiết với ID giả","status=qa-invalid","Trạng thái lạ bị từ chối; ID không có trả 404.","Không đổi đơn."
+"Người dùng admin","4","TC_AU_001","Giao diện","Bảng người dùng và vai trò","Đăng nhập admin; có khách hàng và admin QA.","1. Mở danh sách
+2. So thông tin và vai trò của hai tài khoản
+3. Kiểm tra mobile","Một admin và một khách","Bảng hiển thị dữ liệu nhận diện và vai trò theo bản ghi; không hiện mật khẩu; không giả định có sửa/xóa.","Chỉ đọc."
+"Người dùng admin","5","TC_AU_002","Phân trang","Người dùng mới nhất và chuyển trang","Đăng nhập admin; có khách hàng và admin QA.","1. Tạo người dùng QA
+2. Mở danh sách
+3. Chuyển trang 2","≥16 người dùng có thời điểm khác nhau","Người mới ở đầu; tối đa 15 mục/trang; không lặp dòng giữa các trang.","Không đổi tài khoản."
+"Thông báo realtime","4","TC_RT_001","Giao diện","Chuông và dropdown thông báo admin","Reverb và queue hoạt động; mở các phiên riêng, cùng môi trường QA.","1. Mở admin
+2. Bấm chuông
+3. Đóng và mở lại","Desktop và mobile","Dropdown không bị che; đọc được mục hoặc trạng thái rỗng; đóng/mở được.","Không đổi đơn."
+"Thông báo realtime","5","TC_RT_002","Đơn mới","Admin nhận thông báo không tải lại","Reverb và queue hoạt động; mở các phiên riêng, cùng môi trường QA.","1. Giữ admin mở
+2. A đặt đơn COD
+3. Quan sát chuông
+4. Bấm thông báo","Một đơn mới của A","Có mục/bộ đếm mới theo giao diện; nội dung nhận diện đúng đơn; bấm mở đúng đơn.","Không phải F5."
+"Thông báo realtime","6","TC_RT_003","Trạng thái","Khách thấy trạng thái mới","Reverb và queue hoạt động; mở các phiên riêng, cùng môi trường QA.","1. Giữ trang đơn của A mở
+2. Admin đổi trạng thái
+3. Quan sát A","Đơn A từ pending sang processing","Badge/trạng thái được cập nhật khi nhận sự kiện, không cần tải lại.","Đơn có trạng thái mới."
+"Thông báo realtime","7","TC_RT_004","Phân quyền","Kênh riêng từ chối người khác","Reverb và queue hoạt động; mở các phiên riêng, cùng môi trường QA.","1. B thử đăng ký admin.orders và order.{id A} qua kết nối thử","B là khách không sở hữu đơn","Không được cấp quyền kênh; không nhận nội dung đơn A hoặc sự kiện admin.","Không lộ dữ liệu."
+"Email và hàng đợi","4","TC_MAIL_001","Đơn mới","Email xác nhận có thông tin đúng","Dùng mail log hoặc hộp thư thử; khởi động queue:work nếu queue bất đồng bộ.","1. Đặt đơn COD
+2. Xem job và email nhận được
+3. Đối chiếu với chi tiết đơn","Email QA; một đơn có phí giao hàng","Email tới đúng địa chỉ; mã đơn, dòng hàng và tổng khớp; nội dung đọc được.","Job được xử lý."
+"Email và hàng đợi","5","TC_MAIL_002","Trạng thái","Email khi quản trị cập nhật","Dùng mail log hoặc hộp thư thử; khởi động queue:work nếu queue bất đồng bộ.","1. Admin đổi trạng thái
+2. Mở email QA
+3. So với trang chi tiết","pending → processing","Email thể hiện đúng mã và trạng thái mới; không gửi sang tài khoản khác.","Đơn đã đổi trạng thái."
+"Email và hàng đợi","6","TC_MAIL_003","Mật khẩu","Email khôi phục và URL","Dùng mail log hoặc hộp thư thử; khởi động queue:work nếu queue bất đồng bộ.","1. Gửi yêu cầu quên mật khẩu
+2. Mở email thử
+3. Bấm liên kết","Tài khoản QA; APP_URL đúng","Email đọc được và liên kết dẫn tới đúng host/form đặt lại.","Chưa đổi mật khẩu nếu chỉ mở link."
+"Email và hàng đợi","7","TC_MAIL_004","Hàng đợi","Xử lý đơn trong lúc worker dừng","Dùng mail log hoặc hộp thư thử; khởi động queue:work nếu queue bất đồng bộ.","1. Dừng worker trên môi trường thử
+2. Đặt đơn
+3. Khởi động worker
+4. Kiểm tra email","QUEUE_CONNECTION=database","Web vẫn ghi nhận đơn; job chờ xử lý rồi gửi khi worker chạy.","Bật lại worker."
+"API xác thực và hồ sơ","4","TC_AA_001","Xác thực","Đăng ký và nhận token","Dùng Postman, Accept: application/json; không ghi token thật vào Excel.","1. POST /api/register
+2. Dùng token GET /api/profile","name, email mới, password, password_confirmation","201 có user/token; GET 200 đúng hồ sơ; không có mật khẩu trong JSON.","Token QA hoạt động."
+"API xác thực và hồ sơ","5","TC_AA_002","Xác thực","Đăng nhập và lỗi mật khẩu","Dùng Postman, Accept: application/json; không ghi token thật vào Excel.","1. POST /api/login đúng
+2. Thử lại với mật khẩu sai","Email QA và mật khẩu đúng/sai","Đúng trả 200 và token; sai trả 422, không cấp token.","Không đổi mật khẩu."
+"API xác thực và hồ sơ","6","TC_AA_003","Hồ sơ","Cập nhật và đọc lại","Dùng Postman, Accept: application/json; không ghi token thật vào Excel.","1. PUT /api/profile
+2. GET /api/profile
+3. Thử PUT bỏ name","name, phone, address; sau đó name rỗng","Dữ liệu hợp lệ lưu; thiếu tên trả 422; không đổi dữ liệu đã lưu.","Hồ sơ QA cập nhật."
+"API xác thực và hồ sơ","7","TC_AA_004","Mật khẩu","Đổi mật khẩu API","Dùng Postman, Accept: application/json; không ghi token thật vào Excel.","1. PUT /api/profile/password với mật khẩu sai
+2. Gửi lại với mật khẩu hiện tại đúng
+3. Thử login mới","current_password, new_password, new_password_confirmation","Sai trả 422; đúng cập nhật và đăng nhập bằng mật khẩu mới được.","QA dùng mật khẩu mới."
+"API xác thực và hồ sơ","8","TC_AA_005","Quyền","Token thiếu, sai và đã logout","Dùng Postman, Accept: application/json; không ghi token thật vào Excel.","1. GET profile không token và token sai
+2. POST /api/logout với token đúng
+3. Dùng lại token","Bearer QA","Request thiếu/sai/đã thu hồi trả 401; logout trả thành công.","Token hiện tại bị thu hồi."
+"API danh mục sản phẩm","4","TC_ACAT_001","Danh sách","Sản phẩm công khai, lọc và phân trang","Postman; có sản phẩm, danh mục và hãng thử.","1. GET /api/products
+2. Lặp với bộ lọc rồi page=2","search, category, brand, size, color, min_price, max_price, sort, sale; chọn bộ khớp","200 JSON; không có sản phẩm ẩn; các bộ lọc khớp cùng biến thể bán được; phân trang tối đa 12.","Chỉ đọc."
+"API danh mục sản phẩm","5","TC_ACAT_002","Chi tiết","Chi tiết sản phẩm và slug lỗi","Postman; có sản phẩm, danh mục và hãng thử.","1. GET /api/products/{slug} cho sản phẩm hoạt động
+2. Thử slug giả hoặc ẩn","Slug thật, giả, ẩn","Slug thật trả dữ liệu sản phẩm và biến thể theo resource; slug giả/ẩn trả 404.","Chỉ đọc."
+"API danh mục sản phẩm","6","TC_ACAT_003","Danh mục","Danh sách và chi tiết danh mục","Postman; có sản phẩm, danh mục và hãng thử.","1. GET /api/categories
+2. GET /api/categories/{slug} hợp lệ và không hợp lệ","Danh mục hoạt động, tắt và slug giả","Danh sách chỉ mục hoạt động; slug hợp lệ trả đúng mục; slug giả/tắt trả 404.","Chỉ đọc."
+"API danh mục sản phẩm","7","TC_ACAT_004","Thương hiệu","Danh sách và chi tiết hãng","Postman; có sản phẩm, danh mục và hãng thử.","1. GET /api/brands
+2. GET /api/brands/{slug} hợp lệ và không hợp lệ","Hãng hoạt động, tắt và slug giả","Danh sách chỉ hãng hoạt động; slug hợp lệ trả đúng hãng; slug giả/tắt trả 404.","Chỉ đọc."
+"API giỏ hàng","4","TC_ACART_001","CRUD","Thêm, đọc, cập nhật, xóa","Postman; token A và B; SKU QA còn hàng.","1. POST /api/cart
+2. GET danh sách
+3. PUT dòng
+4. DELETE dòng
+5. GET lại","product_id, product_variant_id, quantity 1 → 2","POST 201; GET có dòng và subtotal; PUT đổi số lượng; DELETE loại đúng dòng.","Giỏ quay về trạng thái trước test."
+"API giỏ hàng","5","TC_ACART_002","Dữ liệu sai","Sai biến thể hoặc vượt tồn","Postman; token A và B; SKU QA còn hàng.","1. POST với biến thể của sản phẩm khác
+2. Thử số lượng 0, 100 và vượt tồn","A + SKU B; tồn 2; số lượng 3","Request lỗi bị từ chối; không tạo hoặc cập nhật dòng sai.","Giỏ không đổi."
+"API giỏ hàng","6","TC_ACART_003","Phân quyền","Không sửa hoặc xóa dòng của A bằng B","Postman; token A và B; SKU QA còn hàng.","1. Tạo dòng bằng A
+2. PUT và DELETE bằng token B","ID dòng A","Không thành công (404 theo xử lý không tìm thấy dòng sở hữu); GET của A vẫn thấy dòng.","Giỏ A không đổi."
+"API yêu thích","4","TC_AW_001","Bật tắt","Thêm, lấy danh sách, bỏ","Postman; token A và B; sản phẩm QA đang hoạt động.","1. POST toggle
+2. GET danh sách
+3. POST toggle lần 2
+4. GET lại","ID sản phẩm QA","Phản hồi wished=true rồi false; mục xuất hiện rồi biến mất khỏi danh sách.","Không còn mục QA."
+"API yêu thích","5","TC_AW_002","Phân quyền","Không lộ danh sách của A","Postman; token A và B; sản phẩm QA đang hoạt động.","1. Tạo mục A
+2. GET bằng B
+3. GET không token","Bearer B; không Bearer","B không thấy mục của A; thiếu token trả 401.","Mục A còn nguyên."
+"API đơn hàng","4","TC_AORD_001","Đặt hàng","Tạo đơn và đọc lại","Postman; A có giỏ QA và B có token riêng.","1. POST /api/orders
+2. GET danh sách
+3. GET chi tiết theo ID","full_name, email, phone, address, note tùy chọn","201 và dữ liệu đơn; danh sách/chi tiết đúng người; giỏ được xử lý và tồn thay đổi theo đơn.","Tạo một đơn QA."
+"API đơn hàng","5","TC_AORD_002","Dữ liệu sai","Thiếu trường và giỏ rỗng","Postman; A có giỏ QA và B có token riêng.","1. POST thiếu address
+2. Xóa giỏ
+3. Gửi lại đủ trường","address rỗng; sau đó giỏ rỗng","Request không hợp lệ hoặc không có hàng bị từ chối; không tạo đơn.","Không tạo bản ghi."
+"API đơn hàng","6","TC_AORD_003","Phân quyền","Không đọc được đơn khác","Postman; A có giỏ QA và B có token riêng.","1. GET chi tiết đơn A bằng token B
+2. Thử ID giả","ID đơn A và ID không tồn tại","Trả 404; không lộ người nhận hoặc dòng hàng.","Chỉ đọc."
+"API đánh giá","4","TC_AR_001","Luồng đúng","Đánh giá bằng token người đã mua","Postman; chuẩn bị A đã mua và B chưa mua.","1. POST đánh giá bằng A
+2. Mở chi tiết sản phẩm trên web","rating=5; comment=Giày vừa","201 có nội dung đánh giá; web hiển thị nội dung đã lưu.","Một đánh giá được tạo."
+"API đánh giá","5","TC_AR_002","Dữ liệu và quyền","Chưa mua, gửi trùng và dữ liệu sai","Postman; chuẩn bị A đã mua và B chưa mua.","1. Gửi bằng B
+2. Gửi trùng bằng A
+3. Thử rating=6 bằng tài khoản đủ điều kiện chưa đánh giá","Token A/B; rating=6","Chưa mua 403; trùng hoặc sai dữ liệu 422; không tạo đánh giá lỗi.","Số đánh giá hợp lệ không đổi."
+"Tiện ích dòng lệnh","4","TC_CLI_001","Sinh biến thể","Tạo tổ hợp từ dữ liệu size và màu cũ","Chỉ dùng DB thử có bản sao, không chạy --force trên dữ liệu thật.","1. Tạo fixture legacy chưa có biến thể
+2. Chạy lệnh với --product=ID
+3. Đối chiếu DB và form sửa admin","Hai size × hai màu; tồn khác nhau","Có 4 tổ hợp với tồn là min(size, màu); console báo số sản phẩm đã sinh; chỉ ID đã chọn bị ảnh hưởng.","Có biến thể mới nếu lệnh chạy thành công."
+"Tiện ích dòng lệnh","5","TC_CLI_002","Bỏ qua","Đã có biến thể hoặc không có dữ liệu cũ","Chỉ dùng DB thử có bản sao, không chạy --force trên dữ liệu thật.","1. Chạy lệnh không --force lần nữa
+2. Thử sản phẩm không có size/màu cũ","Một sản phẩm đã có biến thể; một sản phẩm không có dữ liệu legacy","Console báo bỏ qua; không nhân đôi hoặc sinh dữ liệu rỗng.","Tồn và biến thể giữ nguyên."
+"Tiện ích dòng lệnh","6","TC_CLI_003","Sinh lại","Kiểm tra --force trên fixture cô lập","Chỉ dùng DB thử có bản sao, không chạy --force trên dữ liệu thật.","1. Sao lưu fixture
+2. Chạy --product=ID --force
+3. Kiểm tra tổ hợp và console","Sản phẩm QA không có đơn liên quan","Các biến thể hiện hành được sinh lại từ dữ liệu legacy; nếu có lỗi phải ghi log và kiểm tra rollback.","Khôi phục fixture."

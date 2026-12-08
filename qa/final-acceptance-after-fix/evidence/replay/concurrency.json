@@ -1,0 +1,147 @@
+[
+  {
+    "scenario": "last",
+    "before": {
+      "product_id": 319,
+      "variant_id": 366,
+      "stock_before": 1
+    },
+    "after": {
+      "stock": 0,
+      "orders": 1,
+      "states": [
+        "pending"
+      ],
+      "order_ids": [
+        314
+      ]
+    },
+    "responses": [
+      422,
+      201
+    ],
+    "serverPorts": [
+      8099,
+      8183
+    ],
+    "mysql": [
+      {
+        "session": 6708,
+        "state": "",
+        "command": "Sleep"
+      },
+      {
+        "session": 11994,
+        "state": "",
+        "command": "Sleep"
+      },
+      {
+        "session": 11997,
+        "state": "statistics",
+        "command": "Execute"
+      },
+      {
+        "session": 11998,
+        "state": "statistics",
+        "command": "Execute"
+      }
+    ]
+  },
+  {
+    "scenario": "duplicate",
+    "before": {
+      "product_id": 322,
+      "variant_id": 369,
+      "stock_before": 5
+    },
+    "after": {
+      "stock": 4,
+      "orders": 1,
+      "states": [
+        "pending"
+      ],
+      "order_ids": [
+        315
+      ]
+    },
+    "responses": [
+      422,
+      201
+    ],
+    "serverPorts": [
+      8099,
+      8183
+    ],
+    "mysql": [
+      {
+        "session": 6708,
+        "state": "",
+        "command": "Sleep"
+      },
+      {
+        "session": 12004,
+        "state": "",
+        "command": "Sleep"
+      },
+      {
+        "session": 12006,
+        "state": "statistics",
+        "command": "Execute"
+      },
+      {
+        "session": 12009,
+        "state": "statistics",
+        "command": "Execute"
+      }
+    ]
+  },
+  {
+    "scenario": "cancel",
+    "before": {
+      "product_id": 324,
+      "variant_id": 371,
+      "stock_before": 4,
+      "order_id": 316
+    },
+    "after": {
+      "stock": 5,
+      "orders": 1,
+      "states": [
+        "cancelled"
+      ],
+      "order_ids": [
+        316
+      ]
+    },
+    "responses": [
+      302,
+      302
+    ],
+    "serverPorts": [
+      8099,
+      8183
+    ],
+    "mysql": [
+      {
+        "session": 6708,
+        "state": "",
+        "command": "Sleep"
+      },
+      {
+        "session": 12015,
+        "state": "",
+        "command": "Sleep"
+      },
+      {
+        "session": 12017,
+        "state": "statistics",
+        "command": "Execute"
+      },
+      {
+        "session": 12018,
+        "state": "statistics",
+        "command": "Execute"
+      }
+    ]
+  }
+]

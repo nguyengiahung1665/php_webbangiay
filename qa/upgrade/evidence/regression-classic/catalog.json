@@ -1,0 +1,392 @@
+[
+  {
+    "id": "TC_HOME_002 AUDIT_SMOKE_BROWSER",
+    "viewport": "1440x900",
+    "steps": "Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ",
+    "actual": {
+      "examined": [
+        {
+          "heading": "Sản phẩm nổi bật",
+          "product": "QA shoe 14",
+          "width": 800,
+          "price": "900,000₫"
+        },
+        {
+          "heading": "Mới nhất",
+          "product": "QA shoe 24",
+          "width": 800,
+          "price": "900,000₫"
+        },
+        {
+          "heading": "Sản phẩm đang sale",
+          "product": "QA Final parent-sale",
+          "width": 800,
+          "price": "800,000₫"
+        },
+        {
+          "heading": "Đang được săn đón",
+          "product": "QA Final reviewed",
+          "width": 800,
+          "price": "540,000₫"
+        },
+        {
+          "heading": "Bán chạy nhất",
+          "product": "QA Final reviewed",
+          "width": 800,
+          "price": "540,000₫"
+        }
+      ],
+      "detail": "/san-pham/qa-shoe-14"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_HOME_003",
+    "viewport": "1440x900",
+    "steps": "Bấm danh mục và hãng từ trang chủ QA; đối chiếu từng thẻ với JSON lọc",
+    "actual": "page.waitForURL: Timeout 6500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n  navigated to \"http://127.0.0.1:8201/danh-muc/qa-category-1\"\n============================================================",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_HOME_004",
+    "viewport": "1440x900",
+    "steps": "Bấm CTA sale, so dữ liệu giảm ở các thẻ; bấm Xem tất cả phần Bán chạy",
+    "actual": {
+      "shown": 1,
+      "sale": 1,
+      "sort": "best_selling",
+      "sortLabel": "Bán chạy"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_HOME_006",
+    "viewport": "1440x900",
+    "steps": "Bấm liên kết Đăng ký phần newsletter và theo dõi href giao cho hệ điều hành",
+    "actual": {
+      "scheme": "mailto:",
+      "receiverConfigured": true,
+      "subjectConfigured": true,
+      "page": "/",
+      "externalMailClientObserved": false
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_CAT_001",
+    "viewport": "1440x900",
+    "steps": "Kiểm ảnh/giá thẻ, năm nhóm bộ lọc; mở và đóng drawer mobile",
+    "actual": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ []\n- [\n-   'Danh mục',\n-   'Thương hiệu',\n-   'Kích cỡ',\n-   'Màu sắc',\n-   'Khoảng giá'\n- ]\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_CAT_002 TC_CAT_003",
+    "viewport": "1440x900",
+    "steps": "Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng",
+    "actual": [
+      {
+        "term": "QA shoe",
+        "count": 12,
+        "destination": "/san-pham"
+      },
+      {
+        "term": "qa-unfindable-zzzt3",
+        "count": 0,
+        "destination": "/san-pham"
+      }
+    ],
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_CAT_010 AUDIT_CLEAR_FILTERS",
+    "viewport": "1440x900",
+    "steps": "Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc",
+    "actual": {
+      "query": {
+        "search": "QA shoe",
+        "size": "42",
+        "sort": "latest",
+        "page": "2"
+      },
+      "pageOne": [
+        "/san-pham/qa-shoe-24",
+        "/san-pham/qa-shoe-23",
+        "/san-pham/qa-shoe-22",
+        "/san-pham/qa-shoe-21",
+        "/san-pham/qa-shoe-20",
+        "/san-pham/qa-shoe-19",
+        "/san-pham/qa-shoe-18",
+        "/san-pham/qa-shoe-17",
+        "/san-pham/qa-shoe-16",
+        "/san-pham/qa-shoe-15",
+        "/san-pham/qa-shoe-14",
+        "/san-pham/qa-shoe-13"
+      ],
+      "pageTwo": [
+        "/san-pham/qa-shoe-12",
+        "/san-pham/qa-shoe-11",
+        "/san-pham/qa-shoe-10",
+        "/san-pham/qa-shoe-9",
+        "/san-pham/qa-shoe-8",
+        "/san-pham/qa-shoe-7",
+        "/san-pham/qa-shoe-6",
+        "/san-pham/qa-shoe-5",
+        "/san-pham/qa-shoe-4",
+        "/san-pham/qa-shoe-3",
+        "/san-pham/qa-shoe-2",
+        "/san-pham/qa-shoe-1"
+      ],
+      "nextCleared": true,
+      "image": "1440x900-catalog-page2.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_CAT_004",
+    "viewport": "1440x900",
+    "steps": "Bấm link danh mục rồi hãng; giữ cả hai lọc, tra JSON từng PDP hiển thị",
+    "actual": "locator.click: Timeout 6500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-catalog-filters] a[href*=\"category=qa-category-1\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"filter-link \" href=\"http://127.0.0.1:8201/san-pham?category=qa-category-1\">QA category 1</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    13 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_PDP_005 AUDIT_HTTP_NOT_FOUND",
+    "viewport": "1440x900",
+    "steps": "Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại",
+    "actual": "ENOENT: no such file or directory, open 'C:\\Users\\ADMIN\\AppData\\Local\\Temp\\sneakershop-upgrade-regression-classic\\execution\\replay\\evidence\\admin-crud.json'",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_HOME_002 AUDIT_SMOKE_BROWSER",
+    "viewport": "390x844",
+    "steps": "Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ",
+    "actual": {
+      "examined": [
+        {
+          "heading": "Sản phẩm nổi bật",
+          "product": "QA shoe 14",
+          "width": 800,
+          "price": "900,000₫"
+        },
+        {
+          "heading": "Mới nhất",
+          "product": "QA shoe 24",
+          "width": 800,
+          "price": "900,000₫"
+        },
+        {
+          "heading": "Sản phẩm đang sale",
+          "product": "QA Final parent-sale",
+          "width": 800,
+          "price": "800,000₫"
+        },
+        {
+          "heading": "Đang được săn đón",
+          "product": "QA Final reviewed",
+          "width": 800,
+          "price": "540,000₫"
+        },
+        {
+          "heading": "Bán chạy nhất",
+          "product": "QA Final reviewed",
+          "width": 800,
+          "price": "540,000₫"
+        }
+      ],
+      "detail": "/san-pham/qa-shoe-14"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_CAT_001",
+    "viewport": "390x844",
+    "steps": "Kiểm ảnh/giá thẻ, năm nhóm bộ lọc; mở và đóng drawer mobile",
+    "actual": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ []\n- [\n-   'Danh mục',\n-   'Thương hiệu',\n-   'Kích cỡ',\n-   'Màu sắc',\n-   'Khoảng giá'\n- ]\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_CAT_002 TC_CAT_003",
+    "viewport": "390x844",
+    "steps": "Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng",
+    "actual": [
+      {
+        "term": "QA shoe",
+        "count": 12,
+        "destination": "/san-pham"
+      },
+      {
+        "term": "qa-unfindable-zzzt3",
+        "count": 0,
+        "destination": "/san-pham"
+      }
+    ],
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_CAT_010 AUDIT_CLEAR_FILTERS",
+    "viewport": "390x844",
+    "steps": "Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc",
+    "actual": {
+      "query": {
+        "search": "QA shoe",
+        "size": "42",
+        "sort": "latest",
+        "page": "2"
+      },
+      "pageOne": [
+        "/san-pham/qa-shoe-24",
+        "/san-pham/qa-shoe-23",
+        "/san-pham/qa-shoe-22",
+        "/san-pham/qa-shoe-21",
+        "/san-pham/qa-shoe-20",
+        "/san-pham/qa-shoe-19",
+        "/san-pham/qa-shoe-18",
+        "/san-pham/qa-shoe-17",
+        "/san-pham/qa-shoe-16",
+        "/san-pham/qa-shoe-15",
+        "/san-pham/qa-shoe-14",
+        "/san-pham/qa-shoe-13"
+      ],
+      "pageTwo": [
+        "/san-pham/qa-shoe-12",
+        "/san-pham/qa-shoe-11",
+        "/san-pham/qa-shoe-10",
+        "/san-pham/qa-shoe-9",
+        "/san-pham/qa-shoe-8",
+        "/san-pham/qa-shoe-7",
+        "/san-pham/qa-shoe-6",
+        "/san-pham/qa-shoe-5",
+        "/san-pham/qa-shoe-4",
+        "/san-pham/qa-shoe-3",
+        "/san-pham/qa-shoe-2",
+        "/san-pham/qa-shoe-1"
+      ],
+      "nextCleared": true,
+      "image": "390x844-catalog-page2.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_PDP_005 AUDIT_HTTP_NOT_FOUND",
+    "viewport": "390x844",
+    "steps": "Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại",
+    "actual": "ENOENT: no such file or directory, open 'C:\\Users\\ADMIN\\AppData\\Local\\Temp\\sneakershop-upgrade-regression-classic\\execution\\replay\\evidence\\admin-crud.json'",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_HOME_002 AUDIT_SMOKE_BROWSER",
+    "viewport": "320x568",
+    "steps": "Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ",
+    "actual": {
+      "examined": [
+        {
+          "heading": "Sản phẩm nổi bật",
+          "product": "QA shoe 14",
+          "width": 800,
+          "price": "900,000₫"
+        },
+        {
+          "heading": "Mới nhất",
+          "product": "QA shoe 24",
+          "width": 800,
+          "price": "900,000₫"
+        },
+        {
+          "heading": "Sản phẩm đang sale",
+          "product": "QA Final parent-sale",
+          "width": 800,
+          "price": "800,000₫"
+        },
+        {
+          "heading": "Đang được săn đón",
+          "product": "QA Final reviewed",
+          "width": 800,
+          "price": "540,000₫"
+        },
+        {
+          "heading": "Bán chạy nhất",
+          "product": "QA Final reviewed",
+          "width": 800,
+          "price": "540,000₫"
+        }
+      ],
+      "detail": "/san-pham/qa-shoe-14"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_CAT_001",
+    "viewport": "320x568",
+    "steps": "Kiểm ảnh/giá thẻ, năm nhóm bộ lọc; mở và đóng drawer mobile",
+    "actual": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ []\n- [\n-   'Danh mục',\n-   'Thương hiệu',\n-   'Kích cỡ',\n-   'Màu sắc',\n-   'Khoảng giá'\n- ]\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_CAT_002 TC_CAT_003",
+    "viewport": "320x568",
+    "steps": "Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng",
+    "actual": [
+      {
+        "term": "QA shoe",
+        "count": 12,
+        "destination": "/san-pham"
+      },
+      {
+        "term": "qa-unfindable-zzzt3",
+        "count": 0,
+        "destination": "/san-pham"
+      }
+    ],
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_CAT_010 AUDIT_CLEAR_FILTERS",
+    "viewport": "320x568",
+    "steps": "Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc",
+    "actual": {
+      "query": {
+        "search": "QA shoe",
+        "size": "42",
+        "sort": "latest",
+        "page": "2"
+      },
+      "pageOne": [
+        "/san-pham/qa-shoe-24",
+        "/san-pham/qa-shoe-23",
+        "/san-pham/qa-shoe-22",
+        "/san-pham/qa-shoe-21",
+        "/san-pham/qa-shoe-20",
+        "/san-pham/qa-shoe-19",
+        "/san-pham/qa-shoe-18",
+        "/san-pham/qa-shoe-17",
+        "/san-pham/qa-shoe-16",
+        "/san-pham/qa-shoe-15",
+        "/san-pham/qa-shoe-14",
+        "/san-pham/qa-shoe-13"
+      ],
+      "pageTwo": [
+        "/san-pham/qa-shoe-12",
+        "/san-pham/qa-shoe-11",
+        "/san-pham/qa-shoe-10",
+        "/san-pham/qa-shoe-9",
+        "/san-pham/qa-shoe-8",
+        "/san-pham/qa-shoe-7",
+        "/san-pham/qa-shoe-6",
+        "/san-pham/qa-shoe-5",
+        "/san-pham/qa-shoe-4",
+        "/san-pham/qa-shoe-3",
+        "/san-pham/qa-shoe-2",
+        "/san-pham/qa-shoe-1"
+      ],
+      "nextCleared": true,
+      "image": "320x568-catalog-page2.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_PDP_005 AUDIT_HTTP_NOT_FOUND",
+    "viewport": "320x568",
+    "steps": "Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại",
+    "actual": "ENOENT: no such file or directory, open 'C:\\Users\\ADMIN\\AppData\\Local\\Temp\\sneakershop-upgrade-regression-classic\\execution\\replay\\evidence\\admin-crud.json'",
+    "status": "Không đạt"
+  }
+]

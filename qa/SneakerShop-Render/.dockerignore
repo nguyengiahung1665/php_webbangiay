@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.git
+vendor
+node_modules
+storage/**
+bootstrap/cache/*.php
+public/hot
+public/storage

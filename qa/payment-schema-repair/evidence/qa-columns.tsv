@@ -1,0 +1,351 @@
+﻿audit_logs	action	varchar(60)	NO	<NULL>	
+audit_logs	actor_id	bigint unsigned	YES	<NULL>	
+audit_logs	actor_role	varchar(12)	NO	<NULL>	
+audit_logs	created_at	timestamp	NO	<NULL>	
+audit_logs	guest_id	char(36)	YES	<NULL>	
+audit_logs	id	bigint unsigned	NO	<NULL>	auto_increment
+audit_logs	metadata	json	YES	<NULL>	
+audit_logs	request_id	char(36)	NO	<NULL>	
+audit_logs	resource_id	bigint unsigned	YES	<NULL>	
+audit_logs	resource_type	varchar(30)	NO	<NULL>	
+bank_transfer_settings	account_name	text	YES	<NULL>	
+bank_transfer_settings	account_number	text	YES	<NULL>	
+bank_transfer_settings	bank_name	varchar(100)	YES	<NULL>	
+bank_transfer_settings	created_at	timestamp	YES	<NULL>	
+bank_transfer_settings	enabled	tinyint(1)	NO	0	
+bank_transfer_settings	hold_minutes	smallint unsigned	YES	<NULL>	
+bank_transfer_settings	id	tinyint unsigned	NO	<NULL>	
+bank_transfer_settings	updated_at	timestamp	YES	<NULL>	
+bank_transfer_settings	vietqr_bin	char(6)	YES	<NULL>	
+brands	created_at	timestamp	YES	<NULL>	
+brands	id	bigint unsigned	NO	<NULL>	auto_increment
+brands	logo	varchar(255)	YES	<NULL>	
+brands	name	varchar(255)	NO	<NULL>	
+brands	slug	varchar(255)	NO	<NULL>	
+brands	status	tinyint(1)	NO	1	
+brands	updated_at	timestamp	YES	<NULL>	
+cache	expiration	bigint	NO	<NULL>	
+cache	key	varchar(255)	NO	<NULL>	
+cache	value	mediumtext	NO	<NULL>	
+cache_locks	expiration	bigint	NO	<NULL>	
+cache_locks	key	varchar(255)	NO	<NULL>	
+cache_locks	owner	varchar(255)	NO	<NULL>	
+cart_items	created_at	timestamp	YES	<NULL>	
+cart_items	id	bigint unsigned	NO	<NULL>	auto_increment
+cart_items	product_color_id	bigint unsigned	YES	<NULL>	
+cart_items	product_id	bigint unsigned	NO	<NULL>	
+cart_items	product_size_id	bigint unsigned	YES	<NULL>	
+cart_items	product_variant_id	bigint unsigned	YES	<NULL>	
+cart_items	quantity	int	NO	1	
+cart_items	updated_at	timestamp	YES	<NULL>	
+cart_items	user_id	bigint unsigned	NO	<NULL>	
+categories	created_at	timestamp	YES	<NULL>	
+categories	description	text	YES	<NULL>	
+categories	id	bigint unsigned	NO	<NULL>	auto_increment
+categories	image	varchar(255)	YES	<NULL>	
+categories	name	varchar(255)	NO	<NULL>	
+categories	slug	varchar(255)	NO	<NULL>	
+categories	status	tinyint(1)	NO	1	
+categories	updated_at	timestamp	YES	<NULL>	
+customer_activity	action	varchar(60)	NO	<NULL>	
+customer_activity	actor_id	bigint unsigned	YES	<NULL>	
+customer_activity	actor_role	varchar(12)	NO	<NULL>	
+customer_activity	created_at	timestamp	NO	<NULL>	
+customer_activity	guest_id	char(36)	YES	<NULL>	
+customer_activity	id	bigint unsigned	NO	<NULL>	auto_increment
+customer_activity	metadata	json	YES	<NULL>	
+customer_activity	request_id	char(36)	NO	<NULL>	
+customer_activity	resource_id	bigint unsigned	YES	<NULL>	
+customer_activity	resource_type	varchar(30)	NO	<NULL>	
+failed_jobs	connection	varchar(255)	NO	<NULL>	
+failed_jobs	exception	longtext	NO	<NULL>	
+failed_jobs	failed_at	timestamp	NO	CURRENT_TIMESTAMP	DEFAULT_GENERATED
+failed_jobs	id	bigint unsigned	NO	<NULL>	auto_increment
+failed_jobs	payload	longtext	NO	<NULL>	
+failed_jobs	queue	varchar(255)	NO	<NULL>	
+failed_jobs	uuid	varchar(255)	NO	<NULL>	
+job_batches	cancelled_at	int	YES	<NULL>	
+job_batches	created_at	int	NO	<NULL>	
+job_batches	failed_job_ids	longtext	NO	<NULL>	
+job_batches	failed_jobs	int	NO	<NULL>	
+job_batches	finished_at	int	YES	<NULL>	
+job_batches	id	varchar(255)	NO	<NULL>	
+job_batches	name	varchar(255)	NO	<NULL>	
+job_batches	options	mediumtext	YES	<NULL>	
+job_batches	pending_jobs	int	NO	<NULL>	
+job_batches	total_jobs	int	NO	<NULL>	
+jobs	attempts	smallint unsigned	NO	<NULL>	
+jobs	available_at	int unsigned	NO	<NULL>	
+jobs	created_at	int unsigned	NO	<NULL>	
+jobs	id	bigint unsigned	NO	<NULL>	auto_increment
+jobs	payload	longtext	NO	<NULL>	
+jobs	queue	varchar(255)	NO	<NULL>	
+jobs	reserved_at	int unsigned	YES	<NULL>	
+loyalty_ledger	created_at	timestamp	NO	<NULL>	
+loyalty_ledger	event_key	varchar(80)	NO	<NULL>	
+loyalty_ledger	event_type	varchar(20)	NO	<NULL>	
+loyalty_ledger	id	bigint unsigned	NO	<NULL>	auto_increment
+loyalty_ledger	order_id	bigint unsigned	YES	<NULL>	
+loyalty_ledger	orders_delta	smallint	NO	<NULL>	
+loyalty_ledger	spend_delta	bigint	NO	<NULL>	
+loyalty_ledger	tier_after	varchar(60)	YES	<NULL>	
+loyalty_ledger	tier_before	varchar(60)	YES	<NULL>	
+loyalty_ledger	user_id	bigint unsigned	NO	<NULL>	
+loyalty_tiers	active	tinyint(1)	NO	1	
+loyalty_tiers	created_at	timestamp	YES	<NULL>	
+loyalty_tiers	discount_type	varchar(10)	NO	percent	
+loyalty_tiers	discount_value	bigint unsigned	NO	0	
+loyalty_tiers	ends_at	timestamp	YES	<NULL>	
+loyalty_tiers	id	bigint unsigned	NO	<NULL>	auto_increment
+loyalty_tiers	is_vip	tinyint(1)	NO	0	
+loyalty_tiers	max_discount	bigint unsigned	YES	<NULL>	
+loyalty_tiers	min_orders	int unsigned	NO	0	
+loyalty_tiers	min_spend	bigint unsigned	NO	0	
+loyalty_tiers	name	varchar(60)	NO	<NULL>	
+loyalty_tiers	priority	int unsigned	NO	<NULL>	
+loyalty_tiers	starts_at	timestamp	YES	<NULL>	
+loyalty_tiers	updated_at	timestamp	YES	<NULL>	
+migrations	batch	int	NO	<NULL>	
+migrations	id	int unsigned	NO	<NULL>	auto_increment
+migrations	migration	varchar(255)	NO	<NULL>	
+order_events	action	varchar(40)	NO	<NULL>	
+order_events	actor_id	bigint unsigned	YES	<NULL>	
+order_events	created_at	timestamp	NO	<NULL>	
+order_events	from_status	varchar(20)	YES	<NULL>	
+order_events	id	bigint unsigned	NO	<NULL>	auto_increment
+order_events	order_id	bigint unsigned	NO	<NULL>	
+order_events	source	varchar(20)	NO	<NULL>	
+order_events	to_status	varchar(20)	NO	<NULL>	
+order_items	created_at	timestamp	YES	<NULL>	
+order_items	id	bigint unsigned	NO	<NULL>	auto_increment
+order_items	order_id	bigint unsigned	NO	<NULL>	
+order_items	product_color_id	bigint unsigned	YES	<NULL>	
+order_items	product_id	bigint unsigned	NO	<NULL>	
+order_items	product_name	varchar(255)	NO	<NULL>	
+order_items	product_price	decimal(12,0)	NO	<NULL>	
+order_items	product_size_id	bigint unsigned	YES	<NULL>	
+order_items	product_variant_id	bigint unsigned	YES	<NULL>	
+order_items	quantity	int	NO	<NULL>	
+order_items	updated_at	timestamp	YES	<NULL>	
+order_items	variant_color_code	varchar(255)	YES	<NULL>	
+order_items	variant_color_name	varchar(255)	YES	<NULL>	
+order_items	variant_size	varchar(255)	YES	<NULL>	
+order_items	variant_sku	varchar(255)	YES	<NULL>	
+order_payment_receipts	id	bigint unsigned	NO	<NULL>	auto_increment
+order_payment_receipts	image_digest	char(64)	NO	<NULL>	
+order_payment_receipts	manual_review	tinyint(1)	NO	0	
+order_payment_receipts	ocr_amount	bigint unsigned	YES	<NULL>	
+order_payment_receipts	ocr_bank_matches	tinyint(1)	YES	<NULL>	
+order_payment_receipts	ocr_observed_at	timestamp	YES	<NULL>	
+order_payment_receipts	ocr_recipient_matches	tinyint(1)	YES	<NULL>	
+order_payment_receipts	ocr_reference	varchar(40)	YES	<NULL>	
+order_payment_receipts	ocr_transaction_digest	char(64)	YES	<NULL>	
+order_payment_receipts	order_id	bigint unsigned	NO	<NULL>	
+order_payment_receipts	path	varchar(255)	NO	<NULL>	
+order_payment_receipts	rejected_at	timestamp	YES	<NULL>	
+order_payment_receipts	rejected_by	bigint unsigned	YES	<NULL>	
+order_payment_receipts	result	varchar(25)	NO	<NULL>	
+order_payment_receipts	uploaded_at	timestamp	NO	<NULL>	
+order_payments	bank_snapshot	text	YES	<NULL>	
+order_payments	bank_transaction_digest	char(64)	YES	<NULL>	
+order_payments	created_at	timestamp	YES	<NULL>	
+order_payments	expected_amount	bigint unsigned	NO	<NULL>	
+order_payments	expires_at	timestamp	YES	<NULL>	
+order_payments	order_id	bigint unsigned	NO	<NULL>	
+order_payments	reference	varchar(40)	YES	<NULL>	
+order_payments	reported_at	timestamp	YES	<NULL>	
+order_payments	status	varchar(25)	NO	<NULL>	
+order_payments	updated_at	timestamp	YES	<NULL>	
+order_payments	verified_at	timestamp	YES	<NULL>	
+order_payments	verified_by	bigint unsigned	YES	<NULL>	
+orders	address	text	NO	<NULL>	
+orders	cancellation_reason	varchar(550)	YES	<NULL>	
+orders	cancelled_at	timestamp	YES	<NULL>	
+orders	cancelled_by	bigint unsigned	YES	<NULL>	
+orders	checkout_key	char(36)	YES	<NULL>	
+orders	completed_at	timestamp	YES	<NULL>	
+orders	created_at	timestamp	YES	<NULL>	
+orders	customer_received_at	timestamp	YES	<NULL>	
+orders	customer_received_by	bigint unsigned	YES	<NULL>	
+orders	discount_total	bigint unsigned	NO	0	
+orders	email	varchar(255)	NO	<NULL>	
+orders	full_name	varchar(255)	NO	<NULL>	
+orders	id	bigint unsigned	NO	<NULL>	auto_increment
+orders	note	text	YES	<NULL>	
+orders	order_code	varchar(255)	NO	<NULL>	
+orders	order_subtotal	bigint unsigned	YES	<NULL>	
+orders	payment_method	varchar(255)	NO	cod	
+orders	phone	varchar(20)	NO	<NULL>	
+orders	pricing_snapshot	json	YES	<NULL>	
+orders	shipping_fee	decimal(12,0)	NO	0	
+orders	shop_delivered_at	timestamp	YES	<NULL>	
+orders	shop_delivered_by	bigint unsigned	YES	<NULL>	
+orders	status	varchar(255)	NO	pending	
+orders	total_price	decimal(12,0)	NO	<NULL>	
+orders	updated_at	timestamp	YES	<NULL>	
+orders	user_id	bigint unsigned	NO	<NULL>	
+password_reset_tokens	created_at	timestamp	YES	<NULL>	
+password_reset_tokens	email	varchar(255)	NO	<NULL>	
+password_reset_tokens	token	varchar(255)	NO	<NULL>	
+personal_access_tokens	abilities	text	YES	<NULL>	
+personal_access_tokens	created_at	timestamp	YES	<NULL>	
+personal_access_tokens	expires_at	timestamp	YES	<NULL>	
+personal_access_tokens	id	bigint unsigned	NO	<NULL>	auto_increment
+personal_access_tokens	last_used_at	timestamp	YES	<NULL>	
+personal_access_tokens	name	text	NO	<NULL>	
+personal_access_tokens	token	varchar(64)	NO	<NULL>	
+personal_access_tokens	tokenable_id	bigint unsigned	NO	<NULL>	
+personal_access_tokens	tokenable_type	varchar(255)	NO	<NULL>	
+personal_access_tokens	updated_at	timestamp	YES	<NULL>	
+product_colors	color_code	varchar(20)	YES	<NULL>	
+product_colors	color_name	varchar(255)	NO	<NULL>	
+product_colors	created_at	timestamp	YES	<NULL>	
+product_colors	id	bigint unsigned	NO	<NULL>	auto_increment
+product_colors	product_id	bigint unsigned	NO	<NULL>	
+product_colors	stock	int	NO	0	
+product_colors	updated_at	timestamp	YES	<NULL>	
+product_images	created_at	timestamp	YES	<NULL>	
+product_images	id	bigint unsigned	NO	<NULL>	auto_increment
+product_images	image	varchar(255)	NO	<NULL>	
+product_images	product_id	bigint unsigned	NO	<NULL>	
+product_images	sort_order	int	NO	0	
+product_images	updated_at	timestamp	YES	<NULL>	
+product_sizes	created_at	timestamp	YES	<NULL>	
+product_sizes	id	bigint unsigned	NO	<NULL>	auto_increment
+product_sizes	product_id	bigint unsigned	NO	<NULL>	
+product_sizes	size	varchar(20)	NO	<NULL>	
+product_sizes	stock	int	NO	0	
+product_sizes	updated_at	timestamp	YES	<NULL>	
+product_variants	color_code	varchar(255)	YES	<NULL>	
+product_variants	color_name	varchar(255)	YES	<NULL>	
+product_variants	created_at	timestamp	YES	<NULL>	
+product_variants	deleted_at	timestamp	YES	<NULL>	
+product_variants	id	bigint unsigned	NO	<NULL>	auto_increment
+product_variants	price	decimal(12,0)	NO	0	
+product_variants	product_id	bigint unsigned	NO	<NULL>	
+product_variants	sale_price	decimal(12,0)	YES	<NULL>	
+product_variants	size	varchar(255)	YES	<NULL>	
+product_variants	sku	varchar(255)	YES	<NULL>	
+product_variants	status	tinyint(1)	NO	1	
+product_variants	stock	int unsigned	NO	0	
+product_variants	updated_at	timestamp	YES	<NULL>	
+product_visual_index	colors	varchar(64)	NO	<NULL>	
+product_visual_index	digest	char(64)	NO	<NULL>	
+product_visual_index	edges	varchar(144)	NO	<NULL>	
+product_visual_index	id	bigint unsigned	NO	<NULL>	auto_increment
+product_visual_index	product_id	bigint unsigned	NO	<NULL>	
+product_visual_index	product_image_id	bigint unsigned	YES	<NULL>	
+product_visual_index	source_path	varchar(500)	NO	<NULL>	
+products	brand_id	bigint unsigned	NO	<NULL>	
+products	category_id	bigint unsigned	NO	<NULL>	
+products	created_at	timestamp	YES	<NULL>	
+products	deleted_at	timestamp	YES	<NULL>	
+products	description	text	YES	<NULL>	
+products	featured	tinyint(1)	NO	0	
+products	id	bigint unsigned	NO	<NULL>	auto_increment
+products	name	varchar(255)	NO	<NULL>	
+products	price	decimal(12,0)	NO	<NULL>	
+products	sale_price	decimal(12,0)	YES	<NULL>	
+products	slug	varchar(255)	NO	<NULL>	
+products	status	tinyint(1)	NO	1	
+products	thumbnail	varchar(255)	YES	<NULL>	
+products	updated_at	timestamp	YES	<NULL>	
+promotion_redemptions	created_at	timestamp	NO	<NULL>	
+promotion_redemptions	discount	bigint unsigned	NO	<NULL>	
+promotion_redemptions	id	bigint unsigned	NO	<NULL>	auto_increment
+promotion_redemptions	order_id	bigint unsigned	NO	<NULL>	
+promotion_redemptions	promotion_id	bigint unsigned	NO	<NULL>	
+promotion_redemptions	user_id	bigint unsigned	NO	<NULL>	
+promotions	active	tinyint(1)	NO	1	
+promotions	audience	varchar(20)	NO	all	
+promotions	brand_ids	json	YES	<NULL>	
+promotions	category_ids	json	YES	<NULL>	
+promotions	code	varchar(40)	YES	<NULL>	
+promotions	created_at	timestamp	YES	<NULL>	
+promotions	customer_limit	int unsigned	YES	<NULL>	
+promotions	description	text	YES	<NULL>	
+promotions	discount_type	varchar(10)	NO	<NULL>	
+promotions	discount_value	bigint unsigned	NO	<NULL>	
+promotions	ends_at	timestamp	YES	<NULL>	
+promotions	id	bigint unsigned	NO	<NULL>	auto_increment
+promotions	max_discount	bigint unsigned	YES	<NULL>	
+promotions	min_order	bigint unsigned	NO	0	
+promotions	name	varchar(120)	NO	<NULL>	
+promotions	product_ids	json	YES	<NULL>	
+promotions	redeemed_count	int unsigned	NO	0	
+promotions	starts_at	timestamp	YES	<NULL>	
+promotions	updated_at	timestamp	YES	<NULL>	
+promotions	usage_limit	int unsigned	YES	<NULL>	
+reviews	comment	text	YES	<NULL>	
+reviews	created_at	timestamp	YES	<NULL>	
+reviews	id	bigint unsigned	NO	<NULL>	auto_increment
+reviews	product_id	bigint unsigned	NO	<NULL>	
+reviews	rating	int	NO	<NULL>	
+reviews	updated_at	timestamp	YES	<NULL>	
+reviews	user_id	bigint unsigned	NO	<NULL>	
+sessions	id	varchar(255)	NO	<NULL>	
+sessions	ip_address	varchar(45)	YES	<NULL>	
+sessions	last_activity	int	NO	<NULL>	
+sessions	payload	longtext	NO	<NULL>	
+sessions	user_agent	text	YES	<NULL>	
+sessions	user_id	bigint unsigned	YES	<NULL>	
+support_ai_questions	created_at	timestamp	NO	<NULL>	
+support_ai_questions	id	bigint unsigned	NO	<NULL>	auto_increment
+support_ai_questions	result	varchar(20)	NO	<NULL>	
+support_ai_questions	topic	varchar(30)	NO	<NULL>	
+support_conversations	admin_read_message_id	bigint unsigned	NO	0	
+support_conversations	code	char(36)	NO	<NULL>	
+support_conversations	created_at	timestamp(6)	YES	<NULL>	
+support_conversations	customer_read_message_id	bigint unsigned	NO	0	
+support_conversations	guest_key	char(36)	YES	<NULL>	
+support_conversations	id	bigint unsigned	NO	<NULL>	auto_increment
+support_conversations	last_admin_message_id	bigint unsigned	NO	0	
+support_conversations	last_customer_message_id	bigint unsigned	NO	0	
+support_conversations	resolved_at	timestamp	YES	<NULL>	
+support_conversations	updated_at	timestamp(6)	YES	<NULL>	
+support_conversations	user_id	bigint unsigned	YES	<NULL>	
+support_messages	body	text	NO	<NULL>	
+support_messages	created_at	timestamp(6)	NO	<NULL>	
+support_messages	id	bigint unsigned	NO	<NULL>	auto_increment
+support_messages	role	varchar(12)	NO	<NULL>	
+support_messages	sender_id	bigint unsigned	YES	<NULL>	
+support_messages	support_conversation_id	bigint unsigned	NO	<NULL>	
+users	address	text	YES	<NULL>	
+users	address_detail	varchar(255)	YES	<NULL>	
+users	avatar_path	varchar(255)	YES	<NULL>	
+users	created_at	timestamp	YES	<NULL>	
+users	email	varchar(255)	NO	<NULL>	
+users	email_verified_at	timestamp	YES	<NULL>	
+users	gender	varchar(10)	YES	<NULL>	
+users	id	bigint unsigned	NO	<NULL>	auto_increment
+users	is_admin	tinyint(1)	NO	0	
+users	last_login_at	timestamp	YES	<NULL>	
+users	locked_at	timestamp	YES	<NULL>	
+users	name	varchar(255)	NO	<NULL>	
+users	password	varchar(255)	NO	<NULL>	
+users	phone	varchar(20)	YES	<NULL>	
+users	province_code	varchar(10)	YES	<NULL>	
+users	province_name	varchar(255)	YES	<NULL>	
+users	remember_token	varchar(100)	YES	<NULL>	
+users	updated_at	timestamp	YES	<NULL>	
+users	ward_code	varchar(10)	YES	<NULL>	
+users	ward_name	varchar(255)	YES	<NULL>	
+visitor_page_views	created_at	timestamp	NO	<NULL>	
+visitor_page_views	id	bigint unsigned	NO	<NULL>	auto_increment
+visitor_page_views	path	varchar(255)	NO	<NULL>	
+visitor_page_views	path_hash	char(40)	NO	<NULL>	
+visitor_page_views	product_id	bigint unsigned	YES	<NULL>	
+visitor_page_views	time_bucket	bigint unsigned	NO	<NULL>	
+visitor_page_views	user_id	bigint unsigned	YES	<NULL>	
+visitor_page_views	visit_id	char(36)	NO	<NULL>	
+visitor_sessions	device	varchar(12)	NO	<NULL>	
+visitor_sessions	id	char(36)	NO	<NULL>	
+visitor_sessions	last_seen_at	timestamp	NO	<NULL>	
+visitor_sessions	started_at	timestamp	NO	<NULL>	
+visitor_sessions	user_id	bigint unsigned	YES	<NULL>	
+visitor_sessions	visitor_id	char(36)	NO	<NULL>	
+wishlists	created_at	timestamp	YES	<NULL>	
+wishlists	id	bigint unsigned	NO	<NULL>	auto_increment
+wishlists	product_id	bigint unsigned	NO	<NULL>	
+wishlists	updated_at	timestamp	YES	<NULL>	
+wishlists	user_id	bigint unsigned	NO	<NULL>	

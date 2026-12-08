@@ -1,0 +1,90 @@
+[
+  {
+    "id": "TC_REV_005",
+    "viewport": "1440x900",
+    "steps": "Guest session, real CSRF token, POST review; reject 419 as success",
+    "observed": "{\"http\":302,\"redirect\":\"http://127.0.0.1:8111/dang-nhap\",\"csrf\":\"valid guest session\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  },
+  {
+    "id": "TC_CART_009 TC_PDP_002 TC_PDP_004 TC_CHK_001 TC_CHK_004 TC_CHK_006",
+    "viewport": "1440x900",
+    "steps": "Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order",
+    "observed": "{\"order_id\":37,\"sku\":\"QA-SKU-1-42-BLACK\",\"unit_price\":499999,\"shipping\":30000,\"total\":529999}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  },
+  {
+    "id": "TC_BOT_001 TC_BOT_004 TC_BOT_005 TC_BOT_006",
+    "viewport": "1440x900",
+    "steps": "Mock HTML reply, HTTP 422/503/429; verify text-only DOM and re-enabled send button",
+    "observed": "{\"mocked_http\":[200,422,503,429],\"html_elements\":0,\"send_enabled\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  },
+  {
+    "id": "TC_REV_005",
+    "viewport": "390x844",
+    "steps": "Guest session, real CSRF token, POST review; reject 419 as success",
+    "observed": "{\"http\":302,\"redirect\":\"http://127.0.0.1:8111/dang-nhap\",\"csrf\":\"valid guest session\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  },
+  {
+    "id": "TC_UI_002 TC_UI_003 TC_CAT_001",
+    "viewport": "390x844",
+    "steps": "Open/close mobile menu, search, and filter drawer using real clicks",
+    "observed": "{\"viewport\":390,\"width\":390}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  },
+  {
+    "id": "TC_CART_009 TC_PDP_002 TC_PDP_004 TC_CHK_001 TC_CHK_004 TC_CHK_006",
+    "viewport": "390x844",
+    "steps": "Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order",
+    "observed": "{\"order_id\":38,\"sku\":\"QA-SKU-1-42-BLACK\",\"unit_price\":499999,\"shipping\":30000,\"total\":529999}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  },
+  {
+    "id": "TC_BOT_001 TC_BOT_004 TC_BOT_005 TC_BOT_006",
+    "viewport": "390x844",
+    "steps": "Mock HTML reply, HTTP 422/503/429; verify text-only DOM and re-enabled send button",
+    "observed": "{\"mocked_http\":[200,422,503,429],\"html_elements\":0,\"send_enabled\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  },
+  {
+    "id": "TC_REV_005",
+    "viewport": "320x568",
+    "steps": "Guest session, real CSRF token, POST review; reject 419 as success",
+    "observed": "{\"http\":302,\"redirect\":\"http://127.0.0.1:8111/dang-nhap\",\"csrf\":\"valid guest session\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  },
+  {
+    "id": "TC_UI_002 TC_UI_003 TC_CAT_001",
+    "viewport": "320x568",
+    "steps": "Open/close mobile menu, search, and filter drawer using real clicks",
+    "observed": "{\"viewport\":320,\"width\":320}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  },
+  {
+    "id": "TC_CART_009 TC_PDP_002 TC_PDP_004 TC_CHK_001 TC_CHK_004 TC_CHK_006",
+    "viewport": "320x568",
+    "steps": "Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order",
+    "observed": "{\"order_id\":39,\"sku\":\"QA-SKU-1-42-BLACK\",\"unit_price\":499999,\"shipping\":30000,\"total\":529999}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  },
+  {
+    "id": "TC_BOT_001 TC_BOT_004 TC_BOT_005 TC_BOT_006",
+    "viewport": "320x568",
+    "steps": "Mock HTML reply, HTTP 422/503/429; verify text-only DOM and re-enabled send button",
+    "observed": "{\"mocked_http\":[200,422,503,429],\"html_elements\":0,\"send_enabled\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:44:35+00:00"
+  }
+]

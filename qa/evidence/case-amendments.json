@@ -1,0 +1,10 @@
+[
+  {
+    "id": "TC_BOT_007",
+    "title": "Route dev không còn công khai; widget trang chủ vẫn hoạt động",
+    "reason": "Theo yêu cầu rà soát, chọn bỏ route chatbot-test thiếu view thay vì tạo trang dev công khai.",
+    "steps": ["GET /chatbot-test", "GET / và mở/đóng widget", "Gửi tin qua dịch vụ mock; kiểm nút gửi hoạt động lại sau lỗi"],
+    "expected": ["HTTP 404 cho route dev", "Trang chủ HTTP 200", "Widget hoạt động và không tạo HTML từ tin nhắn"],
+    "original_workbook_modified": false
+  }
+]

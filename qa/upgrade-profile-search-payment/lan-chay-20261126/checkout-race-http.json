@@ -1,0 +1,32 @@
+{
+  "stock": [
+    {
+      "method": "cod",
+      "status": 201,
+      "id": 43,
+      "errors": []
+    },
+    {
+      "method": "bank_transfer",
+      "status": 422,
+      "id": null,
+      "errors": [
+        "cart"
+      ]
+    }
+  ],
+  "repeated": [
+    {
+      "method": "cod",
+      "status": 201,
+      "id": 44,
+      "errors": []
+    },
+    {
+      "method": "cod",
+      "status": 201,
+      "id": 44,
+      "errors": []
+    }
+  ]
+}

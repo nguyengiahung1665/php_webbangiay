@@ -1,0 +1,90 @@
+﻿[
+    {
+        "sha256":  "240A3E0D37D2E86B614063F5347EB02D4F99CA6C254DE6B82871FF8D95532A7D",
+        "path":  ".gitignore"
+    },
+    {
+        "sha256":  "BD5B73CB7485F6539935F40E57E5D868C40D1B447128F0AE4DC59735BA1899C1",
+        "path":  "products\\adidas-crazyflight.jpg"
+    },
+    {
+        "sha256":  "98D131440E5BBA92755A0A0EDE12BF4218A99BC1410767601409898634BD29DA",
+        "path":  "products\\adidas-gamecourt-2.jpg"
+    },
+    {
+        "sha256":  "27C22716FAD93D65D7E491E85B01599227317B15552D2EA77A1DBAE0231664B8",
+        "path":  "products\\adidas-predator-edge.jpg"
+    },
+    {
+        "sha256":  "B7F65408C58BB4FA2FA8485691F25D4B48B2F82280F146B7002B6FED81AFDB50",
+        "path":  "products\\adidas-samba-og.jpg"
+    },
+    {
+        "sha256":  "E8F4E7D4EC9735B3010886E4CF37A7905FE8800CCFE13C8F54719D3C9C04B027",
+        "path":  "products\\adidas-ultraboost-23.jpg"
+    },
+    {
+        "sha256":  "6AB8B6D0DD7AACA71E47322DE4BCD6B027BD8135B85D5AF3AABC9AFC70247BC4",
+        "path":  "products\\adidas-ultraboost-light.jpg"
+    },
+    {
+        "sha256":  "621A5AF559763D5BF6C997AD64C00279C93D595D62260FCE633CE23638E96661",
+        "path":  "products\\converse-chuck-70-premium.jpg"
+    },
+    {
+        "sha256":  "DDFA0C51F76415CEC6A4CFA8A0BAA3FBBFDE0F0A40F1DDA88ECE1F1B97A6FC7F",
+        "path":  "products\\converse-run-star-hike.jpg"
+    },
+    {
+        "sha256":  "ABDCBE68367795E58259318D4691FDED54D120E0A6A1187EE53C02568D8EE44F",
+        "path":  "products\\default.jpg"
+    },
+    {
+        "sha256":  "E327DF898218DDE6A8FF4D99D950D1BAE3C24CA592A87EFD350A2D8B644E01FB",
+        "path":  "products\\nike-air-force-1-low.jpg"
+    },
+    {
+        "sha256":  "CD441FA011504CCAC17153FA5EBDAEFA475327C6AE70B60E9650E698D7EF7F0B",
+        "path":  "products\\nike-air-zoom-pegasus-40.jpg"
+    },
+    {
+        "sha256":  "29E0F7EF956C0534A6805A1A4FF342A82B775E1156693FDC05FAA73C9E5EFE13",
+        "path":  "products\\nike-court-vision-low.jpg"
+    },
+    {
+        "sha256":  "99C90172AE72B8C5F6490BDDB7266D5D92DCF4DB0B0DFE34A354F5976A2F4930",
+        "path":  "products\\nike-flex-experience-12.jpg"
+    },
+    {
+        "sha256":  "99C3EC64F771340D6D4A32812C2DB6BDDEFBBAE8F6B7E8D580683E84895AEB18",
+        "path":  "products\\nike-kyrie-infinity.jpg"
+    },
+    {
+        "sha256":  "756B3B755F9B73C0B6F80FF9992409F39F24F3128212BA0CA9B67B6CD10F9F40",
+        "path":  "products\\nike-lebron-xx.jpg"
+    },
+    {
+        "sha256":  "4E13245059919AD4F64E51A58968B99BEE6A1DB13976CB21B5975CD5D7F16030",
+        "path":  "products\\nike-metcon-9.jpg"
+    },
+    {
+        "sha256":  "9FE41ED1404735101603CE6AF129A698C0695E99E86BCEABD6CB64927F8E126F",
+        "path":  "products\\puma-future-9.jpg"
+    },
+    {
+        "sha256":  "02F9474D665072F2719F1E5F0AF82987E452BCA0558A526F40BB41E29F731750",
+        "path":  "products\\puma-ignite-elevate.jpg"
+    },
+    {
+        "sha256":  "619F721FB2ABF9342DF1147A3E3DD5F8A8B9578563B53C66A65D3808A5CA74B4",
+        "path":  "products\\puma-rs-x.jpg"
+    },
+    {
+        "sha256":  "AE131F6ECF0CCAE941E728D0A97EF519D0A35D0F74EC231422177DBF325DE102",
+        "path":  "products\\vans-old-skool.jpg"
+    },
+    {
+        "sha256":  "2CA06C4796A6CE3D41388C7B73239512A665C8FD4FF42A08C091B6B83A385E3E",
+        "path":  "products\\vans-ultrarange-rapidweld.jpg"
+    }
+]

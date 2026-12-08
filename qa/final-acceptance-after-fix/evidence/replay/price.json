@@ -1,0 +1,26 @@
+[
+  {
+    "id": "AUDIT_SKU_PRICE_CART TC_CART_009",
+    "viewport": "1440x900",
+    "steps": "Chọn size 42/Black, số lượng 2, thêm từ PDP và đọc dòng giỏ, phí ship, tổng",
+    "observed": "{\"before\":{\"parent\":500000,\"sku_price\":650000,\"stock\":5,\"orders\":0,\"items\":[]},\"price\":\"650,000₫\",\"subtotal\":\"1,300,000₫\",\"ship\":\"Phí vận chuyển\\nMiễn phí\",\"total\":\"Tổng cộng\\n1,300,000₫\",\"image\":\"price-cart.png\",\"slug\":\"qa-price-822dd9be9b\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:33:09.133709+00:00"
+  },
+  {
+    "id": "AUDIT_SKU_PRICE_ORDER",
+    "viewport": "1440x900",
+    "steps": "Mở checkout từ giỏ, kiểm tổng; đặt COD; kiểm dòng SQL và API đơn bằng token tạm",
+    "observed": "{\"orderId\":207,\"summary\":[\"Tạm tính\\n1,300,000₫\",\"Phí vận chuyển\\nMiễn phí\"],\"total\":\"Tổng cộng\\n1,300,000₫\",\"image\":\"price-checkout.png\",\"before\":{\"parent\":500000,\"sku_price\":650000,\"stock\":5,\"orders\":0,\"items\":[]},\"after\":{\"parent\":500000,\"sku_price\":650000,\"stock\":3,\"orders\":1,\"items\":[{\"order_id\":207,\"code\":\"DH20261121ARPYPINV\",\"status\":\"pending\",\"name\":\"QA SKU price 822dd9be9b\",\"sku\":\"PRICE-822dd9be9b\",\"size\":\"42\",\"color\":\"Black\",\"quantity\":2,\"price\":650000,\"ship\":0,\"total\":1300000}]},\"api\":{\"http\":200,\"unit\":650000,\"quantity\":2,\"total\":1300000,\"ship\":0}}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:33:09.133709+00:00"
+  },
+  {
+    "id": "AUDIT_REPLAY_CHECKOUT",
+    "viewport": "1440x900",
+    "steps": "Gửi lại POST checkout với CSRF hợp lệ, đọc tồn và số đơn sau lặp",
+    "observed": "{\"http\":302,\"location\":\"/dat-hang/thanh-cong/207\",\"stockBefore\":3,\"stockAfter\":3,\"ordersBefore\":1,\"ordersAfter\":1}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:33:09.133709+00:00"
+  }
+]

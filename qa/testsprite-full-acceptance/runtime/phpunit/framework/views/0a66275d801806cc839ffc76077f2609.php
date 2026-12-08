@@ -1,0 +1,2 @@
+<form class="order-reorder" method="POST" action="<?php echo e(route('orders.reorder', $order->id)); ?>"><?php echo csrf_field(); ?><button class="btn btn-secondary btn-sm">Mua lại</button></form>
+<?php /**PATH C:\laragon\www\LTMNM_WebBanGiay-main\resources\views/orders/reorder.blade.php ENDPATH**/ ?>

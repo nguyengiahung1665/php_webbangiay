@@ -1,0 +1,112 @@
+[
+  {
+    "name": "COD checkout, countdown 5 to 1 and home",
+    "result": "passed",
+    "details": {
+      "success": "/dat-hang/thanh-cong/3",
+      "observed": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "home": true
+    }
+  },
+  {
+    "name": "COD success links cancel countdown",
+    "result": "passed",
+    "details": {
+      "links": 2
+    }
+  },
+  {
+    "name": "Bank checkout, dynamic QR and copy",
+    "result": "passed",
+    "details": {
+      "paymentPath": "/don-hang/4/thanh-toan",
+      "amount": "1820000",
+      "reference": "SNKF30A90A504C9CED5"
+    }
+  },
+  {
+    "name": "Bank QR at five responsive viewports",
+    "result": "passed",
+    "details": [
+      {
+        "width": 1440,
+        "height": 900,
+        "overflow": 0,
+        "qrWidth": 285,
+        "qrFits": true,
+        "file": "qr-1440x900.png"
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "overflow": 0,
+        "qrWidth": 285,
+        "qrFits": true,
+        "file": "qr-1024x768.png"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "overflow": 0,
+        "qrWidth": 241.875,
+        "qrFits": true,
+        "file": "qr-768x1024.png"
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "qrWidth": 285,
+        "qrFits": true,
+        "file": "qr-390x844.png"
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "overflow": 0,
+        "qrWidth": 262,
+        "qrFits": true,
+        "file": "qr-320x568.png"
+      }
+    ]
+  },
+  {
+    "name": "CSRF and cross-customer receipt upload",
+    "result": "passed",
+    "details": {
+      "csrf": 419,
+      "otherQr": 404,
+      "otherUpload": 404
+    }
+  },
+  {
+    "name": "Mobile receipt preview, upload and manual review",
+    "result": "passed",
+    "details": {
+      "status": "awaiting_verification",
+      "screenshot": "receipt-preview-390x844.png"
+    }
+  },
+  {
+    "name": "Admin reconciles and customer auto-navigates to success",
+    "result": "passed",
+    "details": {
+      "paid": true,
+      "success": true,
+      "home": true
+    }
+  },
+  {
+    "name": "Browser exceptions",
+    "result": "passed",
+    "details": {
+      "jsExceptions": 0
+    }
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "checkedAt": "2026-11-26T12:10:02.333Z",
+  "environmentOnly": true,
+  "reports": [
+    {
+      "origin": "http://127.0.0.1:8000",
+      "home": 200,
+      "health": 200,
+      "qaFixture": {
+        "path": "/san-pham/qa-race-2a378ec6",
+        "status": 404,
+        "titleMatches": false
+      },
+      "assets": [
+        {
+          "kind": "CSS",
+          "path": "/build/assets/app-DVXGPpnu.css",
+          "status": 200,
+          "type": "text/css; charset=UTF-8",
+          "bytes": 105995
+        },
+        {
+          "kind": "JavaScript",
+          "path": "/build/assets/app-CCbCH9u6.js",
+          "status": 200,
+          "type": "application/javascript",
+          "bytes": 281250
+        },
+        {
+          "kind": "JPEG catalog QA",
+          "path": "/storage/products/nike-air-zoom-pegasus-40.jpg",
+          "status": 200,
+          "type": "image/jpeg",
+          "bytes": 15804
+        },
+        {
+          "kind": "Ảnh trong HTML",
+          "path": "/storage/products/adidas-predator-edge.jpg",
+          "status": 200,
+          "type": "image/jpeg",
+          "bytes": 17515
+        }
+      ]
+    },
+    {
+      "origin": "http://127.0.0.1:8205",
+      "home": 200,
+      "health": 200,
+      "qaFixture": {
+        "path": "/san-pham/qa-race-2a378ec6",
+        "status": 200,
+        "titleMatches": true
+      },
+      "assets": [
+        {
+          "kind": "CSS",
+          "path": "/qa-feature-build/assets/app-DVXGPpnu.css",
+          "status": 200,
+          "type": "text/css; charset=UTF-8",
+          "bytes": 105995
+        },
+        {
+          "kind": "JavaScript",
+          "path": "/qa-feature-build/assets/app-oi5hmXtO.js",
+          "status": 200,
+          "type": "application/javascript",
+          "bytes": 292173
+        },
+        {
+          "kind": "JPEG catalog QA",
+          "path": "/storage/products/nike-air-zoom-pegasus-40.jpg",
+          "status": 200,
+          "type": "image/jpeg",
+          "bytes": 15804
+        },
+        {
+          "kind": "Ảnh trong HTML",
+          "path": "/storage/products/nike-air-zoom-pegasus-40.jpg",
+          "status": 200,
+          "type": "image/jpeg",
+          "bytes": 15804
+        }
+      ]
+    }
+  ]
+}

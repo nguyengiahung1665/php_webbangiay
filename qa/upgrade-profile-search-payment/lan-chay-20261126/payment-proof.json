@@ -1,0 +1,14 @@
+{
+    "schema": "sneakershop_upgrade_http",
+    "bank_reference": "SNK DH20261126PDVFEPOK",
+    "bank_order": "pending",
+    "bank_payment": "paid",
+    "bank_amount": 2940000,
+    "bank_payment_rows": 1,
+    "bank_verification_audit": 1,
+    "bank_verification_event": 1,
+    "cod_payment": "pending",
+    "stock_before": 7,
+    "stock_after": 5,
+    "bank_loyalty_entries": 0
+}

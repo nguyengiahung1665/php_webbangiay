@@ -1,0 +1,16 @@
+{
+  "before": {
+    "jobs": 0,
+    "failed_jobs": 29,
+    "orders": 78,
+    "reviews": 0
+  },
+  "after": {
+    "jobs": 0,
+    "failed_jobs": 0,
+    "orders": 78,
+    "reviews": 0
+  },
+  "failed_jobs_backup": "qa/private/failed-before-recovery.sql",
+  "worker_executed": true
+}

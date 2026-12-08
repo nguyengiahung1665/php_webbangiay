@@ -1,0 +1,43 @@
+{
+  "queue_recovery": {
+    "before": {
+      "jobs": 0,
+      "failed_jobs": 29,
+      "orders": 78,
+      "reviews": 0
+    },
+    "after": {
+      "jobs": 0,
+      "failed_jobs": 0,
+      "orders": 78,
+      "reviews": 0
+    },
+    "failed_jobs_backup": "qa/private/failed-before-recovery.sql",
+    "worker_executed": true
+  },
+  "cases": 159,
+  "statuses": {
+    "Đạt": 93,
+    "Không đạt": 0,
+    "Bị chặn": 1,
+    "Chưa chạy": 65
+  },
+  "laravel_tests": 53,
+  "assertions": 556,
+  "runtime_checks": {
+    "browser": 42,
+    "admin-actions": 12,
+    "admin-crud": 9,
+    "shop": 11,
+    "concurrency": 3,
+    "realtime": 5,
+    "http-boundaries": 3,
+    "admin-filter": 3
+  },
+  "runtime_total": 88,
+  "build": {
+    "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+    "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+  },
+  "source_zip_sha256": "a35a02426e76ade6d71812d3bc44583a1646a25e8cb2e202e20930ba485987c6"
+}

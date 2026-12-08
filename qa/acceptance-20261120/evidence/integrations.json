@@ -1,0 +1,76 @@
+[
+  {
+    "id": "AUDIT_RT_TRANSPORT TC_RT_002 TC_RT_003 TC_RT_004 TC_RT_001",
+    "viewport": "1440x900",
+    "steps": "Ba phiên; theo dõi socket thật, thử auth kênh khách và admin, bấm chuông",
+    "actual": {
+      "states": {
+        "a": {
+          "echo": false,
+          "state": null
+        },
+        "b": {
+          "echo": false,
+          "state": null
+        },
+        "admin": {
+          "echo": false,
+          "state": null
+        }
+      },
+      "ws": [],
+      "errors": [],
+      "acl": {
+        "a": {
+          "customer": 200,
+          "admin": 403
+        },
+        "b": {
+          "customer": 403,
+          "admin": 403
+        },
+        "admin": {
+          "customer": 200,
+          "admin": 200
+        }
+      },
+      "notification": {
+        "opened": false,
+        "closed": true
+      }
+    },
+    "status": "Bị chặn"
+  },
+  {
+    "id": "AUDIT_SKU_PRICE_EMAIL TC_MAIL_001 TC_MAIL_004",
+    "steps": "Đọc job/QA inbox trước; chạy worker thật đến hết; đối chiếu số job và tìm email của đơn 2 × 650.000đ",
+    "actual": {
+      "before": {
+        "jobs": 22,
+        "failed_jobs": 0,
+        "orders": 90,
+        "reviews": 0
+      },
+      "after": {
+        "jobs": 0,
+        "failed_jobs": 0,
+        "orders": 90,
+        "reviews": 0
+      },
+      "workerDone": 22,
+      "workerFailed": 0,
+      "mailpitBefore": 65,
+      "mailpitAfter": 76,
+      "priceMail": {
+        "id": "Ft2HKQHjy5jLX4HbQtfNxL",
+        "codeMatches": true,
+        "toFixture": true,
+        "skuMatches": true,
+        "unitMatches": true,
+        "totalMatches": true,
+        "recipientMatchesSyntheticPrice": true
+      }
+    },
+    "status": "Đạt"
+  }
+]

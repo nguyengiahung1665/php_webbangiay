@@ -1,0 +1,30 @@
+{
+    "captured":  "2026-11-20T19:36:32.2637695+07:00",
+    "git":  "not a git repository",
+    "sourceArchiveSha256":  "a35a02426e76ade6d71812d3bc44583a1646a25e8cb2e202e20930ba485987c6",
+    "artifact":  {
+                     "source_sha256":  "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+                     "frontend_manifest_sha256":  "d44c55aeb4e185998f0c5478233e326b2e354c36756345bce8055785563b0dcf"
+                 },
+    "runtime":  {
+                    "php":  "8.3.30",
+                    "laravel":  "v13.20.0",
+                    "mysql":  "8.4.3",
+                    "mysql_database":  "sneakershop_qa",
+                    "mysql_data_directory":  "C:\\laragon\\www\\LTMNM_WebBanGiay-main\\qa\\mysql-data\\"
+                },
+    "http":  [
+                 "8000: /, /dang-nhap, /san-pham HTTP 200; /login HTTP 404; qa-shoe-1 HTTP 404",
+                 "8091 and 8093: /dang-nhap HTTP 200; qa-shoe-1 HTTP 200, id 31",
+                 "3307: SELECT DATABASE(), version, datadir confirmed; unused non-QA listener on 3306"
+             ],
+    "mailpit":  "HTTP 8026 / SMTP 1026",
+    "reverb":  "127.0.0.1:8092",
+    "gemini":  "No approved QA key; provider stub and keyless endpoint checked",
+    "laravelSchema":  "sneakershop_qa_acceptance_20261120",
+    "viewports":  [
+                      "1440x900",
+                      "390x844",
+                      "320x568"
+                  ]
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "Mã testcase": "FA-381",
+    "Mã cũ": "—",
+    "Mã chức năng": "F-GALLERY",
+    "Màn hình": "—",
+    "Mã route": "—",
+    "Endpoint": "Artisan seed / MySQL QA",
+    "Tên testcase": "Seed dữ liệu mẫu hai lượt và so ảnh, tồn, giá, SKU",
+    "Vai trò": "OPS_QA",
+    "Loại tình huống": "DB, CLI",
+    "Ưu tiên": "P0",
+    "Fixture và trạng thái": "Schema sneakershop_qa_final_seed riêng, ảnh local mẫu đã sao chép",
+    "Bước thực hiện": "Migrate và seed hai lần. So count, SKU, giá, stock, ảnh và ID.",
+    "Kết quả mong đợi": "50 sản phẩm; biến thể có SKU duy nhất, số tồn/giá hợp lệ, ảnh đúng mẫu và lượt hai giữ ID/stock/SKU.",
+    "Viewport": "—",
+    "Nguồn": "Bổ sung trong lượt chạy"
+  },
+  {
+    "Mã testcase": "FA-382",
+    "Mã cũ": "TC_CHK_004, TC_AORD_002",
+    "Mã chức năng": "F-CHECKPLACE",
+    "Màn hình": "—",
+    "Mã route": "—",
+    "Endpoint": "POST /dat-hang, POST /api/orders",
+    "Tên testcase": "Checkout từ chối số điện thoại chứa chữ",
+    "Vai trò": "CUSTOMER_A, CUSTOMER_B",
+    "Loại tình huống": "Validation, API, DB",
+    "Ưu tiên": "P0",
+    "Fixture và trạng thái": "Giỏ có SKU và địa chỉ hợp lệ ở QA; điện thoại not-a-phone",
+    "Bước thực hiện": "Gửi yêu cầu qua web và API rồi đếm đơn, đọc HTTP.",
+    "Kết quả mong đợi": "Từ chối số điện thoại không hợp lệ, trả 422 JSON và không tạo đơn.",
+    "Viewport": "—",
+    "Nguồn": "Bổ sung trong lượt chạy"
+  },
+  {
+    "Mã testcase": "FA-383",
+    "Mã cũ": "TC_CAT_004, TC_ACAT_001",
+    "Mã chức năng": "F-FACET",
+    "Màn hình": "—",
+    "Mã route": "—",
+    "Endpoint": "GET /thuong-hieu/{slug}, GET /api/products",
+    "Tên testcase": "Lọc Nike, Adidas và Puma trên catalog seed QA",
+    "Vai trò": "GUEST, OPS_QA",
+    "Loại tình huống": "DB, API",
+    "Ưu tiên": "P1",
+    "Fixture và trạng thái": "Catalog seed mới ở cổng 8130 và MySQL QA 3307",
+    "Bước thực hiện": "Gọi landing và API, so tập slug với SQL theo từng hãng.",
+    "Kết quả mong đợi": "Cả landing và API chỉ trả đúng tập sản phẩm active của hãng theo MySQL QA.",
+    "Viewport": "—",
+    "Nguồn": "Bổ sung trong lượt chạy"
+  }
+]

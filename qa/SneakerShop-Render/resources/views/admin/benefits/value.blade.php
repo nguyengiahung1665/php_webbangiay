@@ -1,0 +1,6 @@
+<label>Loại giảm <select name="discount_type" class="form-control"><option value="percent">Phần trăm</option><option value="fixed" @selected(old('discount_type', $editing->discount_type) === 'fixed')>Số tiền</option></select></label>
+<label>Mức giảm <input name="discount_value" type="number" min="0" class="form-control" required value="{{ old('discount_value', $editing->discount_value ?? 0) }}"></label>
+<label>Giảm tối đa <input name="max_discount" type="number" min="1" class="form-control" value="{{ old('max_discount', $editing->max_discount) }}"></label>
+<label>Bắt đầu (giờ Việt Nam) <input name="starts_at" type="datetime-local" class="form-control" value="{{ old('starts_at', $editing->starts_at ? \Illuminate\Support\Carbon::parse($editing->starts_at)->setTimezone('Asia/Ho_Chi_Minh')->format('Y-m-d\TH:i') : '') }}"></label>
+<label>Kết thúc (giờ Việt Nam) <input name="ends_at" type="datetime-local" class="form-control" value="{{ old('ends_at', $editing->ends_at ? \Illuminate\Support\Carbon::parse($editing->ends_at)->setTimezone('Asia/Ho_Chi_Minh')->format('Y-m-d\TH:i') : '') }}"></label>
+<label>Trạng thái <select name="active" class="form-control"><option value="1">Hoạt động</option><option value="0" @selected((string)old('active', (int)($editing->active ?? true)) === '0')>Tạm dừng</option></select></label>

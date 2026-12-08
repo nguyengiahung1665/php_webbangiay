@@ -1,0 +1,108 @@
+[
+  {
+    "id": "TC_HOME_005",
+    "viewport": "1440x900",
+    "steps": "Mở server QA 8095 dùng schema MySQL vừa migrate chưa seed; chờ trạng thái rỗng và bấm CTA",
+    "actual": {
+      "http": 200,
+      "text": "Sản phẩm đang được cập nhật",
+      "cards": 0,
+      "afterClick": "/san-pham"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_001",
+    "viewport": "1440x900",
+    "steps": "Đưa con trỏ vào dropdown hãng, dùng Tab mở link, đối chiếu hãng, sau đó bấm logo",
+    "actual": {
+      "dropdownVisible": true,
+      "listed": 12,
+      "expected": 1,
+      "foreign": 12,
+      "logoHref": "/",
+      "defect": true
+    },
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_REV_001",
+    "viewport": "1440x900",
+    "steps": "Mở PDP fixture có review sau khi cache fixture đã cập nhật, đọc nội dung/sao và đối chiếu PDP chưa có review",
+    "actual": {
+      "score": "4",
+      "stars": "4 trên 5 sao",
+      "comment": "QA new review web",
+      "empty": "Chưa có đánh giá"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_004",
+    "viewport": "1440x900",
+    "steps": "Bấm link tài khoản ở guest, kiểm menu hồ sơ/đơn hàng ở desktop cho khách và admin trong phiên riêng",
+    "actual": {
+      "guest": "/dang-nhap",
+      "b": [
+        "/thong-tin",
+        "/don-hang",
+        "/yeu-thich"
+      ],
+      "admin": [
+        "/thong-tin",
+        "/don-hang",
+        "/yeu-thich",
+        "/admin"
+      ]
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_006",
+    "viewport": "1440x900",
+    "steps": "Dùng Tab chọn bỏ qua điều hướng và Enter, mở báo lỗi giỏ trống với phiên B; dùng bàn phím để đóng toast",
+    "actual": {
+      "skipLinkVisible": true,
+      "toast": "Giỏ hàng trống!",
+      "buttonReachable": true,
+      "closedByEnter": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_006",
+    "viewport": "390x844",
+    "steps": "Dùng Tab chọn bỏ qua điều hướng và Enter, mở báo lỗi giỏ trống với phiên B; dùng bàn phím để đóng toast",
+    "actual": {
+      "skipLinkVisible": true,
+      "toast": "Giỏ hàng trống!",
+      "buttonReachable": true,
+      "closedByEnter": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_PRO_003",
+    "viewport": "390x844",
+    "steps": "Bỏ trống tên trên hồ sơ B, sau đó gửi phường sai tỉnh bằng CSRF thật; GET API hồ sơ trước/sau",
+    "actual": {
+      "missingNameVisible": true,
+      "invalidWardHttp": 422,
+      "invalidWardField": "ward_code",
+      "profileUnchanged": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_006",
+    "viewport": "320x568",
+    "steps": "Dùng Tab chọn bỏ qua điều hướng và Enter, mở báo lỗi giỏ trống với phiên B; dùng bàn phím để đóng toast",
+    "actual": {
+      "skipLinkVisible": true,
+      "toast": "Giỏ hàng trống!",
+      "buttonReachable": true,
+      "closedByEnter": true
+    },
+    "status": "Đạt"
+  }
+]

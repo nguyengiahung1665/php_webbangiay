@@ -1,0 +1,21 @@
+[
+  {
+    "id": "TC_HOME_006",
+    "viewport": "1440x900",
+    "steps": "Bấm liên kết đăng ký cuối trang và đọc sự kiện điều hướng Chromium.",
+    "actual": {
+      "browserEvents": [
+        {
+          "reason": "anchorClick",
+          "scheme": "mailto:",
+          "hasRecipient": true,
+          "hasSubject": true
+        }
+      ],
+      "receiverConfigured": true,
+      "subjectConfigured": true,
+      "osMailClientObserved": false
+    },
+    "status": "Đạt"
+  }
+]

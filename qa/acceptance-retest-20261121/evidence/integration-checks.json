@@ -1,0 +1,15 @@
+{
+  "gemini": {
+    "statuses": {
+      "empty": 422,
+      "tooLong": 422,
+      "noQaKey": 503
+    },
+    "qaCredential": false
+  },
+  "realtime": {
+    "loggedIn": true,
+    "echo": false,
+    "asset": "http://127.0.0.1:8095/build/assets/app-0UhYRX1_.js"
+  }
+}

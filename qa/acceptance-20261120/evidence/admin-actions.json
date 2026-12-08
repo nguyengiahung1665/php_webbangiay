@@ -1,0 +1,86 @@
+[
+  {
+    "id": "TC_AP_012",
+    "viewport": "1440x900",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AC_007",
+    "viewport": "1440x900",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AB_007",
+    "viewport": "1440x900",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AP_012",
+    "viewport": "1440x900",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AP_012",
+    "viewport": "390x844",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AC_007",
+    "viewport": "390x844",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AB_007",
+    "viewport": "390x844",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AP_012",
+    "viewport": "390x844",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AP_012",
+    "viewport": "320x568",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AC_007",
+    "viewport": "320x568",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AB_007",
+    "viewport": "320x568",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  },
+  {
+    "id": "TC_AP_012",
+    "viewport": "320x568",
+    "steps": "Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates",
+    "status": "Đạt",
+    "actual": "Input preserved on Escape, modal focus contained, confirmed discard returned to list"
+  }
+]

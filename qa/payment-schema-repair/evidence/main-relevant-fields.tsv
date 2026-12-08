@@ -1,0 +1,15 @@
+﻿orders	checkout_key	char(36)	YES
+orders	completed_at	timestamp	YES
+orders	customer_received_at	timestamp	YES
+orders	discount_total	bigint unsigned	NO
+orders	id	bigint unsigned	NO
+orders	order_subtotal	bigint unsigned	YES
+orders	payment_method	varchar(255)	NO
+orders	pricing_snapshot	json	YES
+orders	shop_delivered_at	timestamp	YES
+product_images	id	bigint unsigned	NO
+products	id	bigint unsigned	NO
+users	id	bigint unsigned	NO
+users	is_super_admin	tinyint(1)	NO
+users	last_login_at	timestamp	YES
+users	locked_at	timestamp	YES

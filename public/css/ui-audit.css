@@ -1,0 +1,93 @@
+
+/* SneakerShop audit: existing rose, graphite, surface, and spacing tokens. */
+.storefront .eyebrow,
+.storefront .desktop-nav .nav-sale,
+.storefront .text-link:hover,
+.storefront .filter-group.has-selection summary,
+.storefront .summary-total strong,
+.admin-shell .notification-panel__header button { color: var(--color-accent-dark, #b42b48); }
+.storefront .price-old { color: #6f6670; }
+.storefront .site-footer__bottom { color: #b1a9ad; }
+.action-badge, .notification-count { background: var(--color-accent-dark, #b42b48); }
+.skip-link:not(:focus) { clip-path: inset(100%); }
+#checkout-form .form-group,
+#checkout-form :is(input, select, textarea) { scroll-margin-top: 12px; }
+
+.newsletter .btn,
+.cart-item__bottom .btn,
+.payment-filters .btn,
+.catalog-toolbar .btn,
+.checkout-coupon .btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+    min-height: 44px;
+    padding-block: 9px;
+}
+.newsletter .btn .icon { flex: 0 0 auto; }
+.cart-item__bottom { flex-wrap: wrap; }
+.cart-item__bottom form { min-width: max-content; }
+.admin-shell .payment-filters { flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.admin-shell .payment-filters .form-control { min-width: 150px; width: auto; }
+.detail-trust { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.detail-trust > div { padding: 9px 4px; border-radius: 10px; background: var(--color-surface, #f8f7f8); }
+.detail-trust > div:first-child span { white-space: nowrap; }
+.product-card__media--no-photo { background: var(--color-surface, #f8f7f8); }
+.product-card__media--no-photo .product-card__image-link { display: grid; place-items: center; gap: 3px; align-content: center; padding: 18px 8px; }
+.product-card__media--no-photo img { width: 64%; height: auto; max-height: 78px; background: transparent; opacity: .68; }
+.product-card__image-note { color: #695c65; font-size: 11px; font-weight: 600; }
+.product-card .product-card__media--no-photo img { transform: none; }
+
+.audit-table-hint { display: none; color: #665a62; font-size: .8rem; margin: 0 0 .65rem; }
+.admin-shell .audit-table-wrap { border: 1px solid var(--color-border, #e7e3e5); border-radius: 14px; scrollbar-color: #bcb0b7 #f6f2f4; }
+.admin-shell .audit-data-table { width: max-content; min-width: 100%; border-collapse: separate; border-spacing: 0; table-layout: auto; }
+.admin-shell .audit-data-table :is(th, td) { white-space: nowrap; overflow-wrap: normal; padding: 12px 14px; vertical-align: middle; }
+.admin-shell .audit-data-table thead th { background: var(--color-surface, #f8f7f8); color: #524951; font-size: 12px; letter-spacing: .015em; }
+.admin-shell .audit-data-table td[data-label="Tên sản phẩm"],
+.admin-shell .audit-data-table td[data-label="Đối chiếu OCR"] { min-width: 145px; max-width: 260px; white-space: normal; overflow-wrap: anywhere; }
+.admin-shell .audit-data-table :is(td, th):last-child:not([colspan]) { position: sticky; right: 0; border-left: 1px solid var(--color-border, #e7e3e5); z-index: 1; }
+.admin-shell .audit-data-table td:last-child:not([colspan]) { background: #fff; }
+.admin-shell .audit-data-table td:last-child .btn { white-space: nowrap; min-height: 36px; padding-block: 7px; }
+.admin-shell .audit-data-table td:is([data-label="Tổng tiền"], [data-label="Giá"], [data-label="Giá KM"]) { font-variant-numeric: tabular-nums; }
+.admin-shell .audit-data-table td[colspan] { text-align: center; color: #665a62; }
+
+@media (min-width: 768px) and (max-width: 1399px) {
+    .audit-table-hint { display: block; }
+}
+@media (max-width: 767px) {
+    .storefront .menu-toggle { flex: 0 0 44px; width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+    .storefront .check-row { min-height: 44px; display: flex; align-items: center; }
+    .storefront label[for="remember"] { min-height: 44px; display: inline-flex; align-items: center; }
+    .storefront .breadcrumb a { display: inline-flex; min-height: 40px; align-items: center; }
+    .storefront .site-footer__grid a { display: inline-flex; min-height: 40px; align-items: center; }
+    .storefront .announcement-bar__inner > span { white-space: nowrap; }
+    .newsletter { display: grid; justify-items: start; gap: 16px; padding: 24px; }
+    .newsletter h2 { font-size: clamp(22px, 6vw, 30px); }
+    .admin-shell .payment-filters .form-control { flex: 1 1 130px; max-width: none !important; }
+    .admin-shell .audit-table-wrap { border: 0; background: transparent; border-radius: 0; overflow: visible; }
+    .admin-shell .audit-data-table,
+    .admin-shell .audit-data-table tbody { display: block; width: 100%; min-width: 0; }
+    .admin-shell .audit-data-table thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+    .admin-shell .audit-data-table tbody tr { display: grid; grid-template-columns: minmax(0, 1fr); border: 1px solid var(--color-border, #e7e3e5); border-radius: 13px; overflow: hidden; background: #fff; margin: 0 0 12px; }
+    .admin-shell .audit-data-table tbody td:not([colspan]) { display: grid; grid-template-columns: minmax(74px, .84fr) minmax(0, 1.35fr); align-items: center; gap: 8px; width: auto; min-width: 0; max-width: none; padding: 8px 10px; white-space: normal; overflow-wrap: anywhere; border-bottom: 1px solid #f0edf0; }
+    .admin-shell .audit-data-table tbody td::before { content: attr(data-label); display: block; color: #665a62; font-size: .75rem; font-weight: 650; }
+    .admin-shell .audit-data-table tbody td:first-child:not([colspan]) { background: #fcf1f4; color: #881b37; font-weight: 700; }
+    .admin-shell .audit-data-table tbody td:last-child:not([colspan]) { position: static; display: flex; justify-content: flex-end; flex-wrap: wrap; border: 0; }
+    .admin-shell .audit-data-table td:last-child::before,
+    .admin-shell .audit-data-table td[colspan]::before { content: none; }
+    .admin-shell .audit-data-table td:last-child .btn { min-height: 40px; }
+    .admin-shell .audit-data-table td[data-label="Tên sản phẩm"],
+    .admin-shell .audit-data-table td[data-label="Đối chiếu OCR"] { min-width: 0; }
+    .admin-shell .audit-data-table td small { grid-column: 2; }
+    .admin-shell .audit-data-table td br { display: none; }
+}
+@media (max-width: 380px) {
+    .storefront .site-header__inner { gap: 2px; }
+    .storefront .brand-logo { font-size: 16px; }
+    .storefront .header-actions .icon-button, .storefront .header-login { width: 34px; min-width: 34px; }
+    .storefront .site-header__inner > .menu-toggle { width: 44px; min-width: 44px; }
+    .detail-trust { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 6px; }
+}
+.admin-shell .audit-admin-actions { justify-content: flex-start; }
+.audit-admin-actions .order-actions { margin: 0; }
+.audit-filter-buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+.admin-shell .audit-data-table td .badge { justify-self: start; width: fit-content; }

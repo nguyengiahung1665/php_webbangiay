@@ -1,0 +1,55 @@
+
+Guest|/|Trang chủ|Hero, header sticky, menu, search, CTA, card và footer
+Guest|/san-pham|Danh mục sản phẩm|Filters, sort, cards, phân trang và drawer
+Guest|/san-pham/{slug}|Chi tiết sản phẩm|Gallery, giá, variant, CTA, reviews và related
+Guest|/danh-muc/{slug}|Landing danh mục|Heading, filter, list và phân trang
+Guest|/thuong-hieu/{slug}|Landing thương hiệu|Heading, filter, list và phân trang
+Guest|/san-pham?search={query}|Tìm từ khóa có kết quả|Search input, chips và grid
+Guest|/san-pham?search={empty}|Tìm từ khóa rỗng|Empty state và đường về danh mục
+Guest|/tim-bang-anh|Tìm ảnh và preview|Upload, camera, preview, xóa ảnh và submit
+Guest|/tim-bang-anh|Tìm ảnh có kết quả|Card kết quả, ảnh, nhãn, giá và link
+Guest|/tim-bang-anh|Tìm ảnh không có kết quả|Empty state, chọn ảnh mới và đường về catalog
+Guest|/dang-nhap|Đăng nhập|Form, label, focus, lỗi và link khôi phục
+Guest|/dang-ky|Đăng ký|Form, validation, password toggle và nút gửi
+Guest|/quen-mat-khau|Quên mật khẩu|Form email, trạng thái validation và link quay lại
+Guest|/dat-lai-mat-khau/{token}|Đặt lại mật khẩu|Form đặt lại với token thử nghiệm qua mail nội bộ
+Guest|/yeu-thich|Wishlist guest|Grid, tim và trạng thái rỗng
+Customer A|/yeu-thich|Wishlist Customer|Danh sách đồng bộ, bỏ tim và toast
+Customer A|/gio-hang|Giỏ hàng|Qty, remove, subtotal, CTA, responsive table
+Customer A|/dat-hang|Checkout|Form, địa chỉ, coupon, COD/bank, tổng và đặt hàng
+Customer A|/dat-hang/thanh-cong/{id}|Đặt hàng thành công|Mã đơn, tổng và điều hướng
+Customer A|/don-hang|Lịch sử đơn|Tabs, status badge, trang rỗng và danh sách
+Customer A|/don-hang/{id}|Chi tiết đơn COD|Items, snapshot, timeline, status và action
+Customer A|/don-hang/{id}|Chi tiết chuyển khoản|Hướng dẫn, mã, QR QA, nút báo đã chuyển
+Customer A|/don-hang/{id}|Modal hủy đơn|Lý do, button và scroll/focus
+Customer A|/don-hang/{id}|Mua lại|Thông báo SKU không khả dụng và CTA
+Customer A|/thong-tin|Hồ sơ thường|Banner, avatar, stats, edit, tiến độ và avatar preview
+Customer VIP|/thong-tin|Hồ sơ VIP|Badge, gradient, readability, reduced motion và mobile layout
+Customer A|/khach-hang-than-thiet|Khách hàng thân thiết|Tiến độ, danh sách tier và quyền lợi
+Guest|/ho-tro|Trang hỗ trợ|Liên kết điều hướng, các CTA và widget chat
+Customer A|/ho-tro/chat|Danh sách hội thoại|Danh sách, empty state, badge và create
+Customer A|/ho-tro/chat/{code}|Hội thoại Customer|Tin nhắn dài, composer, scrolling và toast
+Guest|/|Widget chatbot|Mở/đóng, input, lịch sử hội thoại và card gợi ý
+Guest|/quyen-rieng-tu|Trang quyền riêng tư|Tiêu đề, form tùy chọn và CTA
+Guest|/san-pham/{khong-ton-tai}|Trang không tồn tại|404 dự kiến và điều hướng
+Admin|/admin|Dashboard|Sidebar, charts, cards, bảng recent orders, collapse
+Admin|/admin/san-pham|Admin danh sách sản phẩm|Table, filters, phân trang và action
+Admin|/admin/san-pham/tao|Admin thêm sản phẩm|Form, variant grid, upload, lỗi và CTA
+Admin|/admin/san-pham/{id}/sua|Admin sửa sản phẩm|Gallery, ảnh preview, variant và modal
+Admin|/admin/danh-muc|Admin danh sách danh mục|Table, action và confirm modal
+Admin|/admin/danh-muc/tao|Admin tạo danh mục|Form, trạng thái, validation và nút
+Admin|/admin/danh-muc/{id}/sua|Admin sửa danh mục|Form, field errors, submit và quay lại
+Admin|/admin/thuong-hieu|Admin danh sách thương hiệu|Table, action và confirm modal
+Admin|/admin/thuong-hieu/tao|Admin tạo thương hiệu|Form, upload nếu có, validation và nút
+Admin|/admin/thuong-hieu/{id}/sua|Admin sửa thương hiệu|Form, trạng thái, validation và nút
+Admin|/admin/don-hang|Admin danh sách đơn hàng|Table, filters, badge, phân trang và action
+Admin|/admin/don-hang/{id}|Admin chi tiết đơn|Snapshot, timeline, modal xác minh, nút cập nhật
+Admin|/admin/thanh-toan|Admin cấu hình thanh toán|Form QA, số tiền, QR, quyền truy cập
+Admin|/admin/nguoi-dung|Admin danh sách khách|Table, filters, tìm kiếm, badge và actions
+Admin|/admin/nguoi-dung/{id}|Admin chi tiết khách|Dữ liệu, stats, khóa/mở khóa và modal
+Admin|/admin/khuyen-mai|Admin khuyến mãi|List, form, điều kiện, ngày và limits
+Admin|/admin/than-thiet|Admin tier thành viên|Ngưỡng, các mức, quyền lợi, discount và validation
+Admin|/admin/nhat-ky|Admin audit log|Tables, filters, timestamp, actor và phân trang
+Admin|/admin/ho-tro|Admin inbox hỗ trợ|Danh sách chat, badge, tìm/lọc nếu có
+Admin|/admin/ho-tro/{code}|Admin hội thoại hỗ trợ|Luồng tin, composer, action giải quyết, scroll
+Guest, Customer và Admin|/, /dang-nhap, /admin|Accessibility mẫu và thao tác bàn phím|Label, alt, heading, semantics, contrast, focus, Tab/Shift+Tab, ESC và reduced motion

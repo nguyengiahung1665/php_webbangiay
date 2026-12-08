@@ -1,0 +1,12 @@
+﻿
+ POST admin/don-hang/{id}/xac-minh-thanh-toan .. admin.payments.verify › Admin\PaymentController@verify
+ GET|HEAD admin/thanh-toan .. admin.payments.settings › Admin\PaymentController@settings
+ POST admin/thanh-toan .. admin.payments.save › Admin\PaymentController@save
+ GET|HEAD admin/thanh-toan/chuyen-khoan .. admin.payments.transfers › Admin\PaymentController@transfers
+ GET|HEAD don-hang/{id}/thanh-toan .. orders.transfer.show › BankTransferController@show
+ POST don-hang/{id}/thanh-toan/bien-lai .. orders.transfer.receipts.store › BankTransferController@store
+ GET|HEAD don-hang/{id}/thanh-toan/bien-lai/{receiptId} orders.transfer.receipts.show › BankTransferController@rec…
+ GET|HEAD don-hang/{id}/thanh-toan/trang-thai .. orders.transfer.status › BankTransferController@status
+
+ Showing [8] routes
+

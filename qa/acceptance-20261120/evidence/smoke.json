@@ -1,0 +1,85 @@
+[
+  {
+    "id": "TC_HOME_001",
+    "viewport": "1440x900",
+    "steps": "Mở trang chủ; kiểm tiêu đề hiển thị; bấm Mua sắm ngay",
+    "actual": {
+      "http": 200,
+      "title": "BƯỚC RA. BỨT PHÁ.",
+      "destination": "/san-pham",
+      "image": "1440x900-home.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "AUDIT_SMOKE_BROWSER",
+    "viewport": "1440x900",
+    "steps": "Cuộn tới ảnh sản phẩm; chờ ảnh decode; bấm mở chi tiết; mở trang đăng nhập",
+    "actual": "locator.click: Timeout 6500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('img[data-product-image]').first().locator('xpath=ancestor::a[1]')\u001b[22m\n\u001b[2m    - locator resolved to <a aria-label=\"Xem Skechers Uno Stand on Air\" href=\"http://127.0.0.1:8000/san-pham/skechers-uno-stand-on-air\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <a href=\"http://127.0.0.1:8000/dang-nhap\" class=\"product-card__wishlist icon-button\" aria-label=\"Đăng nhập để thêm vào yêu thích\">…</a> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    12 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <a href=\"http://127.0.0.1:8000/dang-nhap\" class=\"product-card__wishlist icon-button\" aria-label=\"Đăng nhập để thêm vào yêu thích\">…</a> intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_HOME_001",
+    "viewport": "390x844",
+    "steps": "Mở trang chủ; kiểm tiêu đề hiển thị; bấm Mua sắm ngay",
+    "actual": {
+      "http": 200,
+      "title": "BƯỚC RA. BỨT PHÁ.",
+      "destination": "/san-pham",
+      "image": "390x844-home.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "AUDIT_SMOKE_BROWSER",
+    "viewport": "390x844",
+    "steps": "Cuộn tới ảnh sản phẩm; chờ ảnh decode; bấm mở chi tiết; mở trang đăng nhập",
+    "actual": {
+      "decoded": {
+        "width": 500,
+        "height": 500,
+        "src": "/storage/products/adidas-samba-og.jpg"
+      },
+      "product": "/san-pham/skechers-uno-stand-on-air",
+      "login": 200,
+      "image": "390x844-product-image.png",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_HOME_001",
+    "viewport": "320x568",
+    "steps": "Mở trang chủ; kiểm tiêu đề hiển thị; bấm Mua sắm ngay",
+    "actual": {
+      "http": 200,
+      "title": "BƯỚC RA. BỨT PHÁ.",
+      "destination": "/san-pham",
+      "image": "320x568-home.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "AUDIT_SMOKE_BROWSER",
+    "viewport": "320x568",
+    "steps": "Cuộn tới ảnh sản phẩm; chờ ảnh decode; bấm mở chi tiết; mở trang đăng nhập",
+    "actual": {
+      "decoded": {
+        "width": 500,
+        "height": 500,
+        "src": "/storage/products/adidas-samba-og.jpg"
+      },
+      "product": "/san-pham/skechers-uno-stand-on-air",
+      "login": 200,
+      "image": "320x568-product-image.png",
+      "viewport": [
+        320,
+        568
+      ]
+    },
+    "status": "Đạt"
+  }
+]

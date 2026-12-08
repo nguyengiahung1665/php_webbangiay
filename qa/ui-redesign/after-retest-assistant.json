@@ -1,0 +1,260 @@
+[
+  {
+    "id": "assistant",
+    "role": "Guest",
+    "route": "/ho-tro?mode=ai",
+    "width": 1440,
+    "height": 900,
+    "group": "support",
+    "phase": "after",
+    "issues": [],
+    "assets": [],
+    "console": [],
+    "http": 200,
+    "metrics": {
+      "pageWidth": 1440,
+      "overflow": [],
+      "h1": 1,
+      "tables": 0,
+      "unfocusableTables": 0,
+      "logoCollision": false,
+      "hero": null,
+      "chatbot": {
+        "left": 510,
+        "right": 930,
+        "top": 180,
+        "bottom": 720,
+        "height": 540
+      },
+      "chatToggle": {
+        "left": 80,
+        "right": 221,
+        "top": 971,
+        "bottom": 1015,
+        "height": 44
+      },
+      "bell": null,
+      "table": null,
+      "empty": false,
+      "badAlts": 0,
+      "fieldsWithoutName": 0
+    },
+    "screenshot": "after/assistant-1440x900.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "assistant",
+    "role": "Guest",
+    "route": "/ho-tro?mode=ai",
+    "width": 1280,
+    "height": 800,
+    "group": "support",
+    "phase": "after",
+    "issues": [],
+    "assets": [],
+    "console": [],
+    "http": 200,
+    "metrics": {
+      "pageWidth": 1280,
+      "overflow": [],
+      "h1": 1,
+      "tables": 0,
+      "unfocusableTables": 0,
+      "logoCollision": false,
+      "hero": null,
+      "chatbot": {
+        "left": 430,
+        "right": 850,
+        "top": 130,
+        "bottom": 670,
+        "height": 540
+      },
+      "chatToggle": {
+        "left": 24,
+        "right": 165,
+        "top": 913,
+        "bottom": 957,
+        "height": 44
+      },
+      "bell": null,
+      "table": null,
+      "empty": false,
+      "badAlts": 0,
+      "fieldsWithoutName": 0
+    },
+    "screenshot": "after/assistant-1280x800.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "assistant",
+    "role": "Guest",
+    "route": "/ho-tro?mode=ai",
+    "width": 1024,
+    "height": 768,
+    "group": "support",
+    "phase": "after",
+    "issues": [],
+    "assets": [],
+    "console": [],
+    "http": 200,
+    "metrics": {
+      "pageWidth": 1024,
+      "overflow": [],
+      "h1": 1,
+      "tables": 0,
+      "unfocusableTables": 0,
+      "logoCollision": false,
+      "hero": null,
+      "chatbot": {
+        "left": 302,
+        "right": 722,
+        "top": 114,
+        "bottom": 654,
+        "height": 540
+      },
+      "chatToggle": {
+        "left": 24,
+        "right": 165,
+        "top": 895,
+        "bottom": 939,
+        "height": 44
+      },
+      "bell": null,
+      "table": null,
+      "empty": false,
+      "badAlts": 0,
+      "fieldsWithoutName": 0
+    },
+    "screenshot": "after/assistant-1024x768.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "assistant",
+    "role": "Guest",
+    "route": "/ho-tro?mode=ai",
+    "width": 768,
+    "height": 1024,
+    "group": "support",
+    "phase": "after",
+    "issues": [],
+    "assets": [],
+    "console": [],
+    "http": 200,
+    "metrics": {
+      "pageWidth": 768,
+      "overflow": [],
+      "h1": 1,
+      "tables": 0,
+      "unfocusableTables": 0,
+      "logoCollision": false,
+      "hero": null,
+      "chatbot": {
+        "left": 174,
+        "right": 594,
+        "top": 242,
+        "bottom": 782,
+        "height": 540
+      },
+      "chatToggle": {
+        "left": 16,
+        "right": 157,
+        "top": 1236,
+        "bottom": 1280,
+        "height": 44
+      },
+      "bell": null,
+      "table": null,
+      "empty": false,
+      "badAlts": 0,
+      "fieldsWithoutName": 0
+    },
+    "screenshot": "after/assistant-768x1024.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "assistant",
+    "role": "Guest",
+    "route": "/ho-tro?mode=ai",
+    "width": 390,
+    "height": 844,
+    "group": "support",
+    "phase": "after",
+    "issues": [],
+    "assets": [],
+    "console": [],
+    "http": 200,
+    "metrics": {
+      "pageWidth": 390,
+      "overflow": [],
+      "h1": 1,
+      "tables": 0,
+      "unfocusableTables": 0,
+      "logoCollision": false,
+      "hero": null,
+      "chatbot": {
+        "left": 12,
+        "right": 378,
+        "top": 152,
+        "bottom": 692,
+        "height": 540
+      },
+      "chatToggle": {
+        "left": 12,
+        "right": 153,
+        "top": 1381,
+        "bottom": 1425,
+        "height": 44
+      },
+      "bell": null,
+      "table": null,
+      "empty": false,
+      "badAlts": 0,
+      "fieldsWithoutName": 0
+    },
+    "screenshot": "after/assistant-390x844.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "assistant",
+    "role": "Guest",
+    "route": "/ho-tro?mode=ai",
+    "width": 320,
+    "height": 568,
+    "group": "support",
+    "phase": "after",
+    "issues": [],
+    "assets": [],
+    "console": [],
+    "http": 200,
+    "metrics": {
+      "pageWidth": 320,
+      "overflow": [],
+      "h1": 1,
+      "tables": 0,
+      "unfocusableTables": 0,
+      "logoCollision": false,
+      "hero": null,
+      "chatbot": {
+        "left": 12,
+        "right": 308,
+        "top": 14,
+        "bottom": 554,
+        "height": 540
+      },
+      "chatToggle": {
+        "left": 12,
+        "right": 153,
+        "top": 1429,
+        "bottom": 1473,
+        "height": 44
+      },
+      "bell": null,
+      "table": null,
+      "empty": false,
+      "badAlts": 0,
+      "fieldsWithoutName": 0
+    },
+    "screenshot": "after/assistant-320x568.jpg",
+    "status": "Đạt"
+  }
+]

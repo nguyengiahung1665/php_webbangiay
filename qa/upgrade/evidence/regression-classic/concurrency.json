@@ -1,0 +1,199 @@
+[
+  {
+    "scenario": "last",
+    "before": {
+      "product_id": 61,
+      "variant_id": 90,
+      "stock_before": 1
+    },
+    "requests": [
+      {
+        "port": 8099,
+        "role": "a",
+        "payload": {
+          "full_name": "QA race",
+          "email": "a@qa.example",
+          "phone": "0912345678",
+          "address": "QA race"
+        }
+      },
+      {
+        "port": 8183,
+        "role": "b",
+        "payload": {
+          "full_name": "QA race",
+          "email": "a@qa.example",
+          "phone": "0912345678",
+          "address": "QA race"
+        }
+      }
+    ],
+    "responses": [
+      {
+        "status": 401,
+        "body": {
+          "message": "Unauthenticated."
+        },
+        "elapsed_ms": 660
+      },
+      {
+        "status": 401,
+        "body": {
+          "message": "Unauthenticated."
+        },
+        "elapsed_ms": 664
+      }
+    ],
+    "after": {
+      "stock": 1,
+      "orders": 0,
+      "states": [],
+      "order_ids": []
+    },
+    "mysql_connections": [
+      {
+        "id": 3607,
+        "database": "sneakershop_upgrade_regression_classic",
+        "command": "Sleep",
+        "state": ""
+      },
+      {
+        "id": 5203,
+        "database": "sneakershop_upgrade_regression_classic",
+        "command": "Sleep",
+        "state": ""
+      }
+    ],
+    "status": "Không đạt",
+    "error": "Both HTTP MySQL sessions must be waiting concurrently under the fixture lock"
+  },
+  {
+    "scenario": "duplicate",
+    "before": {
+      "product_id": 62,
+      "variant_id": 91,
+      "stock_before": 5
+    },
+    "requests": [
+      {
+        "port": 8099,
+        "role": "a",
+        "payload": {
+          "full_name": "QA race",
+          "email": "a@qa.example",
+          "phone": "0912345678",
+          "address": "QA race"
+        }
+      },
+      {
+        "port": 8183,
+        "role": "a",
+        "payload": {
+          "full_name": "QA race",
+          "email": "a@qa.example",
+          "phone": "0912345678",
+          "address": "QA race"
+        }
+      }
+    ],
+    "responses": [
+      {
+        "status": 401,
+        "body": {
+          "message": "Unauthenticated."
+        },
+        "elapsed_ms": 596
+      },
+      {
+        "status": 401,
+        "body": {
+          "message": "Unauthenticated."
+        },
+        "elapsed_ms": 584
+      }
+    ],
+    "after": {
+      "stock": 5,
+      "orders": 0,
+      "states": [],
+      "order_ids": []
+    },
+    "mysql_connections": [
+      {
+        "id": 3607,
+        "database": "sneakershop_upgrade_regression_classic",
+        "command": "Sleep",
+        "state": ""
+      },
+      {
+        "id": 5209,
+        "database": "sneakershop_upgrade_regression_classic",
+        "command": "Sleep",
+        "state": ""
+      }
+    ],
+    "status": "Không đạt",
+    "error": "Both HTTP MySQL sessions must be waiting concurrently under the fixture lock"
+  },
+  {
+    "scenario": "cancel",
+    "before": {
+      "product_id": 63,
+      "variant_id": 92,
+      "stock_before": 4,
+      "order_id": 51
+    },
+    "requests": [
+      {
+        "port": 8099,
+        "role": "a",
+        "payload": {
+          "status": "cancelled"
+        }
+      },
+      {
+        "port": 8183,
+        "role": "a",
+        "payload": {
+          "status": "cancelled"
+        }
+      }
+    ],
+    "responses": [
+      {
+        "status": 419,
+        "elapsed_ms": 665
+      },
+      {
+        "status": 419,
+        "elapsed_ms": 662
+      }
+    ],
+    "after": {
+      "stock": 4,
+      "orders": 1,
+      "states": [
+        "pending"
+      ],
+      "order_ids": [
+        51
+      ]
+    },
+    "mysql_connections": [
+      {
+        "id": 3607,
+        "database": "sneakershop_upgrade_regression_classic",
+        "command": "Sleep",
+        "state": ""
+      },
+      {
+        "id": 5215,
+        "database": "sneakershop_upgrade_regression_classic",
+        "command": "Sleep",
+        "state": ""
+      }
+    ],
+    "status": "Không đạt",
+    "error": "Both HTTP MySQL sessions must be waiting concurrently under the fixture lock"
+  }
+]

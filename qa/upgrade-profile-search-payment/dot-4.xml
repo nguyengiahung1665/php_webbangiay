@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\laragon\www\LTMNM_WebBanGiay-main\qa\upgrade\evidence\phpunit.xml" tests="30" assertions="386" errors="0" failures="1" skipped="0" time="8.990117">
+    <testsuite name="Feature" tests="30" assertions="386" errors="0" failures="1" skipped="0" time="8.990117">
+      <testsuite name="Tests\Feature\AcceptanceRegressionTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" tests="1" assertions="20" errors="0" failures="0" skipped="0" time="0.475372">
+        <testcase name="test_tc_chk_005_both_shipping_boundaries_on_both_checkout_channels" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="132" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="20" time="0.475372"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\AfterFixRegressionTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php" tests="1" assertions="63" errors="0" failures="0" skipped="0" time="0.117479">
+        <testcase name="test_checkout_rejects_invalid_phones_without_changing_cart_stock_or_orders" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php" line="35" class="Tests\Feature\AfterFixRegressionTest" classname="Tests.Feature.AfterFixRegressionTest" assertions="63" time="0.117479"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\CheckoutAddressTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php" tests="4" assertions="28" errors="0" failures="0" skipped="0" time="4.689753">
+        <testcase name="test_checkout_uses_structured_address_fields_and_prefills_profile_address" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php" line="21" class="Tests\Feature\CheckoutAddressTest" classname="Tests.Feature.CheckoutAddressTest" assertions="8" time="4.371484"/>
+        <testcase name="test_checkout_requires_each_structured_address_field" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php" line="38" class="Tests\Feature\CheckoutAddressTest" classname="Tests.Feature.CheckoutAddressTest" assertions="6" time="0.054909"/>
+        <testcase name="test_checkout_rejects_ward_outside_selected_province" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php" line="53" class="Tests\Feature\CheckoutAddressTest" classname="Tests.Feature.CheckoutAddressTest" assertions="4" time="0.075109"/>
+        <testcase name="test_checkout_stores_full_address_and_keeps_inventory_flow" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php" line="68" class="Tests\Feature\CheckoutAddressTest" classname="Tests.Feature.CheckoutAddressTest" assertions="10" time="0.188251"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\MySqlCompatibilityTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" tests="5" assertions="70" errors="0" failures="1" skipped="0" time="0.618492">
+        <testcase name="test_test_suite_runs_on_mysql_with_database_driver_tables" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" line="20" class="Tests\Feature\MySqlCompatibilityTest" classname="Tests.Feature.MySqlCompatibilityTest" assertions="7" time="0.070324"/>
+        <testcase name="test_customer_can_browse_products_and_add_a_variant_to_the_cart" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" line="29" class="Tests\Feature\MySqlCompatibilityTest" classname="Tests.Feature.MySqlCompatibilityTest" assertions="13" time="0.148220"/>
+        <testcase name="test_sanctum_token_authenticates_an_api_request_on_mysql" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" line="76" class="Tests\Feature\MySqlCompatibilityTest" classname="Tests.Feature.MySqlCompatibilityTest" assertions="19" time="0.181189">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\MySqlCompatibilityTest::test_sanctum_token_authenticates_an_api_request_on_mysql&#13;
+Failed asserting that a row in the table [orders] matches the attributes {
+    "id": 2,
+    "status": "processing"
+}.
+
+Found similar results: [
+    {
+        "id": 2,
+        "status": "pending"
+    }
+].
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\InteractsWithDatabase.php:51
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php:149</failure>
+        </testcase>
+        <testcase name="test_user_can_register_on_mysql" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" line="161" class="Tests\Feature\MySqlCompatibilityTest" classname="Tests.Feature.MySqlCompatibilityTest" assertions="4" time="0.056433"/>
+        <testcase name="test_admin_can_create_update_and_deactivate_a_product_with_variants_on_mysql" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" line="175" class="Tests\Feature\MySqlCompatibilityTest" classname="Tests.Feature.MySqlCompatibilityTest" assertions="27" time="0.162326"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\OrderPaymentsTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" tests="5" assertions="67" errors="0" failures="0" skipped="0" time="0.872859">
+        <testcase name="test_bank_checkout_uses_final_quote_and_snapshots_encrypted_settings" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" line="24" class="Tests\Feature\OrderPaymentsTest" classname="Tests.Feature.OrderPaymentsTest" assertions="12" time="0.129461"/>
+        <testcase name="test_bank_unavailable_keeps_cart_and_stock_and_user_cannot_enable_configuration" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" line="49" class="Tests\Feature\OrderPaymentsTest" classname="Tests.Feature.OrderPaymentsTest" assertions="7" time="0.092870"/>
+        <testcase name="test_transfer_report_and_admin_verification_preserve_order_stages_and_are_idempotent" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" line="61" class="Tests\Feature\OrderPaymentsTest" classname="Tests.Feature.OrderPaymentsTest" assertions="28" time="0.287796"/>
+        <testcase name="test_expiration_and_cancel_release_stock_once_and_late_receipts_require_manual_support" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" line="104" class="Tests\Feature\OrderPaymentsTest" classname="Tests.Feature.OrderPaymentsTest" assertions="11" time="0.189753"/>
+        <testcase name="test_cod_completion_and_cash_verification_are_separate_for_loyalty" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" line="125" class="Tests\Feature\OrderPaymentsTest" classname="Tests.Feature.OrderPaymentsTest" assertions="9" time="0.172979"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeLegacyRetestTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" tests="1" assertions="33" errors="0" failures="0" skipped="0" time="0.184642">
+        <testcase name="test_legacy_wishlist_order_ownership_and_checkout_contract" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" line="118" class="Tests\Feature\UpgradeLegacyRetestTest" classname="Tests.Feature.UpgradeLegacyRetestTest" assertions="33" time="0.184642"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeOrderFlowTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" tests="6" assertions="64" errors="0" failures="0" skipped="0" time="1.020509">
+        <testcase name="test_completion_requires_shop_and_owner_and_is_idempotent" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="20" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="22" time="0.278087"/>
+        <testcase name="test_early_customer_confirmation_waits_for_shop" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="47" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="8" time="0.157160"/>
+        <testcase name="test_cancel_validates_restocks_once_and_reorder_preserves_cart" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="62" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="15" time="0.198191"/>
+        <testcase name="test_legacy_completed_stays_visible_but_is_excluded_from_two_side_totals" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="82" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="6" time="0.111521"/>
+        <testcase name="test_cancel_rejects_orders_in_delivery_or_finished" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="92" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="7" time="0.118207"/>
+        <testcase name="test_reorder_reports_sold_out_and_removed_variants_without_losing_available_items" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="104" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="6" time="0.157342"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradePricingTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" tests="7" assertions="41" errors="0" failures="0" skipped="0" time="1.011010">
+        <testcase name="test_coupon_is_capped_snapshotted_idempotent_and_cannot_exceed_limit" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="23" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="10" time="0.104563"/>
+        <testcase name="test_loyalty_accrues_once_after_both_sides_and_applies_next_order" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="50" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="6" time="0.219046"/>
+        <testcase name="test_coupon_enforces_scope_minimum_and_customer_limit" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="75" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="5" time="0.128684"/>
+        <testcase name="test_coupon_rejects_missing_expired_and_future_promotions" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="102" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="5" time="0.089937"/>
+        <testcase name="test_auto_discount_competes_with_loyalty_and_entered_code_takes_priority" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="119" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="6" time="0.120125"/>
+        <testcase name="test_cancelled_and_historical_orders_do_not_accrue_loyalty" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="138" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="3" time="0.135149"/>
+        <testcase name="test_admin_activates_a_tier_by_schedule_and_spend_threshold" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="153" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="6" time="0.213507"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

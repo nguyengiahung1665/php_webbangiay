@@ -1,0 +1,152 @@
+[
+  {
+    "id": "TC_AC_002 TC_AC_003 TC_AC_004 TC_AC_006",
+    "viewport": "1440x900",
+    "steps": "Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent",
+    "actual": {
+      "created": "UI parent category 1440-1795337858548",
+      "edited_status": "Ẩn",
+      "empty_field_rejected": true,
+      "name_256_http": 422,
+      "cancel_preserved": true,
+      "confirmed_deleted": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AB_002 TC_AB_003 TC_AB_004 TC_AB_006",
+    "viewport": "1440x900",
+    "steps": "Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent",
+    "actual": {
+      "created": "UI parent brand 1440-1795337858548",
+      "edited_status": "Ẩn",
+      "empty_field_rejected": true,
+      "name_256_http": 422,
+      "cancel_preserved": true,
+      "confirmed_deleted": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AP_002 TC_AP_003 TC_AP_004 TC_AP_006 TC_AP_007 TC_AP_008 TC_AP_011 TC_AORD_001",
+    "viewport": "1440x900",
+    "steps": "Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive",
+    "actual": {
+      "product_id": 55,
+      "order_id": 46,
+      "original_sku": "UI-SKU-1440-1795337858548",
+      "snapshot_sku": "UI-SKU-1440-1795337858548",
+      "unit_price": 499999,
+      "stock_after_edit": 4,
+      "invalid_fields_prices_images_http": 422,
+      "removed_sku_cart_http": 422,
+      "new_sku": "UI-SKU-1440-1795337858548-NEW",
+      "gallery_count": 1,
+      "old_thumbnail_http": 403,
+      "old_file_exists": false,
+      "new_thumbnail_after_delete_http": 200,
+      "public_product_after_delete_http": 404
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AC_002 TC_AC_003 TC_AC_004 TC_AC_006",
+    "viewport": "390x844",
+    "steps": "Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent",
+    "actual": {
+      "created": "UI parent category 390-1795337883136",
+      "edited_status": "Ẩn",
+      "empty_field_rejected": true,
+      "name_256_http": 422,
+      "cancel_preserved": true,
+      "confirmed_deleted": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AB_002 TC_AB_003 TC_AB_004 TC_AB_006",
+    "viewport": "390x844",
+    "steps": "Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent",
+    "actual": {
+      "created": "UI parent brand 390-1795337883136",
+      "edited_status": "Ẩn",
+      "empty_field_rejected": true,
+      "name_256_http": 422,
+      "cancel_preserved": true,
+      "confirmed_deleted": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AP_002 TC_AP_003 TC_AP_004 TC_AP_006 TC_AP_007 TC_AP_008 TC_AP_011 TC_AORD_001",
+    "viewport": "390x844",
+    "steps": "Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive",
+    "actual": {
+      "product_id": 56,
+      "order_id": 47,
+      "original_sku": "UI-SKU-390-1795337883136",
+      "snapshot_sku": "UI-SKU-390-1795337883136",
+      "unit_price": 499999,
+      "stock_after_edit": 4,
+      "invalid_fields_prices_images_http": 422,
+      "removed_sku_cart_http": 422,
+      "new_sku": "UI-SKU-390-1795337883136-NEW",
+      "gallery_count": 1,
+      "old_thumbnail_http": 403,
+      "old_file_exists": false,
+      "new_thumbnail_after_delete_http": 200,
+      "public_product_after_delete_http": 404
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AC_002 TC_AC_003 TC_AC_004 TC_AC_006",
+    "viewport": "320x568",
+    "steps": "Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent",
+    "actual": {
+      "created": "UI parent category 320-1795337911724",
+      "edited_status": "Ẩn",
+      "empty_field_rejected": true,
+      "name_256_http": 422,
+      "cancel_preserved": true,
+      "confirmed_deleted": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AB_002 TC_AB_003 TC_AB_004 TC_AB_006",
+    "viewport": "320x568",
+    "steps": "Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent",
+    "actual": {
+      "created": "UI parent brand 320-1795337911724",
+      "edited_status": "Ẩn",
+      "empty_field_rejected": true,
+      "name_256_http": 422,
+      "cancel_preserved": true,
+      "confirmed_deleted": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AP_002 TC_AP_003 TC_AP_004 TC_AP_006 TC_AP_007 TC_AP_008 TC_AP_011 TC_AORD_001",
+    "viewport": "320x568",
+    "steps": "Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive",
+    "actual": {
+      "product_id": 57,
+      "order_id": 48,
+      "original_sku": "UI-SKU-320-1795337911724",
+      "snapshot_sku": "UI-SKU-320-1795337911724",
+      "unit_price": 499999,
+      "stock_after_edit": 4,
+      "invalid_fields_prices_images_http": 422,
+      "removed_sku_cart_http": 422,
+      "new_sku": "UI-SKU-320-1795337911724-NEW",
+      "gallery_count": 1,
+      "old_thumbnail_http": 403,
+      "old_file_exists": false,
+      "new_thumbnail_after_delete_http": 200,
+      "public_product_after_delete_http": 404
+    },
+    "status": "Đạt"
+  }
+]

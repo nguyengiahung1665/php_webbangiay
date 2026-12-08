@@ -1,0 +1,1 @@
+﻿{"schema_name":"sneakershop_upgrade_phpunit","port":3307,"datadir":"C:\\laragon\\www\\LTMNM_WebBanGiay-main\\qa\\testsprite-full-acceptance\\runtime\\mysql-phpunit\\","version":"8.4.3","mail":"array","queue":"sync","storage":"C:\\laragon\\www\\LTMNM_WebBanGiay-main\\qa\\testsprite-full-acceptance\\runtime\\phpunit"}

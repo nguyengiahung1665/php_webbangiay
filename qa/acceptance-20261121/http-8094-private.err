@@ -1,0 +1,68 @@
+[Sat Nov 21 07:53:57 2026] PHP 8.3.30 Development Server (http://127.0.0.1:8094) started
+[Sat Nov 21 07:54:01 2026] 127.0.0.1:49668 Accepted
+[Sat Nov 21 07:54:01 2026] 127.0.0.1:49668 Closing
+[Sat Nov 21 07:54:01 2026] 127.0.0.1:49672 Accepted
+[Sat Nov 21 07:54:02 2026] 127.0.0.1:49672 Closing
+[Sat Nov 21 07:54:02 2026] 127.0.0.1:49673 Accepted
+[Sat Nov 21 07:54:02 2026] 127.0.0.1:49673 Closing
+[Sat Nov 21 07:54:02 2026] 127.0.0.1:49679 Accepted
+[Sat Nov 21 07:54:02 2026] 127.0.0.1:49679 Closing
+[Sat Nov 21 07:54:02 2026] 127.0.0.1:49683 Accepted
+[Sat Nov 21 07:54:02 2026] 127.0.0.1:49683 Closing
+[Sat Nov 21 07:59:10 2026] 127.0.0.1:52206 Accepted
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:52206 Closing
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:57983 Accepted
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:57983 [200]: GET /build/assets/app-OHlOD_bS.css
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:53064 Accepted
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:53064 [200]: GET /build/assets/app-CiQYn34V.js
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:57983 Closing
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:53064 Closing
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:59540 Accepted
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:59540 [200]: GET /favicon.ico
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:59540 Closing
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:53605 Accepted
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:53605 Closing
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:51400 Accepted
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:51400 [200]: GET /build/assets/app-OHlOD_bS.css
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:60022 Accepted
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:60022 [200]: GET /build/assets/app-CiQYn34V.js
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:51400 Closing
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:60022 Closing
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:64230 Accepted
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:64230 [200]: GET /favicon.ico
+[Sat Nov 21 07:59:11 2026] 127.0.0.1:64230 Closing
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:63956 Accepted
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:63956 Closing
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:61894 Accepted
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:61894 [200]: GET /build/assets/app-OHlOD_bS.css
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:59565 Accepted
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:59565 [200]: GET /build/assets/app-CiQYn34V.js
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:61894 Closing
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:59565 Closing
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:63571 Accepted
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:63571 [200]: GET /favicon.ico
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:63571 Closing
+[Sat Nov 21 08:02:04 2026] 127.0.0.1:52697 Accepted
+[Sat Nov 21 08:02:05 2026] 127.0.0.1:52697 Closing
+[Sat Nov 21 08:02:05 2026] 127.0.0.1:54299 Accepted
+[Sat Nov 21 08:02:05 2026] 127.0.0.1:54299 [200]: GET /build/assets/app-OHlOD_bS.css
+[Sat Nov 21 08:02:05 2026] 127.0.0.1:62173 Accepted
+[Sat Nov 21 08:02:05 2026] 127.0.0.1:62173 [200]: GET /build/assets/app-CiQYn34V.js
+[Sat Nov 21 08:02:05 2026] 127.0.0.1:54299 Closing
+[Sat Nov 21 08:02:05 2026] 127.0.0.1:62173 Closing
+[Sat Nov 21 08:02:05 2026] 127.0.0.1:58295 Accepted
+[Sat Nov 21 08:02:05 2026] 127.0.0.1:58295 [200]: GET /favicon.ico
+[Sat Nov 21 08:02:05 2026] 127.0.0.1:58295 Closing
+[Sat Nov 21 08:06:53 2026] 127.0.0.1:51413 Accepted
+[Sat Nov 21 08:06:53 2026] 127.0.0.1:51413 Closing
+[Sat Nov 21 08:06:53 2026] 127.0.0.1:51415 Accepted
+[Sat Nov 21 08:06:53 2026] 127.0.0.1:51415 Closing
+[Sat Nov 21 08:06:53 2026] 127.0.0.1:51417 Accepted
+[Sat Nov 21 08:06:54 2026] 127.0.0.1:51417 Closing
+[Sat Nov 21 08:06:54 2026] 127.0.0.1:51418 Accepted
+[Sat Nov 21 08:06:54 2026] 127.0.0.1:51418 Closing
+[Sat Nov 21 08:06:54 2026] 127.0.0.1:51420 Accepted
+[Sat Nov 21 08:06:55 2026] 127.0.0.1:51420 Closing
+[Sat Nov 21 08:06:55 2026] 127.0.0.1:51422 Accepted
+[Sat Nov 21 08:06:55 2026] 127.0.0.1:51422 [200]: GET /images/product-placeholder.svg
+[Sat Nov 21 08:06:55 2026] 127.0.0.1:51422 Closing

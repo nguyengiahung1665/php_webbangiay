@@ -1,0 +1,367 @@
+{
+  "rows": [
+    {
+      "id": "TC_HOME_003",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "groups": [
+          {
+            "url": "/danh-muc/qa-api-27ca17b1",
+            "facet": "category",
+            "expected": [
+              "/san-pham/qa-api-27ca17b1"
+            ],
+            "products": [
+              "/san-pham/qa-api-27ca17b1"
+            ]
+          },
+          {
+            "url": "/thuong-hieu/qa-api-27ca17b1",
+            "facet": "brand",
+            "expected": [
+              "/san-pham/qa-api-27ca17b1"
+            ],
+            "products": [
+              "/san-pham/qa-api-27ca17b1"
+            ]
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "TC_UI_001",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "keyboardReachedBrand": true,
+        "escapeCollapsed": true,
+        "expanded": "true",
+        "labelIconSeparate": true,
+        "brandProducts": [
+          "/san-pham/qa-api-27ca17b1"
+        ],
+        "logoDestination": "/"
+      },
+      "passed": true
+    },
+    {
+      "id": "AUDIT_CATALOG_PATH_CACHE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "/san-pham?sort=price_asc": [
+          "/san-pham/qa-api-27ca17b1",
+          "/san-pham/qa-web-27ca17b1",
+          "/san-pham/qa-api-e66552d7",
+          "/san-pham/qa-web-e66552d7",
+          "/san-pham/qa-api-7bd2410f",
+          "/san-pham/qa-web-7bd2410f",
+          "/san-pham/qa-api-a67753da",
+          "/san-pham/qa-web-a67753da",
+          "/san-pham/qa-api-53865b60",
+          "/san-pham/qa-web-53865b60",
+          "/san-pham/qa-api-b751c0a8",
+          "/san-pham/qa-web-b751c0a8"
+        ],
+        "/danh-muc/qa-web-27ca17b1?sort=price_asc": [
+          "/san-pham/qa-web-27ca17b1"
+        ],
+        "/thuong-hieu/qa-api-27ca17b1?sort=price_asc": [
+          "/san-pham/qa-api-27ca17b1"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "GUEST_IMAGE_PARITY",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "guest": {
+          "src": "/storage/products/nike-air-force-1-low.jpg",
+          "width": 480,
+          "height": 600,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            307,
+            307
+          ],
+          "wishlist": [
+            42,
+            42
+          ],
+          "detailSrc": "/storage/products/nike-air-force-1-low.jpg"
+        },
+        "customer": {
+          "src": "/storage/products/nike-air-force-1-low.jpg",
+          "width": 480,
+          "height": 600,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            307,
+            307
+          ],
+          "wishlist": [
+            42,
+            42
+          ],
+          "detailSrc": "/storage/products/nike-air-force-1-low.jpg"
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "TC_REV_002",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "post": 302,
+        "visible": true,
+        "thankYou": true
+      },
+      "passed": true
+    },
+    {
+      "id": "TC_AR_001",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "post": 201,
+        "review": "Giày vừa",
+        "visible": true
+      },
+      "passed": true
+    },
+    {
+      "id": "AUDIT_REVIEW_CACHE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "qa-web-27ca17b1": {
+          "showsReview": true,
+          "count": "1 đánh giá"
+        },
+        "qa-api-27ca17b1": {
+          "showsReview": true,
+          "count": "1 đánh giá"
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "TC_ACART_003",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "put": 404,
+        "delete": 404,
+        "ownerQuantity": 1
+      },
+      "passed": true
+    },
+    {
+      "id": "AUDIT_HOME_IMAGE_CLICK_QA",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "http://127.0.0.1:8095": {
+          "src": "/storage/products/nike-air-force-1-low.jpg",
+          "width": 480,
+          "height": 600,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            307,
+            307
+          ],
+          "wishlist": [
+            42,
+            42
+          ],
+          "destination": "/san-pham/qa-web-27ca17b1"
+        },
+        "http://127.0.0.1:8000": {
+          "src": "/storage/products/adidas-samba-og.jpg",
+          "width": 500,
+          "height": 500,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            307,
+            307
+          ],
+          "wishlist": [
+            42,
+            42
+          ],
+          "destination": "/san-pham/skechers-uno-stand-on-air"
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "AUDIT_ORDER_MODAL_A11Y",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "choices": [
+          "processing",
+          "cancelled"
+        ],
+        "accessibleDialogs": 1,
+        "initialFocus": "status",
+        "ariaHidden": null,
+        "closedWithEscape": true,
+        "returnedFocus": "open-status-modal"
+      },
+      "passed": true
+    },
+    {
+      "id": "AUDIT_HOME_IMAGE_CLICK_QA",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "observed": {
+        "http://127.0.0.1:8095": {
+          "src": "/storage/products/nike-air-force-1-low.jpg",
+          "width": 480,
+          "height": 600,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            178,
+            178
+          ],
+          "wishlist": [
+            35,
+            35
+          ],
+          "destination": "/san-pham/qa-web-27ca17b1"
+        },
+        "http://127.0.0.1:8000": {
+          "src": "/storage/products/adidas-samba-og.jpg",
+          "width": 500,
+          "height": 500,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            178,
+            178
+          ],
+          "wishlist": [
+            35,
+            35
+          ],
+          "destination": "/san-pham/skechers-uno-stand-on-air"
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "AUDIT_ORDER_MODAL_A11Y",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "observed": {
+        "choices": [
+          "processing",
+          "cancelled"
+        ],
+        "accessibleDialogs": 1,
+        "initialFocus": "status",
+        "ariaHidden": null,
+        "closedWithEscape": true,
+        "returnedFocus": "open-status-modal"
+      },
+      "passed": true
+    },
+    {
+      "id": "AUDIT_HOME_IMAGE_CLICK_QA",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "observed": {
+        "http://127.0.0.1:8095": {
+          "src": "/storage/products/nike-air-force-1-low.jpg",
+          "width": 480,
+          "height": 600,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            143,
+            143
+          ],
+          "wishlist": [
+            35,
+            35
+          ],
+          "destination": "/san-pham/qa-web-27ca17b1"
+        },
+        "http://127.0.0.1:8000": {
+          "src": "/storage/products/adidas-samba-og.jpg",
+          "width": 500,
+          "height": 500,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            143,
+            143
+          ],
+          "wishlist": [
+            35,
+            35
+          ],
+          "destination": "/san-pham/skechers-uno-stand-on-air"
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "AUDIT_ORDER_MODAL_A11Y",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "observed": {
+        "choices": [
+          "processing",
+          "cancelled"
+        ],
+        "accessibleDialogs": 1,
+        "initialFocus": "status",
+        "ariaHidden": null,
+        "closedWithEscape": true,
+        "returnedFocus": "open-status-modal"
+      },
+      "passed": true
+    }
+  ],
+  "errors": []
+}

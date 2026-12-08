@@ -1,0 +1,85 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "qr": {
+      "inside": true,
+      "overflow": 0,
+      "width": 285,
+      "loaded": true
+    },
+    "success": {
+      "overflow": 0,
+      "animation": "none",
+      "orderLink": true,
+      "shoppingLink": true
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "qr": {
+      "inside": true,
+      "overflow": 0,
+      "width": 285,
+      "loaded": true
+    },
+    "success": {
+      "overflow": 0,
+      "animation": "none",
+      "orderLink": true,
+      "shoppingLink": true
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "qr": {
+      "inside": true,
+      "overflow": 0,
+      "width": 241.875,
+      "loaded": true
+    },
+    "success": {
+      "overflow": 0,
+      "animation": "none",
+      "orderLink": true,
+      "shoppingLink": true
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "qr": {
+      "inside": true,
+      "overflow": 0,
+      "width": 285,
+      "loaded": true
+    },
+    "success": {
+      "overflow": 0,
+      "animation": "none",
+      "orderLink": true,
+      "shoppingLink": true
+    }
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "qr": {
+      "inside": true,
+      "overflow": 0,
+      "width": 262,
+      "loaded": true
+    },
+    "success": {
+      "overflow": 0,
+      "animation": "none",
+      "orderLink": true,
+      "shoppingLink": true
+    }
+  },
+  {
+    "noJavaScriptFallback": true
+  }
+]

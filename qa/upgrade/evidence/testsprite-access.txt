@@ -1,0 +1,3 @@
+PowerShell kiểm tra testsprite_tests/tmp/config.json: tệp có tồn tại.
+Get-Content trả PermissionDenied / UnauthorizedAccessException khi đọc cấu hình.
+Runner không được khởi động vì không thể xác minh cổng cấu hình là QA.

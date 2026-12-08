@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\laragon\www\LTMNM_WebBanGiay-main\qa\upgrade\evidence\phpunit.xml" tests="11" assertions="125" errors="0" failures="0" skipped="0" time="1.074005">
+    <testsuite name="Feature" tests="11" assertions="125" errors="0" failures="0" skipped="0" time="1.074005">
+      <testsuite name="Tests\Feature\CatalogAssistantTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CatalogAssistantTest.php" tests="2" assertions="26" errors="0" failures="0" skipped="0" time="0.329242">
+        <testcase name="test_matches_price_color_size_sale_and_stock_on_the_same_public_sku" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CatalogAssistantTest.php" line="16" class="Tests\Feature\CatalogAssistantTest" classname="Tests.Feature.CatalogAssistantTest" assertions="9" time="0.279325"/>
+        <testcase name="test_faq_off_topic_and_injection_never_call_an_external_provider" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CatalogAssistantTest.php" line="36" class="Tests\Feature\CatalogAssistantTest" classname="Tests.Feature.CatalogAssistantTest" assertions="17" time="0.049917"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeInteractionTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" tests="9" assertions="99" errors="0" failures="0" skipped="0" time="0.744763">
+        <testcase name="test_guest_wishlist_merges_without_duplicates_and_stays_private_after_logout" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="17" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="11" time="0.122207"/>
+        <testcase name="test_guest_chat_is_claimed_and_only_owner_and_admin_can_read" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="33" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="16" time="0.089397"/>
+        <testcase name="test_admin_account_protected_and_customer_lock_revokes_token_and_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="55" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="6" time="0.065182"/>
+        <testcase name="test_guest_can_remove_favorite_and_keeps_state_on_reload" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="69" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="10" time="0.077663"/>
+        <testcase name="test_admin_can_filter_unread_and_open_conversations" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="83" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="16" time="0.102263"/>
+        <testcase name="test_chat_enforces_message_rate_limit" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="100" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="22" time="0.115975"/>
+        <testcase name="test_admin_can_filter_and_unlock_customer_account" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="109" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="9" time="0.076351"/>
+        <testcase name="test_chat_redacts_known_credential_shapes" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="122" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="4" time="0.048033"/>
+        <testcase name="test_ai_faq_marks_source_and_offers_handoff_for_unknown_policy" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="133" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="5" time="0.047692"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

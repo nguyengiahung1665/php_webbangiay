@@ -1,0 +1,1 @@
+﻿{"legacy":[{"id":5,"status":"pending","payment_method":"cod","total_price":"750000","order_code":"QA-MAIN-LEGACY-COD"},{"id":6,"status":"pending","payment_method":"bank_transfer","total_price":"750000","order_code":"QA-MAIN-LEGACY-BANK_TRANSFER"}],"fingerprint":"6d930179491797d7fb794cfe029f0b8dd5ee509c353fae0a93e2505455f0b632","payment_table":true,"legacy_payment_rows":0}

@@ -1,0 +1,42 @@
+{
+    "gitAvailable":  false,
+    "beforeManifestHash":  "C64E9D731F9D422A10C84204CFB70423CF9F65E6B2CB8329CBD4BD878F079F69",
+    "beforeFiles":  177,
+    "beforeDifferences":  0,
+    "changedFiles":  [
+                         "app/Console/Commands/GenerateProductVariants.php",
+                         "app/Http/Controllers/Api/CartController.php",
+                         "app/Http/Controllers/HomeController.php",
+                         "app/Http/Controllers/ProductController.php",
+                         "app/Models/Product.php",
+                         "app/Models/Review.php",
+                         "app/Services/CacheService.php",
+                         "app/Services/CartService.php",
+                         "database/seeders/ProductSeeder.php",
+                         "resources/css/app.css",
+                         "resources/js/ui.js",
+                         "resources/views/admin/orders/show.blade.php",
+                         "resources/views/components/product-card.blade.php",
+                         "resources/views/layouts/app.blade.php",
+                         "resources/views/products/index.blade.php",
+                         "tests/Feature/AcceptanceValidationTest.php",
+                         "tests/Feature/ProductCatalogFilterTest.php"
+                     ],
+    "workbookHash":  "9C63B9469D4DDF37E3E0F0D2B25AEA763AABE4A04B74B7DC1F252C0B6894790F",
+    "php":  "8.3.30",
+    "laravel":  "13.20.0",
+    "mysql":  "8.4.3",
+    "site":  "127.0.0.1:8000",
+    "siteDatabase":  "127.0.0.1:3306/webbangiay",
+    "uiDatabase":  "127.0.0.1:3307/sneakershop_qa_retest_20261121_web",
+    "testDatabase":  "127.0.0.1:3307/sneakershop_qa",
+    "oldAssets":  [
+                      "assets/app-OHlOD_bS.css",
+                      "assets/app-CiQYn34V.js"
+                  ],
+    "baselineBuildMatched":  true,
+    "newAssets":  [
+                      "assets/app-21lrUIi5.css",
+                      "assets/app-0UhYRX1_.js"
+                  ]
+}

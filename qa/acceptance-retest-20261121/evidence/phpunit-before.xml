@@ -1,0 +1,1031 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\laragon\www\LTMNM_WebBanGiay-main\phpunit.xml" tests="6" assertions="49" errors="0" failures="5" skipped="0" time="2.311206">
+    <testsuite name="Feature" tests="6" assertions="49" errors="0" failures="5" skipped="0" time="2.311206">
+      <testsuite name="Tests\Feature\AcceptanceValidationTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" tests="4" assertions="18" errors="0" failures="4" skipped="0" time="0.790601">
+        <testcase name="test_tc_acart_003_put_and_delete_return_404_for_another_customer" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="89" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="1" time="0.320466">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceValidationTest::test_tc_acart_003_put_and_delete_return_404_for_another_customer&#13;
+Expected response status code [404] but received 422.
+Failed asserting that 422 is identical to 404.&#13;
+&#13;
+The following errors occurred during the last request:
+
+{
+    "message": "Không tìm thấy mục giỏ hàng của bạn.",
+    "errors": {
+        "cart_item": [
+            "Không tìm thấy mục giỏ hàng của bạn."
+        ]
+    }
+}
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:151
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php:95</failure>
+        </testcase>
+        <testcase name="test_tc_rev_002_003_cancelled_purchase_is_currently_eligible_and_duplicate_rejected" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="103" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="7" time="0.140773">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceValidationTest::test_tc_rev_002_003_cancelled_purchase_is_currently_eligible_and_duplicate_rejected&#13;
+Failed asserting that '&lt;!DOCTYPE html&gt;\n
+&lt;html lang="vi"&gt;\n
+&lt;head&gt;\n
+    &lt;meta charset="UTF-8"&gt;\n
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;\n
+    &lt;meta name="csrf-token" content="tkvfgVg89K7xfen3jSFzL8mvjl9TiH005Xd7M00W"&gt;\n
+    &lt;meta name="app-user-logged-in" content="1"&gt;\n
+    &lt;meta name="app-user-is-admin" content="0"&gt;\n
+    &lt;meta name="description" content="SneakerShop - giày thể thao chính hãng, phong cách hiện đại."&gt;\n
+    &lt;title&gt;QA original — SneakerShop&lt;/title&gt;\n
+            &lt;link rel="preload" as="style" href="http://localhost/build/assets/app-OHlOD_bS.css" /&gt;&lt;link rel="modulepreload" as="script" href="http://localhost/build/assets/app-CiQYn34V.js" /&gt;&lt;link rel="stylesheet" href="http://localhost/build/assets/app-OHlOD_bS.css" /&gt;&lt;script type="module" src="http://localhost/build/assets/app-CiQYn34V.js"&gt;&lt;/script&gt;        &lt;/head&gt;\n
+&lt;body class="storefront"&gt;\n
+    &lt;a href="#main-content" class="skip-link"&gt;Chuyển đến nội dung chính&lt;/a&gt;\n
+    &lt;div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="false"&gt;\n
+                        &lt;div class="app-toast app-toast--success" data-auto-dismiss="7000" role="status"&gt;\n
+                &lt;span class="app-toast__icon" aria-hidden="true"&gt;&lt;/span&gt;\n
+                &lt;div class="app-toast__message"&gt;Cảm ơn bạn đã đánh giá sản phẩm!&lt;/div&gt;\n
+                &lt;button type="button" class="app-toast__close" aria-label="Đóng thông báo"&gt;&amp;times;&lt;/button&gt;\n
+            &lt;/div&gt;\n
+                                                &lt;/div&gt;\n
+\n
+    &lt;div class="announcement-bar"&gt;\n
+        &lt;div class="container announcement-bar__inner"&gt;\n
+            &lt;span&gt;Miễn phí vận chuyển cho đơn từ 500.000₫&lt;/span&gt;\n
+            &lt;div class="announcement-links"&gt;\n
+                &lt;a href="tel:0987654321"&gt;&lt;svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 1.9Z"/&gt; &lt;/svg&gt;\n
+ 0987 654 321&lt;/a&gt;\n
+                &lt;a href="mailto:info@webanhang.com"&gt;&lt;svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;rect x="3" y="5" width="18" height="14" rx="2"/&gt;&lt;path d="m3 7 9 6 9-6"/&gt; &lt;/svg&gt;\n
+ Hỗ trợ&lt;/a&gt;\n
+            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;header class="site-header" data-site-header&gt;\n
+        &lt;div class="container site-header__inner"&gt;\n
+            &lt;button type="button" class="icon-button menu-toggle" data-mobile-menu-toggle aria-controls="mobile-navigation" aria-expanded="false" aria-label="Mở menu"&gt;\n
+                &lt;svg class="icon" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M4 7h16M4 12h16M4 17h16"/&gt; &lt;/svg&gt;\n
+            &lt;/button&gt;\n
+\n
+            &lt;a href="http://localhost" class="brand-logo" aria-label="SneakerShop - Trang chủ"&gt;SNEAKER&lt;span&gt;SHOP&lt;/span&gt;&lt;/a&gt;\n
+\n
+            &lt;nav class="desktop-nav" aria-label="Điều hướng chính"&gt;\n
+                &lt;a href="http://localhost" class=""&gt;Trang chủ&lt;/a&gt;\n
+                                    &lt;a href="http://localhost/danh-muc/cat6b00f60cafdbd" class=""&gt;QA&lt;/a&gt;\n
+                                    &lt;a href="http://localhost/danh-muc/cat6b0026f6a131b" class=""&gt;QA category&lt;/a&gt;\n
+                                &lt;a href="http://localhost/san-pham" class="is-active"&gt;Sản phẩm&lt;/a&gt;\n
+                &lt;div class="nav-dropdown"&gt;\n
+                    &lt;button type="button" class="nav-dropdown__trigger" aria-expanded="false"&gt;Thương hiệu &lt;svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="m6 9 6 6 6-6"/&gt; &lt;/svg&gt;\n
+&lt;/button&gt;\n
+                    &lt;div class="nav-dropdown__panel"&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/brand6b00f60cb01ec"&gt;QA&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/brand6b0026f6a161d"&gt;QA brand&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/brand6b002758af5b0"&gt;QA brand&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/brand6b003b0cac6b6"&gt;QA brand&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/brand6b003b0cae359"&gt;QA brand&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-1"&gt;QA brand 1&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-10"&gt;QA brand 10&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-11"&gt;QA brand 11&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-12"&gt;QA brand 12&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-13"&gt;QA brand 13&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-14"&gt;QA brand 14&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-15"&gt;QA brand 15&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-16"&gt;QA brand 16&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-17"&gt;QA brand 17&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-18"&gt;QA brand 18&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-19"&gt;QA brand 19&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-2"&gt;QA brand 2&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-20"&gt;QA brand 20&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-21"&gt;QA brand 21&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-22"&gt;QA brand 22&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-23"&gt;QA brand 23&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-24"&gt;QA brand 24&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-3"&gt;QA brand 3&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-4"&gt;QA brand 4&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-5"&gt;QA brand 5&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-6"&gt;QA brand 6&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-7"&gt;QA brand 7&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-8"&gt;QA brand 8&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-9"&gt;QA brand 9&lt;/a&gt;\n
+                                            &lt;/div&gt;\n
+                &lt;/div&gt;\n
+                &lt;a href="http://localhost/san-pham?sale=1" class="nav-sale "&gt;Sale&lt;/a&gt;\n
+            &lt;/nav&gt;\n
+\n
+            &lt;div class="header-actions"&gt;\n
+                &lt;form action="http://localhost/san-pham" method="GET" class="header-search" role="search"&gt;\n
+                    &lt;label class="sr-only" for="header-search"&gt;Tìm kiếm sản phẩm&lt;/label&gt;\n
+                    &lt;input id="header-search" type="search" name="search" placeholder="Tìm kiếm" value=""&gt;\n
+                    &lt;button type="submit" aria-label="Tìm kiếm"&gt;&lt;svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="m20 20-4-4"/&gt; &lt;/svg&gt;\n
+&lt;/button&gt;\n
+                &lt;/form&gt;\n
+                &lt;button type="button" class="icon-button mobile-search-toggle" data-mobile-search-toggle aria-label="Mở tìm kiếm"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="m20 20-4-4"/&gt; &lt;/svg&gt;\n
+&lt;/button&gt;\n
+                &lt;a href="http://localhost/yeu-thich" class="icon-button" aria-label="Yêu thích"&gt;\n
+                    &lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/&gt; &lt;/svg&gt;\n
+                                    &lt;/a&gt;\n
+                &lt;a href="http://localhost/gio-hang" class="icon-button" aria-label="Giỏ hàng"&gt;\n
+                    &lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M6 8h12l1 13H5L6 8Z"/&gt;&lt;path d="M9 9V6a3 3 0 0 1 6 0v3"/&gt; &lt;/svg&gt;\n
+                                    &lt;/a&gt;\n
+                                    &lt;div class="account-menu"&gt;\n
+                        &lt;button type="button" class="account-menu__trigger" aria-expanded="false"&gt;\n
+                            &lt;span class="account-avatar"&gt;S&lt;/span&gt;\n
+                            &lt;span class="account-name"&gt;Sarai Grimes PhD&lt;/span&gt;\n
+                            &lt;svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="m6 9 6 6 6-6"/&gt; &lt;/svg&gt;\n
+                        &lt;/button&gt;\n
+                        &lt;div class="account-menu__panel"&gt;\n
+                            &lt;div class="account-menu__heading"&gt;&lt;strong&gt;Sarai Grimes PhD&lt;/strong&gt;&lt;small&gt;antoinette.altenwerth@example.org&lt;/small&gt;&lt;/div&gt;\n
+                            &lt;a href="http://localhost/thong-tin"&gt;Thông tin tài khoản&lt;/a&gt;\n
+                            &lt;a href="http://localhost/don-hang"&gt;Đơn hàng của tôi&lt;/a&gt;\n
+                            &lt;a href="http://localhost/yeu-thich"&gt;Yêu thích&lt;/a&gt;\n
+                                                        &lt;form action="http://localhost/dang-xuat" method="POST"&gt;&lt;input type="hidden" name="_token" value="tkvfgVg89K7xfen3jSFzL8mvjl9TiH005Xd7M00W" autocomplete="off"&gt;&lt;button type="submit"&gt;Đăng xuất&lt;/button&gt;&lt;/form&gt;\n
+                        &lt;/div&gt;\n
+                    &lt;/div&gt;\n
+                            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+\n
+        &lt;form action="http://localhost/san-pham" method="GET" class="mobile-search" data-mobile-search hidden&gt;\n
+            &lt;input type="search" name="search" placeholder="Bạn đang tìm đôi giày nào?" value=""&gt;\n
+            &lt;button type="submit"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="m20 20-4-4"/&gt; &lt;/svg&gt;\n
+ Tìm&lt;/button&gt;\n
+        &lt;/form&gt;\n
+\n
+        &lt;div class="mobile-nav" id="mobile-navigation" data-mobile-menu hidden&gt;\n
+            &lt;div class="mobile-nav__head"&gt;\n
+                &lt;strong&gt;Danh mục&lt;/strong&gt;\n
+                &lt;button type="button" class="icon-button" data-mobile-menu-close aria-label="Đóng menu"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="m6 6 12 12M18 6 6 18"/&gt; &lt;/svg&gt;\n
+&lt;/button&gt;\n
+            &lt;/div&gt;\n
+            &lt;nav aria-label="Điều hướng di động"&gt;\n
+                &lt;a href="http://localhost"&gt;Trang chủ&lt;/a&gt;\n
+                &lt;a href="http://localhost/san-pham"&gt;Tất cả sản phẩm&lt;/a&gt;\n
+                &lt;a href="http://localhost/danh-muc/cat6b00f60cafdbd"&gt;QA&lt;/a&gt;&lt;a href="http://localhost/danh-muc/cat6b0026f6a131b"&gt;QA category&lt;/a&gt;&lt;a href="http://localhost/danh-muc/cat6b002758af243"&gt;QA category&lt;/a&gt;&lt;a href="http://localhost/danh-muc/cat6b003b0cac2d9"&gt;QA category&lt;/a&gt;&lt;a href="http://localhost/danh-muc/cat6b003b0cae00b"&gt;QA category&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-1"&gt;QA category 1&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-10"&gt;QA category 10&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-11"&gt;QA category 11&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-12"&gt;QA category 12&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-13"&gt;QA category 13&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-14"&gt;QA category 14&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-15"&gt;QA category 15&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-16"&gt;QA category 16&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-17"&gt;QA category 17&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-18"&gt;QA category 18&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-19"&gt;QA category 19&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-2"&gt;QA category 2&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-20"&gt;QA category 20&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-21"&gt;QA category 21&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-22"&gt;QA category 22&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-23"&gt;QA category 23&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-24"&gt;QA category 24&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-3"&gt;QA category 3&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-4"&gt;QA category 4&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-5"&gt;QA category 5&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-6"&gt;QA category 6&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-7"&gt;QA category 7&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-8"&gt;QA category 8&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-9"&gt;QA category 9&lt;/a&gt;                &lt;a href="http://localhost/san-pham?sale=1" class="nav-sale"&gt;Sale&lt;/a&gt;\n
+            &lt;/nav&gt;\n
+            &lt;div class="mobile-nav__account"&gt;\n
+                                    &lt;a href="http://localhost/thong-tin"&gt;Tài khoản&lt;/a&gt;\n
+                    &lt;a href="http://localhost/don-hang"&gt;Đơn hàng&lt;/a&gt;\n
+                            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+        &lt;button type="button" class="mobile-nav-backdrop" data-mobile-menu-close hidden aria-label="Đóng menu"&gt;&lt;/button&gt;\n
+    &lt;/header&gt;\n
+\n
+    &lt;main id="main-content"&gt;&lt;div class="container page-shell"&gt;\n
+    &lt;ul class="breadcrumb"&gt;\n
+        &lt;li&gt;&lt;a href="http://localhost"&gt;Trang chủ&lt;/a&gt;&lt;/li&gt;\n
+        &lt;li&gt;&lt;a href="http://localhost/san-pham"&gt;Sản phẩm&lt;/a&gt;&lt;/li&gt;\n
+        &lt;li&gt;&lt;a href="http://localhost/danh-muc/cat6b00f60cafdbd"&gt;QA&lt;/a&gt;&lt;/li&gt;        &lt;li&gt;QA original&lt;/li&gt;\n
+    &lt;/ul&gt;\n
+\n
+    &lt;div class="product-detail"&gt;\n
+        &lt;div class="product-gallery"&gt;\n
+            &lt;div class="gallery-main"&gt;&lt;img src="http://localhost/images/product-placeholder.svg" alt="QA original" id="main-product-image" data-product-image data-fallback-src="http://localhost/images/product-placeholder.svg"&gt;&lt;/div&gt;\n
+                    &lt;/div&gt;\n
+\n
+        &lt;div class="detail-info"&gt;\n
+            &lt;div class="detail-info__brand"&gt;QA&lt;/div&gt;\n
+            &lt;h1&gt;QA original&lt;/h1&gt;\n
+            &lt;div class="detail-rating"&gt;\n
+                &lt;span class="rating"&gt;&lt;svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.8 21 7 14.2 2 9.3l6.9-1L12 2Z"/&gt; &lt;/svg&gt;\n
+ Mới&lt;/span&gt;\n
+                &lt;span&gt;·&lt;/span&gt;&lt;a href="#reviews"&gt;0 đánh giá&lt;/a&gt;\n
+            &lt;/div&gt;\n
+            &lt;div class="detail-price"&gt;\n
+                &lt;span class="price-current" id="selected-variant-price"&gt;900,000₫&lt;/span&gt;\n
+                            &lt;/div&gt;\n
+            &lt;div class="detail-description"&gt;Thiết kế hiện đại, dễ phối đồ và phù hợp cho nhịp sống năng động mỗi ngày.&lt;/div&gt;\n
+\n
+            \n
+            &lt;form action="http://localhost/gio-hang/them" method="POST" id="add-to-cart-form" data-variants="[{&amp;quot;id&amp;quot;:322,&amp;quot;size&amp;quot;:&amp;quot;42&amp;quot;,&amp;quot;color_name&amp;quot;:&amp;quot;Black&amp;quot;,&amp;quot;color_code&amp;quot;:null,&amp;quot;stock&amp;quot;:4,&amp;quot;price&amp;quot;:499999}]" data-authenticated="1" data-login-url="http://localhost/dang-nhap"&gt;\n
+                &lt;input type="hidden" name="_token" value="tkvfgVg89K7xfen3jSFzL8mvjl9TiH005Xd7M00W" autocomplete="off"&gt;                &lt;input type="hidden" name="product_id" value="240"&gt;\n
+                &lt;input type="hidden" name="product_variant_id" id="selected-variant" value=""&gt;\n
+\n
+                                    &lt;div class="option-block"&gt;&lt;div class="option-block__head"&gt;&lt;strong&gt;Chọn kích cỡ&lt;/strong&gt;&lt;span&gt;Kích cỡ hết hàng sẽ bị khóa&lt;/span&gt;&lt;/div&gt;&lt;div class="variant-options"&gt;&lt;button type="button" class="variant-option" data-size="42"&gt;42&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;\n
+                \n
+                                    &lt;div class="option-block"&gt;&lt;div class="option-block__head"&gt;&lt;strong&gt;Chọn màu&lt;/strong&gt;&lt;/div&gt;&lt;div class="variant-options"&gt;&lt;button type="button" class="variant-option" data-color-name="Black" data-color-code=""&gt;&lt;i class="color-dot" style="background:#e5e5e5"&gt;&lt;/i&gt;Black&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;\n
+                \n
+                &lt;p class="variant-stock" id="variant-stock-note" aria-live="polite"&gt;&lt;/p&gt;\n
+                &lt;div class="quantity-row"&gt;&lt;strong class="field-label"&gt;Số lượng&lt;/strong&gt;&lt;span class="quantity-control"&gt;&lt;button type="button" id="qty-minus" aria-label="Giảm số lượng"&gt;−&lt;/button&gt;&lt;input type="number" inputmode="numeric" name="quantity" id="qty" value="1" min="1" max="1" aria-label="Số lượng"&gt;&lt;button type="button" id="qty-plus" aria-label="Tăng số lượng"&gt;+&lt;/button&gt;&lt;/span&gt;&lt;/div&gt;\n
+\n
+                &lt;div class="purchase-row"&gt;\n
+                                            &lt;button type="submit" class="btn btn-primary btn-lg"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M6 8h12l1 13H5L6 8Z"/&gt;&lt;path d="M9 9V6a3 3 0 0 1 6 0v3"/&gt; &lt;/svg&gt;\n
+ Thêm vào giỏ hàng&lt;/button&gt;\n
+                                        &lt;button type="submit" form="product-wishlist-form" class="icon-button " aria-label="Thêm vào yêu thích" aria-pressed="false"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/&gt; &lt;/svg&gt;\n
+&lt;/button&gt;\n
+                &lt;/div&gt;\n
+            &lt;/form&gt;\n
+            &lt;form method="POST" action="http://localhost/yeu-thich/toggle/240" id="product-wishlist-form" data-wishlist-form&gt;&lt;input type="hidden" name="_token" value="tkvfgVg89K7xfen3jSFzL8mvjl9TiH005Xd7M00W" autocomplete="off"&gt;&lt;/form&gt;\n
+            &lt;div class="detail-trust"&gt;\n
+                &lt;div&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/&gt;&lt;circle cx="7" cy="18" r="2"/&gt;&lt;circle cx="18" cy="18" r="2"/&gt; &lt;/svg&gt;\n
+&lt;span&gt;Giao hàng nhanh&lt;/span&gt;&lt;/div&gt;\n
+                &lt;div&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M20 7v5h-5M4 17v-5h5"/&gt;&lt;path d="M6.1 8A7 7 0 0 1 18.7 6L20 12M4 12l1.3 6A7 7 0 0 0 17.9 16"/&gt; &lt;/svg&gt;\n
+&lt;span&gt;Hỗ trợ đổi trả&lt;/span&gt;&lt;/div&gt;\n
+                &lt;div&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M12 3 5 6v5c0 4.7 2.8 8.2 7 10 4.2-1.8 7-5.3 7-10V6l-7-3Z"/&gt;&lt;path d="m9 12 2 2 4-5"/&gt; &lt;/svg&gt;\n
+&lt;span&gt;Chính hãng&lt;/span&gt;&lt;/div&gt;\n
+            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;section class="section" id="reviews"&gt;\n
+        &lt;div class="section-heading"&gt;&lt;div&gt;&lt;p class="eyebrow"&gt;Trải nghiệm thực tế&lt;/p&gt;&lt;h2&gt;Đánh giá sản phẩm&lt;/h2&gt;&lt;/div&gt;&lt;/div&gt;\n
+        &lt;div class="reviews-layout"&gt;\n
+            &lt;div class="review-summary"&gt;\n
+                &lt;div class="review-score"&gt;—&lt;/div&gt;\n
+                &lt;div class="rating" style="margin:10px 0"&gt;&lt;svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.8 21 7 14.2 2 9.3l6.9-1L12 2Z"/&gt; &lt;/svg&gt;\n
+ 0 đánh giá&lt;/div&gt;\n
+                &lt;p class="page-subtitle"&gt;Phản hồi từ khách hàng đã mua sản phẩm.&lt;/p&gt;\n
+            &lt;/div&gt;\n
+            &lt;div&gt;\n
+                                                                        \n
+                &lt;div class="review-list"&gt;\n
+                                            &lt;div class="empty-state"&gt;&lt;h2&gt;Chưa có đánh giá&lt;/h2&gt;&lt;p&gt;Hãy là người đầu tiên chia sẻ trải nghiệm về sản phẩm này.&lt;/p&gt;&lt;/div&gt;\n
+                                    &lt;/div&gt;\n
+            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+    &lt;/section&gt;\n
+\n
+    &lt;/div&gt;\n
+&lt;/main&gt;\n
+\n
+    &lt;footer class="site-footer"&gt;\n
+        &lt;div class="container site-footer__grid"&gt;\n
+            &lt;div class="site-footer__brand"&gt;\n
+                &lt;a href="http://localhost" class="brand-logo brand-logo--light"&gt;SNEAKER&lt;span&gt;SHOP&lt;/span&gt;&lt;/a&gt;\n
+                &lt;p&gt;Giày thể thao chính hãng cho mọi chuyển động. Chọn đúng đôi, đi đúng chất.&lt;/p&gt;\n
+                &lt;div class="footer-trust"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M12 3 5 6v5c0 4.7 2.8 8.2 7 10 4.2-1.8 7-5.3 7-10V6l-7-3Z"/&gt;&lt;path d="m9 12 2 2 4-5"/&gt; &lt;/svg&gt;\n
+ Thanh toán an toàn &amp;nbsp; &lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M20 7v5h-5M4 17v-5h5"/&gt;&lt;path d="M6.1 8A7 7 0 0 1 18.7 6L20 12M4 12l1.3 6A7 7 0 0 0 17.9 16"/&gt; &lt;/svg&gt;\n
+ Đổi trả dễ dàng&lt;/div&gt;\n
+            &lt;/div&gt;\n
+            &lt;div&gt;&lt;h2&gt;Mua sắm&lt;/h2&gt;&lt;a href="http://localhost/san-pham"&gt;Sản phẩm&lt;/a&gt;&lt;a href="http://localhost/san-pham?featured=1"&gt;Nổi bật&lt;/a&gt;&lt;a href="http://localhost/san-pham?sale=1"&gt;Khuyến mãi&lt;/a&gt;&lt;/div&gt;\n
+            &lt;div&gt;&lt;h2&gt;Hỗ trợ&lt;/h2&gt;&lt;a href="http://localhost/thong-tin"&gt;Tài khoản&lt;/a&gt;&lt;a href="http://localhost/don-hang"&gt;Theo dõi đơn hàng&lt;/a&gt;&lt;a href="mailto:info@webanhang.com"&gt;Liên hệ&lt;/a&gt;&lt;/div&gt;\n
+            &lt;div&gt;&lt;h2&gt;Liên hệ&lt;/h2&gt;&lt;p&gt;123 Nguyễn Huệ, TP.HCM&lt;/p&gt;&lt;a href="tel:0987654321"&gt;0987 654 321&lt;/a&gt;&lt;a href="mailto:info@webanhang.com"&gt;info@webanhang.com&lt;/a&gt;&lt;p&gt;08:00–22:00, Thứ 2–CN&lt;/p&gt;&lt;/div&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="container site-footer__bottom"&gt;&lt;span&gt;© 2026 SneakerShop.&lt;/span&gt;&lt;span&gt;Thiết kế cho người yêu chuyển động.&lt;/span&gt;&lt;/div&gt;\n
+    &lt;/footer&gt;\n
+\n
+    &lt;div id="confirm-modal" class="app-modal" hidden aria-hidden="true"&gt;\n
+    &lt;div class="app-modal__overlay" data-confirm-cancel&gt;&lt;/div&gt;\n
+    &lt;div class="app-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" aria-describedby="confirm-modal-message"&gt;\n
+        &lt;button type="button" class="app-modal__close" data-confirm-cancel aria-label="Đóng"&gt;&amp;times;&lt;/button&gt;\n
+        &lt;div class="app-modal__icon" aria-hidden="true"&gt;!&lt;/div&gt;\n
+        &lt;h2 id="confirm-modal-title"&gt;Xác nhận thao tác&lt;/h2&gt;\n
+        &lt;p id="confirm-modal-message"&gt;&lt;/p&gt;\n
+        &lt;div class="app-modal__actions"&gt;\n
+            &lt;button type="button" class="btn btn-secondary" data-confirm-cancel&gt;Hủy&lt;/button&gt;\n
+            &lt;button type="button" class="btn btn-primary" id="confirm-modal-submit"&gt;Xác nhận&lt;/button&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+    \n
+    &lt;style&gt;\r\n
+    #sneaker-chat-toggle {\r\n
+        position: fixed;\r\n
+        bottom: 24px;\r\n
+        right: 24px;\r\n
+        z-index: 9999;\r\n
+        background: #171c30;\r\n
+        color: white;\r\n
+        border: none;\r\n
+        border-radius: 50px;\r\n
+        padding: 14px 20px;\r\n
+        cursor: pointer;\r\n
+        box-shadow: 0 5px 20px #0003;\r\n
+        font-weight: 600;\r\n
+    }\r\n
+\r\n
+    #sneaker-chat-box {\r\n
+        display: none;\r\n
+        position: fixed;\r\n
+        bottom: 85px;\r\n
+        right: 24px;\r\n
+        width: 350px;\r\n
+        height: 450px;\r\n
+        max-width: calc(100vw - 32px);\r\n
+        max-height: calc(100dvh - 110px);\r\n
+        background: white;\r\n
+        border-radius: 16px;\r\n
+        box-shadow: 0 10px 40px #0003;\r\n
+        z-index: 9999;\r\n
+        overflow: hidden;\r\n
+        flex-direction: column;\r\n
+        font-family: Arial, sans-serif;\r\n
+    }\r\n
+\r\n
+    .sneaker-chat-header {\r\n
+        background: #171c30;\r\n
+        color: white;\r\n
+        padding: 18px;\r\n
+        display: flex;\r\n
+        justify-content: space-between;\r\n
+        align-items: center;\r\n
+    }\r\n
+\r\n
+    #sneaker-chat-messages {\r\n
+        flex: 1;\r\n
+        overflow-y: auto;\r\n
+        padding: 15px;\r\n
+        display: flex;\r\n
+        flex-direction: column;\r\n
+        gap: 12px;\r\n
+    }\r\n
+\r\n
+    \r\n
+    .sneaker-message {\r\n
+        padding: 12px 15px;\r\n
+        border-radius: 14px;\r\n
+        max-width: 85%;\r\n
+        font-size: 14px;\r\n
+        line-height: 1.55;\r\n
+        white-space: pre-line;\r\n
+        overflow-wrap: anywhere;\r\n
+        margin: 0;\r\n
+    }\r\n
+\r\n
+\r\n
+    .sneaker-bot {\r\n
+        background: #f0f1f5;\r\n
+        align-self: flex-start;\r\n
+    }\r\n
+\r\n
+    .sneaker-user {\r\n
+        background: #e0eaff;\r\n
+        align-self: flex-end;\r\n
+    }\r\n
+\r\n
+    .sneaker-chat-input {\r\n
+        display: flex;\r\n
+        gap: 8px;\r\n
+        padding: 12px;\r\n
+        border-top: 1px solid #eee;\r\n
+    }\r\n
+\r\n
+    #sneaker-chat-text {\r\n
+        flex: 1;\r\n
+        min-width: 0;\r\n
+        border: 1px solid #ddd;\r\n
+        border-radius: 8px;\r\n
+        padding: 10px;\r\n
+    }\r\n
+\r\n
+    .sneaker-chat-input button {\r\n
+        background: #171c30;\r\n
+        color: white;\r\n
+        border: none;\r\n
+        border-radius: 8px;\r\n
+        padding: 0 15px;\r\n
+        cursor: pointer;\r\n
+    }\r\n
+&lt;/style&gt;\r\n
+\r\n
+&lt;button id="sneaker-chat-toggle" type="button"&gt;\r\n
+    💬 Sneaker AI\r\n
+&lt;/button&gt;\r\n
+\r\n
+&lt;div id="sneaker-chat-box"&gt;\r\n
+    &lt;div class="sneaker-chat-header"&gt;\r\n
+        &lt;strong&gt;👟 Sneaker AI&lt;/strong&gt;\r\n
+        &lt;button id="sneaker-chat-close"\r\n
+                type="button"\r\n
+                style="background:none;border:0;color:white;cursor:pointer"&gt;\r\n
+            ✕\r\n
+        &lt;/button&gt;\r\n
+    &lt;/div&gt;\r\n
+\r\n
+    &lt;div id="sneaker-chat-messages" aria-live="polite"&gt;\r\n
+        &lt;div class="sneaker-message sneaker-bot"&gt;\r\n
+            Xin chào! 👟 Mình là Sneaker AI.\r\n
+            Bạn đang tìm mẫu giày nào?\r\n
+        &lt;/div&gt;\r\n
+    &lt;/div&gt;\r\n
+\r\n
+    &lt;form id="sneaker-chat-form" class="sneaker-chat-input"&gt;\r\n
+        &lt;input id="sneaker-chat-text"\r\n
+               type="text"\r\n
+               maxlength="500"\r\n
+               placeholder="Nhập câu hỏi..."\r\n
+               required&gt;\r\n
+        &lt;button id="sneaker-chat-send" type="submit"&gt;\r\n
+            Gửi\r\n
+        &lt;/button&gt;\r\n
+    &lt;/form&gt;\r\n
+&lt;/div&gt;\r\n
+\r\n
+&lt;script&gt;\r\n
+document.addEventListener('DOMContentLoaded', () =&gt; {\r\n
+    const toggle = document.getElementById('sneaker-chat-toggle');\r\n
+    const box = document.getElementById('sneaker-chat-box');\r\n
+    const close = document.getElementById('sneaker-chat-close');\r\n
+    const form = document.getElementById('sneaker-chat-form');\r\n
+    const input = document.getElementById('sneaker-chat-text');\r\n
+    const send = document.getElementById('sneaker-chat-send');\r\n
+    const messages = document.getElementById('sneaker-chat-messages');\r\n
+\r\n
+    toggle.addEventListener('click', () =&gt; {\r\n
+        box.style.display =\r\n
+            box.style.display === 'flex' ? 'none' : 'flex';\r\n
+    });\r\n
+\r\n
+    close.addEventListener('click', () =&gt; {\r\n
+        box.style.display = 'none';\r\n
+    });\r\n
+\r\n
+    \r\n
+    function addMessage(text, role) {\r\n
+        const element = document.createElement('div');\r\n
+\r\n
+        element.className = 'sneaker-message sneaker-' + role;\r\n
+\r\n
+        const cleanText = String(text)\r\n
+            .replace(/\r\n/g, '\n')\r\n
+            .replace(/\n[ \t]*\n[ \t]*\n+/g, '\n\n')\r\n
+            .trim();\r\n
+\r\n
+        element.textContent = cleanText;\r\n
+\r\n
+        messages.appendChild(element);\r\n
+        messages.scrollTop = messages.scrollHeight;\r\n
+    }\r\n
+\r\n
+\r\n
+    form.addEventListener('submit', async (event) =&gt; {\r\n
+        event.preventDefault();\r\n
+\r\n
+        const message = input.value.trim();\r\n
+        if (!message) return;\r\n
+\r\n
+        addMessage(message, 'user');\r\n
+        input.value = '';\r\n
+        send.disabled = true;\r\n
+\r\n
+        try {\r\n
+            const response = await fetch(\r\n
+                "http:\/\/localhost\/chatbot\/message",\r\n
+                {\r\n
+                    method: 'POST',\r\n
+                    headers: {\r\n
+                        'Content-Type': 'application/json',\r\n
+                        'Accept': 'application/json',\r\n
+                        'X-CSRF-TOKEN': "tkvfgVg89K7xfen3jSFzL8mvjl9TiH005Xd7M00W"                    },\r\n
+                    body: JSON.stringify({ message })\r\n
+                }\r\n
+            );\r\n
+\r\n
+            const data = await response.json();\r\n
+\r\n
+            if (!response.ok) {\r\n
+                throw new Error(data.message || 'Lỗi máy chủ');\r\n
+            }\r\n
+\r\n
+            addMessage(data.reply || 'Không có phản hồi.', 'bot');\r\n
+        } catch (error) {\r\n
+            addMessage(\r\n
+                'Xin lỗi, chatbot đang gặp lỗi. Bạn thử lại nhé!',\r\n
+                'bot'\r\n
+            );\r\n
+            console.error(error);\r\n
+        } finally {\r\n
+            send.disabled = false;\r\n
+        }\r\n
+    });\r\n
+});\r\n
+&lt;/script&gt;\r\n
+\n
+&lt;/body&gt;\n
+&lt;/html&gt;\n
+' [UTF-8](length: 30450) contains "Giày vừa chân" [UTF-8](length: 17).
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:713
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php:115</failure>
+        </testcase>
+        <testcase name="test_tc_ar_001_api_review_appears_in_warmed_product_detail" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="121" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="8" time="0.113925">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceValidationTest::test_tc_ar_001_api_review_appears_in_warmed_product_detail&#13;
+Failed asserting that '&lt;!DOCTYPE html&gt;\n
+&lt;html lang="vi"&gt;\n
+&lt;head&gt;\n
+    &lt;meta charset="UTF-8"&gt;\n
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;\n
+    &lt;meta name="csrf-token" content="PDfECeTK6NUt42Ma087r6uSMPpRc0R9XO4OKgwuG"&gt;\n
+    &lt;meta name="app-user-logged-in" content="1"&gt;\n
+    &lt;meta name="app-user-is-admin" content="0"&gt;\n
+    &lt;meta name="description" content="SneakerShop - giày thể thao chính hãng, phong cách hiện đại."&gt;\n
+    &lt;title&gt;QA original — SneakerShop&lt;/title&gt;\n
+            &lt;link rel="preload" as="style" href="http://localhost/build/assets/app-OHlOD_bS.css" /&gt;&lt;link rel="modulepreload" as="script" href="http://localhost/build/assets/app-CiQYn34V.js" /&gt;&lt;link rel="stylesheet" href="http://localhost/build/assets/app-OHlOD_bS.css" /&gt;&lt;script type="module" src="http://localhost/build/assets/app-CiQYn34V.js"&gt;&lt;/script&gt;        &lt;/head&gt;\n
+&lt;body class="storefront"&gt;\n
+    &lt;a href="#main-content" class="skip-link"&gt;Chuyển đến nội dung chính&lt;/a&gt;\n
+    &lt;div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="false"&gt;\n
+                                                    &lt;/div&gt;\n
+\n
+    &lt;div class="announcement-bar"&gt;\n
+        &lt;div class="container announcement-bar__inner"&gt;\n
+            &lt;span&gt;Miễn phí vận chuyển cho đơn từ 500.000₫&lt;/span&gt;\n
+            &lt;div class="announcement-links"&gt;\n
+                &lt;a href="tel:0987654321"&gt;&lt;svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 1.9Z"/&gt; &lt;/svg&gt;\n
+ 0987 654 321&lt;/a&gt;\n
+                &lt;a href="mailto:info@webanhang.com"&gt;&lt;svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;rect x="3" y="5" width="18" height="14" rx="2"/&gt;&lt;path d="m3 7 9 6 9-6"/&gt; &lt;/svg&gt;\n
+ Hỗ trợ&lt;/a&gt;\n
+            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;header class="site-header" data-site-header&gt;\n
+        &lt;div class="container site-header__inner"&gt;\n
+            &lt;button type="button" class="icon-button menu-toggle" data-mobile-menu-toggle aria-controls="mobile-navigation" aria-expanded="false" aria-label="Mở menu"&gt;\n
+                &lt;svg class="icon" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M4 7h16M4 12h16M4 17h16"/&gt; &lt;/svg&gt;\n
+            &lt;/button&gt;\n
+\n
+            &lt;a href="http://localhost" class="brand-logo" aria-label="SneakerShop - Trang chủ"&gt;SNEAKER&lt;span&gt;SHOP&lt;/span&gt;&lt;/a&gt;\n
+\n
+            &lt;nav class="desktop-nav" aria-label="Điều hướng chính"&gt;\n
+                &lt;a href="http://localhost" class=""&gt;Trang chủ&lt;/a&gt;\n
+                                    &lt;a href="http://localhost/danh-muc/cat6b00f60cd18f7" class=""&gt;QA&lt;/a&gt;\n
+                                    &lt;a href="http://localhost/danh-muc/cat6b0026f6a131b" class=""&gt;QA category&lt;/a&gt;\n
+                                &lt;a href="http://localhost/san-pham" class="is-active"&gt;Sản phẩm&lt;/a&gt;\n
+                &lt;div class="nav-dropdown"&gt;\n
+                    &lt;button type="button" class="nav-dropdown__trigger" aria-expanded="false"&gt;Thương hiệu &lt;svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="m6 9 6 6 6-6"/&gt; &lt;/svg&gt;\n
+&lt;/button&gt;\n
+                    &lt;div class="nav-dropdown__panel"&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/brand6b00f60cd1cbe"&gt;QA&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/brand6b0026f6a161d"&gt;QA brand&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/brand6b002758af5b0"&gt;QA brand&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/brand6b003b0cac6b6"&gt;QA brand&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/brand6b003b0cae359"&gt;QA brand&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-1"&gt;QA brand 1&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-10"&gt;QA brand 10&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-11"&gt;QA brand 11&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-12"&gt;QA brand 12&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-13"&gt;QA brand 13&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-14"&gt;QA brand 14&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-15"&gt;QA brand 15&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-16"&gt;QA brand 16&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-17"&gt;QA brand 17&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-18"&gt;QA brand 18&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-19"&gt;QA brand 19&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-2"&gt;QA brand 2&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-20"&gt;QA brand 20&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-21"&gt;QA brand 21&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-22"&gt;QA brand 22&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-23"&gt;QA brand 23&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-24"&gt;QA brand 24&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-3"&gt;QA brand 3&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-4"&gt;QA brand 4&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-5"&gt;QA brand 5&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-6"&gt;QA brand 6&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-7"&gt;QA brand 7&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-8"&gt;QA brand 8&lt;/a&gt;\n
+                                                    &lt;a href="http://localhost/thuong-hieu/qa-brand-9"&gt;QA brand 9&lt;/a&gt;\n
+                                            &lt;/div&gt;\n
+                &lt;/div&gt;\n
+                &lt;a href="http://localhost/san-pham?sale=1" class="nav-sale "&gt;Sale&lt;/a&gt;\n
+            &lt;/nav&gt;\n
+\n
+            &lt;div class="header-actions"&gt;\n
+                &lt;form action="http://localhost/san-pham" method="GET" class="header-search" role="search"&gt;\n
+                    &lt;label class="sr-only" for="header-search"&gt;Tìm kiếm sản phẩm&lt;/label&gt;\n
+                    &lt;input id="header-search" type="search" name="search" placeholder="Tìm kiếm" value=""&gt;\n
+                    &lt;button type="submit" aria-label="Tìm kiếm"&gt;&lt;svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="m20 20-4-4"/&gt; &lt;/svg&gt;\n
+&lt;/button&gt;\n
+                &lt;/form&gt;\n
+                &lt;button type="button" class="icon-button mobile-search-toggle" data-mobile-search-toggle aria-label="Mở tìm kiếm"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="m20 20-4-4"/&gt; &lt;/svg&gt;\n
+&lt;/button&gt;\n
+                &lt;a href="http://localhost/yeu-thich" class="icon-button" aria-label="Yêu thích"&gt;\n
+                    &lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/&gt; &lt;/svg&gt;\n
+                                    &lt;/a&gt;\n
+                &lt;a href="http://localhost/gio-hang" class="icon-button" aria-label="Giỏ hàng"&gt;\n
+                    &lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M6 8h12l1 13H5L6 8Z"/&gt;&lt;path d="M9 9V6a3 3 0 0 1 6 0v3"/&gt; &lt;/svg&gt;\n
+                                    &lt;/a&gt;\n
+                                    &lt;div class="account-menu"&gt;\n
+                        &lt;button type="button" class="account-menu__trigger" aria-expanded="false"&gt;\n
+                            &lt;span class="account-avatar"&gt;J&lt;/span&gt;\n
+                            &lt;span class="account-name"&gt;Jaleel Braun IV&lt;/span&gt;\n
+                            &lt;svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="m6 9 6 6 6-6"/&gt; &lt;/svg&gt;\n
+                        &lt;/button&gt;\n
+                        &lt;div class="account-menu__panel"&gt;\n
+                            &lt;div class="account-menu__heading"&gt;&lt;strong&gt;Jaleel Braun IV&lt;/strong&gt;&lt;small&gt;shana.johnson@example.org&lt;/small&gt;&lt;/div&gt;\n
+                            &lt;a href="http://localhost/thong-tin"&gt;Thông tin tài khoản&lt;/a&gt;\n
+                            &lt;a href="http://localhost/don-hang"&gt;Đơn hàng của tôi&lt;/a&gt;\n
+                            &lt;a href="http://localhost/yeu-thich"&gt;Yêu thích&lt;/a&gt;\n
+                                                        &lt;form action="http://localhost/dang-xuat" method="POST"&gt;&lt;input type="hidden" name="_token" value="PDfECeTK6NUt42Ma087r6uSMPpRc0R9XO4OKgwuG" autocomplete="off"&gt;&lt;button type="submit"&gt;Đăng xuất&lt;/button&gt;&lt;/form&gt;\n
+                        &lt;/div&gt;\n
+                    &lt;/div&gt;\n
+                            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+\n
+        &lt;form action="http://localhost/san-pham" method="GET" class="mobile-search" data-mobile-search hidden&gt;\n
+            &lt;input type="search" name="search" placeholder="Bạn đang tìm đôi giày nào?" value=""&gt;\n
+            &lt;button type="submit"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="m20 20-4-4"/&gt; &lt;/svg&gt;\n
+ Tìm&lt;/button&gt;\n
+        &lt;/form&gt;\n
+\n
+        &lt;div class="mobile-nav" id="mobile-navigation" data-mobile-menu hidden&gt;\n
+            &lt;div class="mobile-nav__head"&gt;\n
+                &lt;strong&gt;Danh mục&lt;/strong&gt;\n
+                &lt;button type="button" class="icon-button" data-mobile-menu-close aria-label="Đóng menu"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="m6 6 12 12M18 6 6 18"/&gt; &lt;/svg&gt;\n
+&lt;/button&gt;\n
+            &lt;/div&gt;\n
+            &lt;nav aria-label="Điều hướng di động"&gt;\n
+                &lt;a href="http://localhost"&gt;Trang chủ&lt;/a&gt;\n
+                &lt;a href="http://localhost/san-pham"&gt;Tất cả sản phẩm&lt;/a&gt;\n
+                &lt;a href="http://localhost/danh-muc/cat6b00f60cd18f7"&gt;QA&lt;/a&gt;&lt;a href="http://localhost/danh-muc/cat6b0026f6a131b"&gt;QA category&lt;/a&gt;&lt;a href="http://localhost/danh-muc/cat6b002758af243"&gt;QA category&lt;/a&gt;&lt;a href="http://localhost/danh-muc/cat6b003b0cac2d9"&gt;QA category&lt;/a&gt;&lt;a href="http://localhost/danh-muc/cat6b003b0cae00b"&gt;QA category&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-1"&gt;QA category 1&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-10"&gt;QA category 10&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-11"&gt;QA category 11&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-12"&gt;QA category 12&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-13"&gt;QA category 13&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-14"&gt;QA category 14&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-15"&gt;QA category 15&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-16"&gt;QA category 16&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-17"&gt;QA category 17&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-18"&gt;QA category 18&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-19"&gt;QA category 19&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-2"&gt;QA category 2&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-20"&gt;QA category 20&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-21"&gt;QA category 21&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-22"&gt;QA category 22&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-23"&gt;QA category 23&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-24"&gt;QA category 24&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-3"&gt;QA category 3&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-4"&gt;QA category 4&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-5"&gt;QA category 5&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-6"&gt;QA category 6&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-7"&gt;QA category 7&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-8"&gt;QA category 8&lt;/a&gt;&lt;a href="http://localhost/danh-muc/qa-category-9"&gt;QA category 9&lt;/a&gt;                &lt;a href="http://localhost/san-pham?sale=1" class="nav-sale"&gt;Sale&lt;/a&gt;\n
+            &lt;/nav&gt;\n
+            &lt;div class="mobile-nav__account"&gt;\n
+                                    &lt;a href="http://localhost/thong-tin"&gt;Tài khoản&lt;/a&gt;\n
+                    &lt;a href="http://localhost/don-hang"&gt;Đơn hàng&lt;/a&gt;\n
+                            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+        &lt;button type="button" class="mobile-nav-backdrop" data-mobile-menu-close hidden aria-label="Đóng menu"&gt;&lt;/button&gt;\n
+    &lt;/header&gt;\n
+\n
+    &lt;main id="main-content"&gt;&lt;div class="container page-shell"&gt;\n
+    &lt;ul class="breadcrumb"&gt;\n
+        &lt;li&gt;&lt;a href="http://localhost"&gt;Trang chủ&lt;/a&gt;&lt;/li&gt;\n
+        &lt;li&gt;&lt;a href="http://localhost/san-pham"&gt;Sản phẩm&lt;/a&gt;&lt;/li&gt;\n
+        &lt;li&gt;&lt;a href="http://localhost/danh-muc/cat6b00f60cd18f7"&gt;QA&lt;/a&gt;&lt;/li&gt;        &lt;li&gt;QA original&lt;/li&gt;\n
+    &lt;/ul&gt;\n
+\n
+    &lt;div class="product-detail"&gt;\n
+        &lt;div class="product-gallery"&gt;\n
+            &lt;div class="gallery-main"&gt;&lt;img src="http://localhost/images/product-placeholder.svg" alt="QA original" id="main-product-image" data-product-image data-fallback-src="http://localhost/images/product-placeholder.svg"&gt;&lt;/div&gt;\n
+                    &lt;/div&gt;\n
+\n
+        &lt;div class="detail-info"&gt;\n
+            &lt;div class="detail-info__brand"&gt;QA&lt;/div&gt;\n
+            &lt;h1&gt;QA original&lt;/h1&gt;\n
+            &lt;div class="detail-rating"&gt;\n
+                &lt;span class="rating"&gt;&lt;svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.8 21 7 14.2 2 9.3l6.9-1L12 2Z"/&gt; &lt;/svg&gt;\n
+ Mới&lt;/span&gt;\n
+                &lt;span&gt;·&lt;/span&gt;&lt;a href="#reviews"&gt;0 đánh giá&lt;/a&gt;\n
+            &lt;/div&gt;\n
+            &lt;div class="detail-price"&gt;\n
+                &lt;span class="price-current" id="selected-variant-price"&gt;900,000₫&lt;/span&gt;\n
+                            &lt;/div&gt;\n
+            &lt;div class="detail-description"&gt;Thiết kế hiện đại, dễ phối đồ và phù hợp cho nhịp sống năng động mỗi ngày.&lt;/div&gt;\n
+\n
+            \n
+            &lt;form action="http://localhost/gio-hang/them" method="POST" id="add-to-cart-form" data-variants="[{&amp;quot;id&amp;quot;:323,&amp;quot;size&amp;quot;:&amp;quot;42&amp;quot;,&amp;quot;color_name&amp;quot;:&amp;quot;Black&amp;quot;,&amp;quot;color_code&amp;quot;:null,&amp;quot;stock&amp;quot;:4,&amp;quot;price&amp;quot;:499999}]" data-authenticated="1" data-login-url="http://localhost/dang-nhap"&gt;\n
+                &lt;input type="hidden" name="_token" value="PDfECeTK6NUt42Ma087r6uSMPpRc0R9XO4OKgwuG" autocomplete="off"&gt;                &lt;input type="hidden" name="product_id" value="241"&gt;\n
+                &lt;input type="hidden" name="product_variant_id" id="selected-variant" value=""&gt;\n
+\n
+                                    &lt;div class="option-block"&gt;&lt;div class="option-block__head"&gt;&lt;strong&gt;Chọn kích cỡ&lt;/strong&gt;&lt;span&gt;Kích cỡ hết hàng sẽ bị khóa&lt;/span&gt;&lt;/div&gt;&lt;div class="variant-options"&gt;&lt;button type="button" class="variant-option" data-size="42"&gt;42&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;\n
+                \n
+                                    &lt;div class="option-block"&gt;&lt;div class="option-block__head"&gt;&lt;strong&gt;Chọn màu&lt;/strong&gt;&lt;/div&gt;&lt;div class="variant-options"&gt;&lt;button type="button" class="variant-option" data-color-name="Black" data-color-code=""&gt;&lt;i class="color-dot" style="background:#e5e5e5"&gt;&lt;/i&gt;Black&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;\n
+                \n
+                &lt;p class="variant-stock" id="variant-stock-note" aria-live="polite"&gt;&lt;/p&gt;\n
+                &lt;div class="quantity-row"&gt;&lt;strong class="field-label"&gt;Số lượng&lt;/strong&gt;&lt;span class="quantity-control"&gt;&lt;button type="button" id="qty-minus" aria-label="Giảm số lượng"&gt;−&lt;/button&gt;&lt;input type="number" inputmode="numeric" name="quantity" id="qty" value="1" min="1" max="1" aria-label="Số lượng"&gt;&lt;button type="button" id="qty-plus" aria-label="Tăng số lượng"&gt;+&lt;/button&gt;&lt;/span&gt;&lt;/div&gt;\n
+\n
+                &lt;div class="purchase-row"&gt;\n
+                                            &lt;button type="submit" class="btn btn-primary btn-lg"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M6 8h12l1 13H5L6 8Z"/&gt;&lt;path d="M9 9V6a3 3 0 0 1 6 0v3"/&gt; &lt;/svg&gt;\n
+ Thêm vào giỏ hàng&lt;/button&gt;\n
+                                        &lt;button type="submit" form="product-wishlist-form" class="icon-button " aria-label="Thêm vào yêu thích" aria-pressed="false"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/&gt; &lt;/svg&gt;\n
+&lt;/button&gt;\n
+                &lt;/div&gt;\n
+            &lt;/form&gt;\n
+            &lt;form method="POST" action="http://localhost/yeu-thich/toggle/241" id="product-wishlist-form" data-wishlist-form&gt;&lt;input type="hidden" name="_token" value="PDfECeTK6NUt42Ma087r6uSMPpRc0R9XO4OKgwuG" autocomplete="off"&gt;&lt;/form&gt;\n
+            &lt;div class="detail-trust"&gt;\n
+                &lt;div&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/&gt;&lt;circle cx="7" cy="18" r="2"/&gt;&lt;circle cx="18" cy="18" r="2"/&gt; &lt;/svg&gt;\n
+&lt;span&gt;Giao hàng nhanh&lt;/span&gt;&lt;/div&gt;\n
+                &lt;div&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M20 7v5h-5M4 17v-5h5"/&gt;&lt;path d="M6.1 8A7 7 0 0 1 18.7 6L20 12M4 12l1.3 6A7 7 0 0 0 17.9 16"/&gt; &lt;/svg&gt;\n
+&lt;span&gt;Hỗ trợ đổi trả&lt;/span&gt;&lt;/div&gt;\n
+                &lt;div&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M12 3 5 6v5c0 4.7 2.8 8.2 7 10 4.2-1.8 7-5.3 7-10V6l-7-3Z"/&gt;&lt;path d="m9 12 2 2 4-5"/&gt; &lt;/svg&gt;\n
+&lt;span&gt;Chính hãng&lt;/span&gt;&lt;/div&gt;\n
+            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;section class="section" id="reviews"&gt;\n
+        &lt;div class="section-heading"&gt;&lt;div&gt;&lt;p class="eyebrow"&gt;Trải nghiệm thực tế&lt;/p&gt;&lt;h2&gt;Đánh giá sản phẩm&lt;/h2&gt;&lt;/div&gt;&lt;/div&gt;\n
+        &lt;div class="reviews-layout"&gt;\n
+            &lt;div class="review-summary"&gt;\n
+                &lt;div class="review-score"&gt;—&lt;/div&gt;\n
+                &lt;div class="rating" style="margin:10px 0"&gt;&lt;svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.8 21 7 14.2 2 9.3l6.9-1L12 2Z"/&gt; &lt;/svg&gt;\n
+ 0 đánh giá&lt;/div&gt;\n
+                &lt;p class="page-subtitle"&gt;Phản hồi từ khách hàng đã mua sản phẩm.&lt;/p&gt;\n
+            &lt;/div&gt;\n
+            &lt;div&gt;\n
+                                                                        \n
+                &lt;div class="review-list"&gt;\n
+                                            &lt;div class="empty-state"&gt;&lt;h2&gt;Chưa có đánh giá&lt;/h2&gt;&lt;p&gt;Hãy là người đầu tiên chia sẻ trải nghiệm về sản phẩm này.&lt;/p&gt;&lt;/div&gt;\n
+                                    &lt;/div&gt;\n
+            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+    &lt;/section&gt;\n
+\n
+    &lt;/div&gt;\n
+&lt;/main&gt;\n
+\n
+    &lt;footer class="site-footer"&gt;\n
+        &lt;div class="container site-footer__grid"&gt;\n
+            &lt;div class="site-footer__brand"&gt;\n
+                &lt;a href="http://localhost" class="brand-logo brand-logo--light"&gt;SNEAKER&lt;span&gt;SHOP&lt;/span&gt;&lt;/a&gt;\n
+                &lt;p&gt;Giày thể thao chính hãng cho mọi chuyển động. Chọn đúng đôi, đi đúng chất.&lt;/p&gt;\n
+                &lt;div class="footer-trust"&gt;&lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M12 3 5 6v5c0 4.7 2.8 8.2 7 10 4.2-1.8 7-5.3 7-10V6l-7-3Z"/&gt;&lt;path d="m9 12 2 2 4-5"/&gt; &lt;/svg&gt;\n
+ Thanh toán an toàn &amp;nbsp; &lt;svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;\n
+     &lt;path d="M20 7v5h-5M4 17v-5h5"/&gt;&lt;path d="M6.1 8A7 7 0 0 1 18.7 6L20 12M4 12l1.3 6A7 7 0 0 0 17.9 16"/&gt; &lt;/svg&gt;\n
+ Đổi trả dễ dàng&lt;/div&gt;\n
+            &lt;/div&gt;\n
+            &lt;div&gt;&lt;h2&gt;Mua sắm&lt;/h2&gt;&lt;a href="http://localhost/san-pham"&gt;Sản phẩm&lt;/a&gt;&lt;a href="http://localhost/san-pham?featured=1"&gt;Nổi bật&lt;/a&gt;&lt;a href="http://localhost/san-pham?sale=1"&gt;Khuyến mãi&lt;/a&gt;&lt;/div&gt;\n
+            &lt;div&gt;&lt;h2&gt;Hỗ trợ&lt;/h2&gt;&lt;a href="http://localhost/thong-tin"&gt;Tài khoản&lt;/a&gt;&lt;a href="http://localhost/don-hang"&gt;Theo dõi đơn hàng&lt;/a&gt;&lt;a href="mailto:info@webanhang.com"&gt;Liên hệ&lt;/a&gt;&lt;/div&gt;\n
+            &lt;div&gt;&lt;h2&gt;Liên hệ&lt;/h2&gt;&lt;p&gt;123 Nguyễn Huệ, TP.HCM&lt;/p&gt;&lt;a href="tel:0987654321"&gt;0987 654 321&lt;/a&gt;&lt;a href="mailto:info@webanhang.com"&gt;info@webanhang.com&lt;/a&gt;&lt;p&gt;08:00–22:00, Thứ 2–CN&lt;/p&gt;&lt;/div&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="container site-footer__bottom"&gt;&lt;span&gt;© 2026 SneakerShop.&lt;/span&gt;&lt;span&gt;Thiết kế cho người yêu chuyển động.&lt;/span&gt;&lt;/div&gt;\n
+    &lt;/footer&gt;\n
+\n
+    &lt;div id="confirm-modal" class="app-modal" hidden aria-hidden="true"&gt;\n
+    &lt;div class="app-modal__overlay" data-confirm-cancel&gt;&lt;/div&gt;\n
+    &lt;div class="app-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" aria-describedby="confirm-modal-message"&gt;\n
+        &lt;button type="button" class="app-modal__close" data-confirm-cancel aria-label="Đóng"&gt;&amp;times;&lt;/button&gt;\n
+        &lt;div class="app-modal__icon" aria-hidden="true"&gt;!&lt;/div&gt;\n
+        &lt;h2 id="confirm-modal-title"&gt;Xác nhận thao tác&lt;/h2&gt;\n
+        &lt;p id="confirm-modal-message"&gt;&lt;/p&gt;\n
+        &lt;div class="app-modal__actions"&gt;\n
+            &lt;button type="button" class="btn btn-secondary" data-confirm-cancel&gt;Hủy&lt;/button&gt;\n
+            &lt;button type="button" class="btn btn-primary" id="confirm-modal-submit"&gt;Xác nhận&lt;/button&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+    \n
+    &lt;style&gt;\r\n
+    #sneaker-chat-toggle {\r\n
+        position: fixed;\r\n
+        bottom: 24px;\r\n
+        right: 24px;\r\n
+        z-index: 9999;\r\n
+        background: #171c30;\r\n
+        color: white;\r\n
+        border: none;\r\n
+        border-radius: 50px;\r\n
+        padding: 14px 20px;\r\n
+        cursor: pointer;\r\n
+        box-shadow: 0 5px 20px #0003;\r\n
+        font-weight: 600;\r\n
+    }\r\n
+\r\n
+    #sneaker-chat-box {\r\n
+        display: none;\r\n
+        position: fixed;\r\n
+        bottom: 85px;\r\n
+        right: 24px;\r\n
+        width: 350px;\r\n
+        height: 450px;\r\n
+        max-width: calc(100vw - 32px);\r\n
+        max-height: calc(100dvh - 110px);\r\n
+        background: white;\r\n
+        border-radius: 16px;\r\n
+        box-shadow: 0 10px 40px #0003;\r\n
+        z-index: 9999;\r\n
+        overflow: hidden;\r\n
+        flex-direction: column;\r\n
+        font-family: Arial, sans-serif;\r\n
+    }\r\n
+\r\n
+    .sneaker-chat-header {\r\n
+        background: #171c30;\r\n
+        color: white;\r\n
+        padding: 18px;\r\n
+        display: flex;\r\n
+        justify-content: space-between;\r\n
+        align-items: center;\r\n
+    }\r\n
+\r\n
+    #sneaker-chat-messages {\r\n
+        flex: 1;\r\n
+        overflow-y: auto;\r\n
+        padding: 15px;\r\n
+        display: flex;\r\n
+        flex-direction: column;\r\n
+        gap: 12px;\r\n
+    }\r\n
+\r\n
+    \r\n
+    .sneaker-message {\r\n
+        padding: 12px 15px;\r\n
+        border-radius: 14px;\r\n
+        max-width: 85%;\r\n
+        font-size: 14px;\r\n
+        line-height: 1.55;\r\n
+        white-space: pre-line;\r\n
+        overflow-wrap: anywhere;\r\n
+        margin: 0;\r\n
+    }\r\n
+\r\n
+\r\n
+    .sneaker-bot {\r\n
+        background: #f0f1f5;\r\n
+        align-self: flex-start;\r\n
+    }\r\n
+\r\n
+    .sneaker-user {\r\n
+        background: #e0eaff;\r\n
+        align-self: flex-end;\r\n
+    }\r\n
+\r\n
+    .sneaker-chat-input {\r\n
+        display: flex;\r\n
+        gap: 8px;\r\n
+        padding: 12px;\r\n
+        border-top: 1px solid #eee;\r\n
+    }\r\n
+\r\n
+    #sneaker-chat-text {\r\n
+        flex: 1;\r\n
+        min-width: 0;\r\n
+        border: 1px solid #ddd;\r\n
+        border-radius: 8px;\r\n
+        padding: 10px;\r\n
+    }\r\n
+\r\n
+    .sneaker-chat-input button {\r\n
+        background: #171c30;\r\n
+        color: white;\r\n
+        border: none;\r\n
+        border-radius: 8px;\r\n
+        padding: 0 15px;\r\n
+        cursor: pointer;\r\n
+    }\r\n
+&lt;/style&gt;\r\n
+\r\n
+&lt;button id="sneaker-chat-toggle" type="button"&gt;\r\n
+    💬 Sneaker AI\r\n
+&lt;/button&gt;\r\n
+\r\n
+&lt;div id="sneaker-chat-box"&gt;\r\n
+    &lt;div class="sneaker-chat-header"&gt;\r\n
+        &lt;strong&gt;👟 Sneaker AI&lt;/strong&gt;\r\n
+        &lt;button id="sneaker-chat-close"\r\n
+                type="button"\r\n
+                style="background:none;border:0;color:white;cursor:pointer"&gt;\r\n
+            ✕\r\n
+        &lt;/button&gt;\r\n
+    &lt;/div&gt;\r\n
+\r\n
+    &lt;div id="sneaker-chat-messages" aria-live="polite"&gt;\r\n
+        &lt;div class="sneaker-message sneaker-bot"&gt;\r\n
+            Xin chào! 👟 Mình là Sneaker AI.\r\n
+            Bạn đang tìm mẫu giày nào?\r\n
+        &lt;/div&gt;\r\n
+    &lt;/div&gt;\r\n
+\r\n
+    &lt;form id="sneaker-chat-form" class="sneaker-chat-input"&gt;\r\n
+        &lt;input id="sneaker-chat-text"\r\n
+               type="text"\r\n
+               maxlength="500"\r\n
+               placeholder="Nhập câu hỏi..."\r\n
+               required&gt;\r\n
+        &lt;button id="sneaker-chat-send" type="submit"&gt;\r\n
+            Gửi\r\n
+        &lt;/button&gt;\r\n
+    &lt;/form&gt;\r\n
+&lt;/div&gt;\r\n
+\r\n
+&lt;script&gt;\r\n
+document.addEventListener('DOMContentLoaded', () =&gt; {\r\n
+    const toggle = document.getElementById('sneaker-chat-toggle');\r\n
+    const box = document.getElementById('sneaker-chat-box');\r\n
+    const close = document.getElementById('sneaker-chat-close');\r\n
+    const form = document.getElementById('sneaker-chat-form');\r\n
+    const input = document.getElementById('sneaker-chat-text');\r\n
+    const send = document.getElementById('sneaker-chat-send');\r\n
+    const messages = document.getElementById('sneaker-chat-messages');\r\n
+\r\n
+    toggle.addEventListener('click', () =&gt; {\r\n
+        box.style.display =\r\n
+            box.style.display === 'flex' ? 'none' : 'flex';\r\n
+    });\r\n
+\r\n
+    close.addEventListener('click', () =&gt; {\r\n
+        box.style.display = 'none';\r\n
+    });\r\n
+\r\n
+    \r\n
+    function addMessage(text, role) {\r\n
+        const element = document.createElement('div');\r\n
+\r\n
+        element.className = 'sneaker-message sneaker-' + role;\r\n
+\r\n
+        const cleanText = String(text)\r\n
+            .replace(/\r\n/g, '\n')\r\n
+            .replace(/\n[ \t]*\n[ \t]*\n+/g, '\n\n')\r\n
+            .trim();\r\n
+\r\n
+        element.textContent = cleanText;\r\n
+\r\n
+        messages.appendChild(element);\r\n
+        messages.scrollTop = messages.scrollHeight;\r\n
+    }\r\n
+\r\n
+\r\n
+    form.addEventListener('submit', async (event) =&gt; {\r\n
+        event.preventDefault();\r\n
+\r\n
+        const message = input.value.trim();\r\n
+        if (!message) return;\r\n
+\r\n
+        addMessage(message, 'user');\r\n
+        input.value = '';\r\n
+        send.disabled = true;\r\n
+\r\n
+        try {\r\n
+            const response = await fetch(\r\n
+                "http:\/\/localhost\/chatbot\/message",\r\n
+                {\r\n
+                    method: 'POST',\r\n
+                    headers: {\r\n
+                        'Content-Type': 'application/json',\r\n
+                        'Accept': 'application/json',\r\n
+                        'X-CSRF-TOKEN': "PDfECeTK6NUt42Ma087r6uSMPpRc0R9XO4OKgwuG"                    },\r\n
+                    body: JSON.stringify({ message })\r\n
+                }\r\n
+            );\r\n
+\r\n
+            const data = await response.json();\r\n
+\r\n
+            if (!response.ok) {\r\n
+                throw new Error(data.message || 'Lỗi máy chủ');\r\n
+            }\r\n
+\r\n
+            addMessage(data.reply || 'Không có phản hồi.', 'bot');\r\n
+        } catch (error) {\r\n
+            addMessage(\r\n
+                'Xin lỗi, chatbot đang gặp lỗi. Bạn thử lại nhé!',\r\n
+                'bot'\r\n
+            );\r\n
+            console.error(error);\r\n
+        } finally {\r\n
+            send.disabled = false;\r\n
+        }\r\n
+    });\r\n
+});\r\n
+&lt;/script&gt;\r\n
+\n
+&lt;/body&gt;\n
+&lt;/html&gt;\n
+' [UTF-8](length: 30033) contains "Giày vừa" [UTF-8](length: 11).
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:713
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php:134</failure>
+        </testcase>
+        <testcase name="test_tc_cli_003_force_regenerates_the_unreferenced_legacy_fixture_in_place" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="171" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="2" time="0.215438">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceValidationTest::test_tc_cli_003_force_regenerates_the_unreferenced_legacy_fixture_in_place&#13;
+Failed asserting that 5 is not identical to 5.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php:181</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\ProductCatalogFilterTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php" tests="2" assertions="31" errors="0" failures="1" skipped="0" time="1.520605">
+        <testcase name="test_catalog_landing_paths_isolate_effective_filters_from_warmed_lists" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php" line="92" class="Tests\Feature\ProductCatalogFilterTest" classname="Tests.Feature.ProductCatalogFilterTest" assertions="6" time="1.345867">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ProductCatalogFilterTest::test_catalog_landing_paths_isolate_effective_filters_from_warmed_lists&#13;
+/danh-muc/running
+Failed asserting that two arrays are equal.
+--- Expected
++++ Actual
+@@ @@
+ Array (
+     1
++    2
++    3
+ )
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php:113</failure>
+        </testcase>
+        <testcase name="test_guest_and_customer_see_the_same_public_products_and_images" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php" line="117" class="Tests\Feature\ProductCatalogFilterTest" classname="Tests.Feature.ProductCatalogFilterTest" assertions="25" time="0.174738"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

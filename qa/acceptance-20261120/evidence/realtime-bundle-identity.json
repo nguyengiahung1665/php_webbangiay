@@ -1,0 +1,8 @@
+{
+  "original": "assets/app-CiQYn34V.js",
+  "qaBundle": "assets/app-CVUgXkIC.js",
+  "qaBundleSha256": "e94d5670521fbf515cb127c784d0858c9f5d4fa458bf03d1e407367b64a17c0c",
+  "publicBuildUnchanged": true,
+  "transport": "Reverb 127.0.0.1:8092",
+  "scope": "Only the browser asset request was served the QA Vite build"
+}

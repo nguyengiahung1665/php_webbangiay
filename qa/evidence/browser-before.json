@@ -1,0 +1,340 @@
+[
+  {
+    "id": "LAYOUT /admin",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/tao",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/31/sua",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc/tao",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu/tao",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/don-hang",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "1440x900",
+    "steps": "Verify Chart instance and drawn canvas pixels",
+    "actual": "page.waitForFunction: Timeout 8000ms exceeded.",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "1440x900",
+    "steps": "Click real page 2; compare URL and first row; open create/edit forms for brands",
+    "actual": {
+      "before": "39\t\n\tQA shoe 09\tQA category 9\tQA brand 9\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "after": "49\t\n\tQA shoe 19\tQA category 19\tQA brand 19\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "1440x900",
+    "steps": "Click real page 2; compare URL and first row; open create/edit forms for brands",
+    "actual": {
+      "before": "QA-SEED-8\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t20/11/2026 10:36\tChi tiết",
+      "after": "QA-SEED-23\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t20/11/2026 10:36\tChi tiết",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "1440x900",
+    "steps": "Click real page 2; compare URL and first row; open create/edit forms for brands",
+    "actual": {
+      "before": "24\tQA brand 9\tqa-brand-9\t1\tHiện\tSửa Xóa",
+      "after": "34\tQA brand 19\tqa-brand-19\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "{\"viewport\":390,\"width\":430}",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/tao",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "{\"viewport\":390,\"width\":439}",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/31/sua",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "{\"viewport\":390,\"width\":439}",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc/tao",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu/tao",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/don-hang",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "390x844",
+    "steps": "Verify Chart instance and drawn canvas pixels",
+    "actual": "page.waitForFunction: Timeout 8000ms exceeded.",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "390x844",
+    "steps": "Click real page 2; compare URL and first row; open create/edit forms for brands",
+    "actual": {
+      "before": "39\t\n\tQA shoe 09\tQA category 9\tQA brand 9\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "after": "49\t\n\tQA shoe 19\tQA category 19\tQA brand 19\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "390x844",
+    "steps": "Click real page 2; compare URL and first row; open create/edit forms for brands",
+    "actual": {
+      "before": "QA-SEED-8\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t20/11/2026 10:36\tChi tiết",
+      "after": "QA-SEED-23\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t20/11/2026 10:36\tChi tiết",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "390x844",
+    "steps": "Click real page 2; compare URL and first row; open create/edit forms for brands",
+    "actual": {
+      "before": "24\tQA brand 9\tqa-brand-9\t1\tHiện\tSửa Xóa",
+      "after": "34\tQA brand 19\tqa-brand-19\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "{\"viewport\":320,\"width\":430}",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/tao",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "{\"viewport\":320,\"width\":439}",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/31/sua",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.main-content') to be visible\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.main-content') to be visible\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc/tao",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.main-content') to be visible\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.main-content') to be visible\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu/tao",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.main-content') to be visible\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "LAYOUT /admin/don-hang",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.main-content') to be visible\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "320x568",
+    "steps": "Verify Chart instance and drawn canvas pixels",
+    "actual": "page.waitForFunction: Timeout 8000ms exceeded.",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "320x568",
+    "steps": "Click real page 2; compare URL and first row; open create/edit forms for brands",
+    "actual": "locator.innerText: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').first()\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "320x568",
+    "steps": "Click real page 2; compare URL and first row; open create/edit forms for brands",
+    "actual": "locator.innerText: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').first()\u001b[22m\n",
+    "status": "Không đạt"
+  }
+]

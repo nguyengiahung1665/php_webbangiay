@@ -1,0 +1,82 @@
+[
+  {
+    "id": "TC_UI_001",
+    "viewport": "1440x900",
+    "steps": "Bấm dropdown hãng và link hãng trong header; so SKU hiển thị với API; bấm logo về trang chủ",
+    "observed": "{\"dropdownVisible\":true,\"brand\":\"qa-brand-9\",\"expectedCount\":1,\"actualCount\":1,\"outside\":0,\"logoDestination\":\"/\",\"defect\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:59+00:00"
+  },
+  {
+    "id": "TC_UI_005",
+    "viewport": "1440x900",
+    "steps": "Cuộn footer, đo bốn cột; bấm link nổi bật và kiểm liên hệ có tel/mailto",
+    "observed": "{\"columns\":4,\"overlap\":false,\"contacts\":3,\"featured\":1}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:59+00:00"
+  },
+  {
+    "id": "TC_UI_002",
+    "viewport": "390x844",
+    "steps": "Mở menu mobile, đóng bằng nút; mở lại và bấm Tất cả sản phẩm",
+    "observed": "{\"path\":\"/san-pham\",\"width\":390,\"menuClosedAfterClick\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:59+00:00"
+  },
+  {
+    "id": "TC_UI_003",
+    "viewport": "390x844",
+    "steps": "Mở tìm kiếm bằng icon, nhập và bấm nút Tìm, đọc các kết quả khớp",
+    "observed": "{\"search\":\"QA shoe\",\"count\":12,\"subtitle\":\"Kết quả cho “QA shoe”\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:59+00:00"
+  },
+  {
+    "id": "TC_UI_005",
+    "viewport": "390x844",
+    "steps": "Cuộn footer, đo bốn cột; bấm link nổi bật và kiểm liên hệ có tel/mailto",
+    "observed": "{\"columns\":4,\"overlap\":false,\"contacts\":3,\"featured\":1}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:59+00:00"
+  },
+  {
+    "id": "TC_UI_002",
+    "viewport": "320x568",
+    "steps": "Mở menu mobile, đóng bằng nút; mở lại và bấm Tất cả sản phẩm",
+    "observed": "{\"path\":\"/san-pham\",\"width\":320,\"menuClosedAfterClick\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:59+00:00"
+  },
+  {
+    "id": "TC_UI_003",
+    "viewport": "320x568",
+    "steps": "Mở tìm kiếm bằng icon, nhập và bấm nút Tìm, đọc các kết quả khớp",
+    "observed": "{\"search\":\"QA shoe\",\"count\":12,\"subtitle\":\"Kết quả cho “QA shoe”\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:59+00:00"
+  },
+  {
+    "id": "TC_UI_005",
+    "viewport": "320x568",
+    "steps": "Cuộn footer, đo bốn cột; bấm link nổi bật và kiểm liên hệ có tel/mailto",
+    "observed": "{\"columns\":4,\"overlap\":false,\"contacts\":3,\"featured\":1}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:59+00:00"
+  },
+  {
+    "id": "TC_UI_004",
+    "viewport": "1440x900",
+    "steps": "Mở header guest, khách, admin ở ba phiên riêng; bấm menu và đối chiếu các link theo vai trò",
+    "observed": "The expression evaluated to a falsy value:",
+    "assertion": "Chưa chạy",
+    "recordedAt": "2026-11-21T02:40:59+00:00"
+  },
+  {
+    "id": "TC_REG_002",
+    "viewport": "1440x900",
+    "steps": "Đăng ký QA mới trên form, xác minh phiên và tên ở menu tài khoản",
+    "observed": "{\"destination\":\"/\",\"session\":true,\"nameMatchesFixture\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:59+00:00"
+  }
+]

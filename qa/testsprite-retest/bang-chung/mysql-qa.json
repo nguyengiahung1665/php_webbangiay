@@ -1,0 +1,29 @@
+{
+    "checked_at": "2026-11-26T12:09:26+00:00",
+    "schema": "sneakershop_upgrade_http",
+    "port": 3307,
+    "datadir": "C:\\laragon\\www\\LTMNM_WebBanGiay-main\\qa\\mysql-data\\",
+    "accounts": {
+        "customerA": {
+            "exists": true,
+            "roleMatches": true,
+            "unlocked": true,
+            "fixturePasswordMatches": true
+        },
+        "customerB": {
+            "exists": true,
+            "roleMatches": true,
+            "unlocked": true,
+            "fixturePasswordMatches": true
+        },
+        "admin": {
+            "exists": true,
+            "roleMatches": true,
+            "unlocked": true,
+            "fixturePasswordMatches": true
+        }
+    },
+    "bank_transfer_enabled": true,
+    "bin_configured": true,
+    "visual_index_rows": 10
+}

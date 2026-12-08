@@ -1,0 +1,221 @@
+{
+  "originalCases": 159,
+  "supplementalCases": 27,
+  "total": {
+    "Đạt": 173,
+    "Không đạt": 10,
+    "Bị chặn": 3,
+    "Chưa chạy": 0
+  },
+  "bySheet": {
+    "Trang chủ": {
+      "Đạt": 5,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Điều hướng và responsive": {
+      "Đạt": 5,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đăng nhập và đăng xuất": {
+      "Đạt": 6,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đăng ký": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Quên và đặt lại mật khẩu": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Tìm kiếm và bộ lọc": {
+      "Đạt": 10,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Chi tiết sản phẩm": {
+      "Đạt": 5,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Giỏ hàng": {
+      "Đạt": 9,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đặt hàng COD": {
+      "Đạt": 10,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đơn hàng khách": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Yêu thích": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đánh giá sản phẩm": {
+      "Đạt": 4,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Hồ sơ cá nhân": {
+      "Đạt": 5,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đổi mật khẩu": {
+      "Đạt": 3,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Chatbot Sneaker AI": {
+      "Đạt": 6,
+      "Không đạt": 0,
+      "Bị chặn": 1,
+      "Chưa chạy": 0
+    },
+    "Quyền và giao diện admin": {
+      "Đạt": 3,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Dashboard admin": {
+      "Đạt": 3,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Sản phẩm admin": {
+      "Đạt": 12,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Danh mục admin": {
+      "Đạt": 7,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Thương hiệu admin": {
+      "Đạt": 7,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đơn hàng admin": {
+      "Đạt": 7,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Người dùng admin": {
+      "Đạt": 2,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Thông báo realtime": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Email và hàng đợi": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API xác thực và hồ sơ": {
+      "Đạt": 5,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API danh mục sản phẩm": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API giỏ hàng": {
+      "Đạt": 2,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API yêu thích": {
+      "Đạt": 2,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API đơn hàng": {
+      "Đạt": 3,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API đánh giá": {
+      "Đạt": 1,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Tiện ích dòng lệnh": {
+      "Đạt": 2,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Ca bổ sung": {
+      "Đạt": 21,
+      "Không đạt": 4,
+      "Bị chặn": 2,
+      "Chưa chạy": 0
+    }
+  },
+  "unresolved": [
+    {
+      "sheet": "Chatbot Sneaker AI",
+      "id": "TC_BOT_002",
+      "status": "Bị chặn"
+    },
+    {
+      "sheet": "Ca bổ sung",
+      "id": "AUDIT_TS_SMOKE",
+      "status": "Bị chặn"
+    },
+    {
+      "sheet": "Ca bổ sung",
+      "id": "AUDIT_RT_TRANSPORT",
+      "status": "Bị chặn"
+    }
+  ]
+}

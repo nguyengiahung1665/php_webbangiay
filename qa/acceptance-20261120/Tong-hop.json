@@ -1,0 +1,212 @@
+{
+  "workbookSha256": "9c63b9469d4ddf37e3e0f0d2b25aea763aabe4a04b74b7dc1f252c0b6894790f",
+  "workbookCodes": 159,
+  "auditCodes": 25,
+  "workbookStatuses": {
+    "Đạt": 134,
+    "Không đạt": 5,
+    "Chưa chạy": 17,
+    "Bị chặn": 3
+  },
+  "auditStatuses": {
+    "Bị chặn": 2,
+    "Đạt": 20,
+    "Không đạt": 3
+  },
+  "bySheet": {
+    "Trang chủ": {
+      "Đạt": 3,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 2
+    },
+    "Điều hướng và responsive": {
+      "Đạt": 3,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 3
+    },
+    "Đăng nhập và đăng xuất": {
+      "Đạt": 6,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đăng ký": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Quên và đặt lại mật khẩu": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Tìm kiếm và bộ lọc": {
+      "Đạt": 8,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 2
+    },
+    "Chi tiết sản phẩm": {
+      "Đạt": 5,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Giỏ hàng": {
+      "Đạt": 9,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đặt hàng COD": {
+      "Đạt": 10,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đơn hàng khách": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Yêu thích": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Đánh giá sản phẩm": {
+      "Đạt": 3,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 1
+    },
+    "Hồ sơ cá nhân": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 1
+    },
+    "Đổi mật khẩu": {
+      "Đạt": 3,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Chatbot Sneaker AI": {
+      "Đạt": 6,
+      "Không đạt": 0,
+      "Bị chặn": 1,
+      "Chưa chạy": 0
+    },
+    "Quyền và giao diện admin": {
+      "Đạt": 2,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 1
+    },
+    "Dashboard admin": {
+      "Đạt": 3,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Sản phẩm admin": {
+      "Đạt": 11,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 1
+    },
+    "Danh mục admin": {
+      "Đạt": 5,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 2
+    },
+    "Thương hiệu admin": {
+      "Đạt": 5,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 2
+    },
+    "Đơn hàng admin": {
+      "Đạt": 6,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 1
+    },
+    "Người dùng admin": {
+      "Đạt": 2,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Thông báo realtime": {
+      "Đạt": 2,
+      "Không đạt": 0,
+      "Bị chặn": 2,
+      "Chưa chạy": 0
+    },
+    "Email và hàng đợi": {
+      "Đạt": 4,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API xác thực và hồ sơ": {
+      "Đạt": 5,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API danh mục sản phẩm": {
+      "Đạt": 3,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 1
+    },
+    "API giỏ hàng": {
+      "Đạt": 2,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API yêu thích": {
+      "Đạt": 2,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API đơn hàng": {
+      "Đạt": 3,
+      "Không đạt": 0,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "API đánh giá": {
+      "Đạt": 1,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Tiện ích dòng lệnh": {
+      "Đạt": 2,
+      "Không đạt": 1,
+      "Bị chặn": 0,
+      "Chưa chạy": 0
+    },
+    "Ca bổ sung": {
+      "Đạt": 20,
+      "Không đạt": 3,
+      "Bị chặn": 2,
+      "Chưa chạy": 0
+    }
+  },
+  "laravelTests": 53,
+  "laravelAssertions": 556
+}

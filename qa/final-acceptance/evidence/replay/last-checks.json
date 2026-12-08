@@ -1,0 +1,178 @@
+[
+  {
+    "id": "TC_DASH_001",
+    "viewport": "1440x900",
+    "steps": "Mở dashboard, đo bốn KPI, raster canvas, giao nhau với bảng và độ rộng tài liệu",
+    "observed": "{\"document\":1440,\"width\":1440,\"kpis\":4,\"nonblank\":true,\"overlap\":false,\"image\":\"1440-dashboard-chart.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_RT_001",
+    "viewport": "1440x900",
+    "steps": "Bấm chuông, kiểm panel nằm trong viewport và đóng lại",
+    "observed": "{\"panelWidth\":390,\"empty\":true,\"closed\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AC_001",
+    "viewport": "1440x900",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":10,\"second\":10,\"overlap\":0,\"query\":\"?page=2\",\"width\":1440,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "1440x900",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":10,\"second\":10,\"overlap\":0,\"query\":\"?page=2\",\"width\":1440,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "1440x900",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":10,\"second\":10,\"overlap\":0,\"query\":\"?page=2\",\"width\":1440,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "1440x900",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":15,\"second\":15,\"overlap\":0,\"query\":\"?status=completed&page=2\",\"width\":1440,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AU_001 TC_AU_002",
+    "viewport": "1440x900",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"diagnostic\":\"The expression evaluated to a falsy value:\",\"route\":\"/admin/nguoi-dung\"}",
+    "assertion": "Chưa chạy",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "390x844",
+    "steps": "Mở dashboard, đo bốn KPI, raster canvas, giao nhau với bảng và độ rộng tài liệu",
+    "observed": "{\"document\":390,\"width\":390,\"kpis\":4,\"nonblank\":true,\"overlap\":false,\"image\":\"390-dashboard-chart.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_RT_001",
+    "viewport": "390x844",
+    "steps": "Bấm chuông, kiểm panel nằm trong viewport và đóng lại",
+    "observed": "{\"panelWidth\":350,\"empty\":true,\"closed\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AC_001",
+    "viewport": "390x844",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":10,\"second\":10,\"overlap\":0,\"query\":\"?page=2\",\"width\":390,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "390x844",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":10,\"second\":10,\"overlap\":0,\"query\":\"?page=2\",\"width\":390,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "390x844",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":10,\"second\":10,\"overlap\":0,\"query\":\"?page=2\",\"width\":390,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "390x844",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":15,\"second\":15,\"overlap\":0,\"query\":\"?status=completed&page=2\",\"width\":390,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "320x568",
+    "steps": "Mở dashboard, đo bốn KPI, raster canvas, giao nhau với bảng và độ rộng tài liệu",
+    "observed": "{\"document\":320,\"width\":320,\"kpis\":4,\"nonblank\":true,\"overlap\":false,\"image\":\"320-dashboard-chart.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_RT_001",
+    "viewport": "320x568",
+    "steps": "Bấm chuông, kiểm panel nằm trong viewport và đóng lại",
+    "observed": "{\"panelWidth\":280,\"empty\":true,\"closed\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AC_001",
+    "viewport": "320x568",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":10,\"second\":10,\"overlap\":0,\"query\":\"?page=2\",\"width\":320,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "320x568",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":10,\"second\":10,\"overlap\":0,\"query\":\"?page=2\",\"width\":320,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "320x568",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":10,\"second\":10,\"overlap\":0,\"query\":\"?page=2\",\"width\":320,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "320x568",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"first\":15,\"second\":15,\"overlap\":0,\"query\":\"?status=completed&page=2\",\"width\":320,\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_AU_001 TC_AU_002",
+    "viewport": "320x568",
+    "steps": "Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang",
+    "observed": "{\"diagnostic\":\"The expression evaluated to a falsy value:\",\"route\":\"/admin/nguoi-dung\"}",
+    "assertion": "Chưa chạy",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_PDP_005 AUDIT_HTTP_NOT_FOUND",
+    "viewport": "1440x900",
+    "steps": "GET PDP đã xóa mềm, slug giả và trang không tồn tại",
+    "observed": "{\"softDeletedSku\":\"UI-SKU-1440-1795229845979\",\"softDeletedApi\":404,\"missing\":[404,404]}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  },
+  {
+    "id": "TC_LOGIN_006",
+    "viewport": "1440x900",
+    "steps": "Đăng nhập phiên B mới, bấm Đăng xuất và mở lại /thong-tin",
+    "observed": "{\"diagnostic\":\"Không tìm thấy nút đăng xuất ở menu\",\"route\":\"/\"}",
+    "assertion": "Chưa chạy",
+    "recordedAt": "2026-11-21T03:04:59.599593+00:00"
+  }
+]

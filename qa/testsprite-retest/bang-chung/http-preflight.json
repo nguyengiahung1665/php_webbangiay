@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-26T12:08:41.257Z",
+  "environmentOnly": true,
+  "origin": "http://127.0.0.1:8000",
+  "reports": [
+    {
+      "kind": "Trang chủ",
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 57838,
+      "title": "Giày thể thao chính hãng — SneakerShop"
+    },
+    {
+      "kind": "Health Laravel",
+      "path": "/up",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 1829
+    },
+    {
+      "kind": "Đối chiếu sản phẩm QA",
+      "path": "/san-pham/qa-race-2a378ec6",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "bytes": 6586,
+      "qaTitle": false
+    },
+    {
+      "kind": "CSS",
+      "path": "/build/assets/app-DVXGPpnu.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8",
+      "bytes": 105995
+    },
+    {
+      "kind": "JavaScript",
+      "path": "/build/assets/app-CCbCH9u6.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 281250
+    },
+    {
+      "kind": "Ảnh sản phẩm",
+      "status": null,
+      "error": "Thiếu URL trong HTML nhà cung cấp"
+    }
+  ]
+}

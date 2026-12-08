@@ -1,0 +1,63 @@
+[
+  {
+    "id": "TC_AC_002",
+    "steps": "Tạo qua form admin; đọc thông báo, dòng danh sách; mở landing shop và kiểm bộ lọc có phần tử mới",
+    "viewport": "1440x900",
+    "actual": "The expression evaluated to a falsy value:",
+    "status": "Chưa chạy"
+  },
+  {
+    "id": "TC_AC_003",
+    "steps": "Sửa tên và tắt trạng thái; tải lại danh sách admin và kiểm phần tử biến mất khỏi danh sách/bộ lọc công khai",
+    "viewport": "1440x900",
+    "actual": "page.goto: url: expected string, got object",
+    "status": "Chưa chạy"
+  },
+  {
+    "id": "TC_AB_002",
+    "steps": "Tạo qua form admin; đọc thông báo, dòng danh sách; mở landing shop và kiểm bộ lọc có phần tử mới",
+    "viewport": "1440x900",
+    "actual": "The expression evaluated to a falsy value:",
+    "status": "Chưa chạy"
+  },
+  {
+    "id": "TC_AB_003",
+    "steps": "Sửa tên và tắt trạng thái; tải lại danh sách admin và kiểm phần tử biến mất khỏi danh sách/bộ lọc công khai",
+    "viewport": "1440x900",
+    "actual": "page.goto: url: expected string, got object",
+    "status": "Chưa chạy"
+  },
+  {
+    "id": "TC_AO_002",
+    "steps": "Đọc bốn đơn QA có bốn trạng thái; so người nhận/địa chỉ/SKU/màu/size/tổng với SQL. Mở hộp đổi và dùng nút Hủy",
+    "viewport": "1440x900",
+    "actual": {
+      "statuses": [
+        {
+          "id": 130,
+          "state": "pending",
+          "detailMatchesSql": true
+        },
+        {
+          "id": 131,
+          "state": "processing",
+          "detailMatchesSql": true
+        },
+        {
+          "id": 136,
+          "state": "completed",
+          "detailMatchesSql": true
+        },
+        {
+          "id": 125,
+          "state": "cancelled",
+          "detailMatchesSql": true
+        }
+      ],
+      "visibleModal": true,
+      "closedByPointer": true,
+      "keyboardAccessibilityCheckedSeparately": true
+    },
+    "status": "Đạt"
+  }
+]

@@ -1,0 +1,13 @@
+﻿
+SideIndicator InputObject                   
+------------- -----------                   
+=>            bank_transfer_settings	InnoDB 
+=>            order_payment_receipts	InnoDB 
+=>            order_payments	InnoDB         
+=>            product_visual_index	InnoDB   
+<=            pending_media_deletions	InnoDB
+<=            permission_user	InnoDB        
+<=            permissions	InnoDB            
+
+
+

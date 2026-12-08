@@ -1,0 +1,10 @@
+{
+  "tests": 53,
+  "assertions": 517,
+  "failed": {
+    "test_sanctum_token_authenticates_an_api_request_on_mysql": "Expected token table count 1, observed 3 after seeding fixture accounts.",
+    "test_filter_options_and_combinations_use_sellable_product_variants": "Expected available sizes 39/40/42, observed extra 43/44 from existing fixtures.",
+    "test_search_price_sale_and_sort_keep_working_together": "Catalog expected local test fixture order, preexisting products present in response."
+  },
+  "resolution": "Retried all tests on a new pre-migrated schema on the isolated QA MySQL instance, preserving original code."
+}

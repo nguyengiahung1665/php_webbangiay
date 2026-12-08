@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-21T03:23:39.726Z",
+  "sources": {
+    "http://127.0.0.1:8000": {
+      "resources/css/app.css": {
+        "served": "build/assets/app-21lrUIi5.css",
+        "servedSha256": "86971ad9c0030d56cd4611eb45cf7da4d93ab6d72040741f2c4b92e2e257b7a9",
+        "finalBuildFile": "assets/app-No7ui5zQ.css",
+        "sha256Matches": false
+      },
+      "resources/js/app.js": {
+        "served": "build/assets/app-0UhYRX1_.js",
+        "servedSha256": "b59321e32edcda100df9a349e79a39c58cf5ae756ac4bec8b07b434179665524",
+        "finalBuildFile": "assets/app-0UhYRX1_.js",
+        "sha256Matches": true
+      }
+    },
+    "http://127.0.0.1:8096": {
+      "resources/css/app.css": {
+        "served": "build/assets/app-21lrUIi5.css",
+        "servedSha256": "86971ad9c0030d56cd4611eb45cf7da4d93ab6d72040741f2c4b92e2e257b7a9",
+        "finalBuildFile": "assets/app-No7ui5zQ.css",
+        "sha256Matches": false
+      },
+      "resources/js/app.js": {
+        "served": "build/assets/app-9pp7S6Um.js",
+        "servedSha256": "8c63cb5a3a4fe685f6edaf9aecbb325cc373492e1f53f9d71cf967311c1f3f82",
+        "finalBuildFile": "assets/app-0UhYRX1_.js",
+        "sha256Matches": false
+      }
+    }
+  }
+}

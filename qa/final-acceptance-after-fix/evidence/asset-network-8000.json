@@ -1,0 +1,45 @@
+{
+  "at": "2026-11-21T04:32:17.708Z",
+  "onlyStaticAssets": true,
+  "oldAssetsPreserved": true,
+  "evidence": [
+    {
+      "entry": "resources/css/app.css",
+      "url": "http://127.0.0.1:8000/build/assets/app-CAiaN4lJ.css",
+      "sha": "ff8485b2b663b57c9d36a68863acbee170f4240d6ccae0f0db785c863c34262d",
+      "network": [
+        {
+          "status": 200,
+          "type": "text/css",
+          "diskCache": false
+        },
+        {
+          "status": 200,
+          "type": "text/css",
+          "diskCache": false
+        }
+      ],
+      "reload": 200,
+      "verified": true
+    },
+    {
+      "entry": "resources/js/app.js",
+      "url": "http://127.0.0.1:8000/build/assets/app-DPXx0omD.js",
+      "sha": "ad48e2712362afd31d0736be6b07c6f27289f2b73e6c2d9e42350d85ccbdc150",
+      "network": [
+        {
+          "status": 200,
+          "type": "application/javascript",
+          "diskCache": false
+        },
+        {
+          "status": 200,
+          "type": "application/javascript",
+          "diskCache": false
+        }
+      ],
+      "reload": 200,
+      "verified": true
+    }
+  ]
+}

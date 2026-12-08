@@ -1,0 +1,14 @@
+[
+    {
+        "id":  "AUDIT_TS_SMOKE",
+        "title":  "Read-only home smoke: product image and catalog navigation",
+        "description":  "Open the home page on the configured 8000 tunnel in a real browser, verify one actual product image is decoded and visible, then click Mua sắm ngay and confirm /san-pham loads. Only guest public GET pages. No accounts, cart or other mutations.",
+        "category":  "UI",
+        "priority":  "High",
+        "steps":  [
+                      "Open / at viewport 1440x900 and wait for the hero and product cards.",
+                      "Scroll to the first visible product card image. Assert image.complete \u0026\u0026 image.naturalWidth \u003e 0 and take a screenshot.",
+                      "Click Mua sắm ngay in the hero. Assert the browser navigates to /san-pham and renders product cards. Capture test run ID and screenshots."
+                  ]
+    }
+]

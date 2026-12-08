@@ -1,0 +1,4 @@
+﻿paid	1	1	pending	1
+amount_mismatch	1
+reference_mismatch	1
+matched	1

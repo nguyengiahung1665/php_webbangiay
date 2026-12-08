@@ -1,0 +1,23 @@
+﻿{
+    "time":  "2026-11-26T17:25:12.8135708+07:00",
+    "version":  {
+                    "command":  "testsprite.cmd --version",
+                    "exitCode":  0,
+                    "output":  "0.18.0"
+                },
+    "auth":  {
+                 "command":  "testsprite.cmd auth status --output json",
+                 "exitCode":  1,
+                 "output":  "{\r\n  \"error\": {\r\n    \"code\": \"EPERM\",\r\n    \"message\": \"EPERM: operation not permitted, open \u0027C:\\\\Users\\\\ADMIN\\\\.testsprite\\\\credentials\u0027\",\r\n    \"nextAction\": \"\",\r\n    \"requestId\": \"local\",\r\n    \"details\": {}\r\n  }\r\n}"
+             },
+    "projectList":  {
+                        "command":  "testsprite.cmd project list --output json --request-timeout 8",
+                        "exitCode":  1,
+                        "output":  "{\r\n  \"error\": {\r\n    \"code\": \"EPERM\",\r\n    \"message\": \"EPERM: operation not permitted, open \u0027C:\\\\Users\\\\ADMIN\\\\.testsprite\\\\credentials\u0027\",\r\n    \"nextAction\": \"\",\r\n    \"requestId\": \"local\",\r\n    \"details\": {}\r\n  }\r\n}"
+                    },
+    "doctor":  {
+                   "command":  "testsprite.cmd doctor --output json --request-timeout 8",
+                   "exitCode":  1,
+                   "output":  "{\r\n  \"checks\": [\r\n    {\r\n      \"name\": \"CLI version\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"0.18.0\"\r\n    },\r\n    {\r\n      \"name\": \"Node.js\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"v24.18.0 (supported range: 20.19+, 22.13+, or 24+)\"\r\n    },\r\n    {\r\n      \"name\": \"Git repository\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"not a Git repository; nothing to ignore\"\r\n    },\r\n    {\r\n      \"name\": \"Profile\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"default\"\r\n    },\r\n    {\r\n      \"name\": \"API endpoint\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"https://api.testsprite.com\"\r\n    },\r\n    {\r\n      \"name\": \"Credentials\",\r\n      \"status\": \"fail\",\r\n      \"detail\": \"credentials file exists but cannot be read (EPERM); its ACL may be locked out by an earlier CLI version — delete the file and re-run `testsprite setup`\"\r\n    },\r\n    {\r\n      \"name\": \"Connectivity\",\r\n      \"status\": \"warn\",\r\n      \"detail\": \"skipped; no API key to test with\"\r\n    },\r\n    {\r\n      \"name\": \"Local tunnel\",\r\n      \"status\": \"warn\",\r\n      \"detail\": \"skipped; no API key to test with\"\r\n    },\r\n    {\r\n      \"name\": \"Verify skill\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"installed in this project\"\r\n    },\r\n    {\r\n      \"name\": \"Gitignore safety\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"not applicable outside a Git repository\"\r\n    }\r\n  ],\r\n  \"failures\": 1,\r\n  \"warnings\": 2\r\n}\r\n{\r\n  \"error\": {\r\n    \"code\": \"CLI_ERROR\",\r\n    \"message\": \"doctor: 1 check(s) failed, 2 warning(s)\",\r\n    \"nextAction\": \"\",\r\n    \"requestId\": \"local\",\r\n    \"details\": {}\r\n  }\r\n}"
+               }
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "home",
+    "role": "Guest",
+    "route": "/",
+    "width": 320,
+    "height": 568,
+    "group": "store",
+    "phase": "priority-2",
+    "issues": [],
+    "assets": [],
+    "console": [],
+    "http": 200,
+    "metrics": {
+      "pageWidth": 320,
+      "overflow": [],
+      "h1": 1,
+      "tables": 0,
+      "unfocusableTables": 0,
+      "logoCollision": false,
+      "hero": {
+        "left": 0,
+        "right": 320,
+        "top": 99,
+        "bottom": 627,
+        "height": 528
+      },
+      "chatbot": null,
+      "chatToggle": {
+        "left": 152,
+        "right": 296,
+        "top": 492,
+        "bottom": 544,
+        "height": 52
+      },
+      "bell": null,
+      "table": null,
+      "empty": false,
+      "badAlts": 0,
+      "fieldsWithoutName": 0
+    },
+    "screenshot": "priority-2/home-320x568.jpg",
+    "status": "Đạt"
+  }
+]

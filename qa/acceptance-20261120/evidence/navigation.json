@@ -1,0 +1,107 @@
+[
+  {
+    "id": "TC_UI_001",
+    "steps": "Bấm dropdown hãng và link hãng trong header; so SKU hiển thị với API; bấm logo về trang chủ",
+    "viewport": "1440x900",
+    "actual": "The expression evaluated to a falsy value:",
+    "status": "Chưa chạy"
+  },
+  {
+    "id": "TC_UI_005",
+    "steps": "Cuộn footer, đo bốn cột; bấm link nổi bật và kiểm liên hệ có tel/mailto",
+    "viewport": "1440x900",
+    "actual": {
+      "columns": 4,
+      "overlap": false,
+      "contacts": 3,
+      "featured": 1
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_002",
+    "steps": "Mở menu mobile, đóng bằng nút; mở lại và bấm Tất cả sản phẩm",
+    "viewport": "390x844",
+    "actual": {
+      "path": "/san-pham",
+      "width": 390,
+      "menuClosedAfterClick": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_003",
+    "steps": "Mở tìm kiếm bằng icon, nhập và bấm nút Tìm, đọc các kết quả khớp",
+    "viewport": "390x844",
+    "actual": {
+      "search": "QA shoe",
+      "count": 12,
+      "subtitle": "Kết quả cho “QA shoe”"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_005",
+    "steps": "Cuộn footer, đo bốn cột; bấm link nổi bật và kiểm liên hệ có tel/mailto",
+    "viewport": "390x844",
+    "actual": {
+      "columns": 4,
+      "overlap": false,
+      "contacts": 3,
+      "featured": 1
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_002",
+    "steps": "Mở menu mobile, đóng bằng nút; mở lại và bấm Tất cả sản phẩm",
+    "viewport": "320x568",
+    "actual": {
+      "path": "/san-pham",
+      "width": 320,
+      "menuClosedAfterClick": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_003",
+    "steps": "Mở tìm kiếm bằng icon, nhập và bấm nút Tìm, đọc các kết quả khớp",
+    "viewport": "320x568",
+    "actual": {
+      "search": "QA shoe",
+      "count": 12,
+      "subtitle": "Kết quả cho “QA shoe”"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_005",
+    "steps": "Cuộn footer, đo bốn cột; bấm link nổi bật và kiểm liên hệ có tel/mailto",
+    "viewport": "320x568",
+    "actual": {
+      "columns": 4,
+      "overlap": false,
+      "contacts": 3,
+      "featured": 1
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_004",
+    "steps": "Mở header guest, khách, admin ở ba phiên riêng; bấm menu và đối chiếu các link theo vai trò",
+    "viewport": "1440x900",
+    "actual": "The expression evaluated to a falsy value:",
+    "status": "Chưa chạy"
+  },
+  {
+    "id": "TC_REG_002",
+    "steps": "Đăng ký QA mới trên form, xác minh phiên và tên ở menu tài khoản",
+    "viewport": "1440x900",
+    "actual": {
+      "destination": "/",
+      "session": true,
+      "nameMatchesFixture": true
+    },
+    "status": "Đạt"
+  }
+]

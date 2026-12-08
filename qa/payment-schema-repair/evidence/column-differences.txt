@@ -1,0 +1,70 @@
+﻿
+SideIndicator InputObject                                                        
+------------- -----------                                                        
+=>            bank_transfer_settings	account_name	text	YES	<NULL>	               
+=>            bank_transfer_settings	account_number	text	YES	<NULL>	             
+=>            bank_transfer_settings	bank_name	varchar(100)	YES	<NULL>	          
+=>            bank_transfer_settings	created_at	timestamp	YES	<NULL>	            
+=>            bank_transfer_settings	enabled	tinyint(1)	NO	0	                    
+=>            bank_transfer_settings	hold_minutes	smallint unsigned	YES	<NULL>	  
+=>            bank_transfer_settings	id	tinyint unsigned	NO	<NULL>	              
+=>            bank_transfer_settings	updated_at	timestamp	YES	<NULL>	            
+=>            bank_transfer_settings	vietqr_bin	char(6)	YES	<NULL>	              
+=>            loyalty_tiers	is_vip	tinyint(1)	NO	0	                              
+=>            order_payment_receipts	id	bigint unsigned	NO	<NULL>	auto_increment 
+=>            order_payment_receipts	image_digest	char(64)	NO	<NULL>	            
+=>            order_payment_receipts	manual_review	tinyint(1)	NO	0	              
+=>            order_payment_receipts	ocr_amount	bigint unsigned	YES	<NULL>	      
+=>            order_payment_receipts	ocr_bank_matches	tinyint(1)	YES	<NULL>	     
+=>            order_payment_receipts	ocr_observed_at	timestamp	YES	<NULL>	       
+=>            order_payment_receipts	ocr_recipient_matches	tinyint(1)	YES	<NULL>	
+=>            order_payment_receipts	ocr_reference	varchar(40)	YES	<NULL>	       
+=>            order_payment_receipts	ocr_transaction_digest	char(64)	YES	<NULL>	 
+=>            order_payment_receipts	order_id	bigint unsigned	NO	<NULL>	         
+=>            order_payment_receipts	path	varchar(255)	NO	<NULL>	                
+=>            order_payment_receipts	rejected_at	timestamp	YES	<NULL>	           
+=>            order_payment_receipts	rejected_by	bigint unsigned	YES	<NULL>	     
+=>            order_payment_receipts	result	varchar(25)	NO	<NULL>	               
+=>            order_payment_receipts	uploaded_at	timestamp	NO	<NULL>	            
+=>            order_payments	bank_snapshot	text	YES	<NULL>	                      
+=>            order_payments	bank_transaction_digest	char(64)	YES	<NULL>	        
+=>            order_payments	created_at	timestamp	YES	<NULL>	                    
+=>            order_payments	expected_amount	bigint unsigned	NO	<NULL>	          
+=>            order_payments	expires_at	timestamp	YES	<NULL>	                    
+=>            order_payments	order_id	bigint unsigned	NO	<NULL>	                 
+=>            order_payments	reference	varchar(40)	YES	<NULL>	                   
+=>            order_payments	reported_at	timestamp	YES	<NULL>	                   
+=>            order_payments	status	varchar(25)	NO	<NULL>	                       
+=>            order_payments	updated_at	timestamp	YES	<NULL>	                    
+=>            order_payments	verified_at	timestamp	YES	<NULL>	                   
+=>            order_payments	verified_by	bigint unsigned	YES	<NULL>	             
+=>            product_images	image	varchar(255)	NO	<NULL>	                       
+=>            product_visual_index	colors	varchar(64)	NO	<NULL>	                 
+=>            product_visual_index	digest	char(64)	NO	<NULL>	                    
+=>            product_visual_index	edges	varchar(144)	NO	<NULL>	                 
+=>            product_visual_index	id	bigint unsigned	NO	<NULL>	auto_increment   
+=>            product_visual_index	product_id	bigint unsigned	NO	<NULL>	         
+=>            product_visual_index	product_image_id	bigint unsigned	YES	<NULL>	  
+=>            product_visual_index	source_path	varchar(500)	NO	<NULL>	           
+=>            products	thumbnail	varchar(255)	YES	<NULL>	                        
+=>            users	avatar_path	varchar(255)	YES	<NULL>	                         
+<=            pending_media_deletions	created_at	timestamp	YES	<NULL>	           
+<=            pending_media_deletions	id	bigint unsigned	NO	<NULL>	auto_increment
+<=            pending_media_deletions	image	text	YES	<NULL>	                     
+<=            pending_media_deletions	public_id	varchar(255)	YES	<NULL>	         
+<=            pending_media_deletions	updated_at	timestamp	YES	<NULL>	           
+<=            permission_user	permission_id	bigint unsigned	NO	<NULL>	           
+<=            permission_user	user_id	bigint unsigned	NO	<NULL>	                 
+<=            permissions	created_at	timestamp	YES	<NULL>	                       
+<=            permissions	id	bigint unsigned	NO	<NULL>	auto_increment            
+<=            permissions	label	varchar(255)	NO	<NULL>	                          
+<=            permissions	name	varchar(255)	NO	<NULL>	                           
+<=            permissions	updated_at	timestamp	YES	<NULL>	                       
+<=            product_images	cloudinary_public_id	varchar(255)	YES	<NULL>	       
+<=            product_images	image	text	NO	<NULL>	                               
+<=            products	thumbnail	text	YES	<NULL>	                                
+<=            products	thumbnail_public_id	varchar(255)	YES	<NULL>	              
+<=            users	is_super_admin	tinyint(1)	NO	0	                              
+
+
+

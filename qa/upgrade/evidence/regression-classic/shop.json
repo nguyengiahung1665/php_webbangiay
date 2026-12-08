@@ -1,0 +1,136 @@
+[
+  {
+    "id": "TC_REV_005",
+    "viewport": "1440x900",
+    "steps": "Guest session, real CSRF token, POST review; reject 419 as success",
+    "actual": {
+      "http": 302,
+      "redirect": "http://127.0.0.1:8201/dang-nhap",
+      "csrf": "valid guest session"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_CART_009 TC_PDP_002 TC_PDP_004 TC_CHK_001 TC_CHK_004 TC_CHK_006",
+    "viewport": "1440x900",
+    "steps": "Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order",
+    "actual": {
+      "order_id": 43,
+      "sku": "QA-SKU-1-42-BLACK",
+      "unit_price": 499999,
+      "shipping": 30000,
+      "total": 529999
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_BOT_001 TC_BOT_004 TC_BOT_005 TC_BOT_006",
+    "viewport": "1440x900",
+    "steps": "Mock HTML reply, HTTP 422/503/429; verify text-only DOM and re-enabled send button",
+    "actual": {
+      "mocked_http": [
+        200,
+        422,
+        503,
+        429
+      ],
+      "html_elements": 0,
+      "send_enabled": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_REV_005",
+    "viewport": "390x844",
+    "steps": "Guest session, real CSRF token, POST review; reject 419 as success",
+    "actual": {
+      "http": 302,
+      "redirect": "http://127.0.0.1:8201/dang-nhap",
+      "csrf": "valid guest session"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_002 TC_UI_003 TC_CAT_001",
+    "viewport": "390x844",
+    "steps": "Open/close mobile menu, search, and filter drawer using real clicks",
+    "actual": "locator.click: Error: strict mode violation: locator('[data-filter-close]') resolved to 2 elements:\n    1) <button type=\"button\" data-filter-close=\"\" aria-label=\"Đóng bộ lọc\" class=\"icon-button filter-mobile-button\">…</button> aka getByRole('complementary', { name: 'Bộ lọc sản phẩm' }).getByLabel('Đóng bộ lọc')\n    2) <button type=\"button\" data-filter-close=\"\" class=\"catalog-backdrop\" aria-label=\"Đóng bộ lọc\"></button> aka getByRole('button', { name: 'Đóng bộ lọc' }).nth(1)\n\nCall log:\n\u001b[2m  - waiting for locator('[data-filter-close]')\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_CART_009 TC_PDP_002 TC_PDP_004 TC_CHK_001 TC_CHK_004 TC_CHK_006",
+    "viewport": "390x844",
+    "steps": "Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order",
+    "actual": {
+      "order_id": 44,
+      "sku": "QA-SKU-1-42-BLACK",
+      "unit_price": 499999,
+      "shipping": 30000,
+      "total": 529999
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_BOT_001 TC_BOT_004 TC_BOT_005 TC_BOT_006",
+    "viewport": "390x844",
+    "steps": "Mock HTML reply, HTTP 422/503/429; verify text-only DOM and re-enabled send button",
+    "actual": {
+      "mocked_http": [
+        200,
+        422,
+        503,
+        429
+      ],
+      "html_elements": 0,
+      "send_enabled": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_REV_005",
+    "viewport": "320x568",
+    "steps": "Guest session, real CSRF token, POST review; reject 419 as success",
+    "actual": {
+      "http": 302,
+      "redirect": "http://127.0.0.1:8201/dang-nhap",
+      "csrf": "valid guest session"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_UI_002 TC_UI_003 TC_CAT_001",
+    "viewport": "320x568",
+    "steps": "Open/close mobile menu, search, and filter drawer using real clicks",
+    "actual": "locator.click: Error: strict mode violation: locator('[data-filter-close]') resolved to 2 elements:\n    1) <button type=\"button\" data-filter-close=\"\" aria-label=\"Đóng bộ lọc\" class=\"icon-button filter-mobile-button\">…</button> aka getByRole('complementary', { name: 'Bộ lọc sản phẩm' }).getByLabel('Đóng bộ lọc')\n    2) <button type=\"button\" data-filter-close=\"\" class=\"catalog-backdrop\" aria-label=\"Đóng bộ lọc\"></button> aka getByRole('button', { name: 'Đóng bộ lọc' }).nth(1)\n\nCall log:\n\u001b[2m  - waiting for locator('[data-filter-close]')\u001b[22m\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_CART_009 TC_PDP_002 TC_PDP_004 TC_CHK_001 TC_CHK_004 TC_CHK_006",
+    "viewport": "320x568",
+    "steps": "Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order",
+    "actual": {
+      "order_id": 45,
+      "sku": "QA-SKU-1-42-BLACK",
+      "unit_price": 499999,
+      "shipping": 30000,
+      "total": 529999
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_BOT_001 TC_BOT_004 TC_BOT_005 TC_BOT_006",
+    "viewport": "320x568",
+    "steps": "Mock HTML reply, HTTP 422/503/429; verify text-only DOM and re-enabled send button",
+    "actual": {
+      "mocked_http": [
+        200,
+        422,
+        503,
+        429
+      ],
+      "html_elements": 0,
+      "send_enabled": true
+    },
+    "status": "Đạt"
+  }
+]

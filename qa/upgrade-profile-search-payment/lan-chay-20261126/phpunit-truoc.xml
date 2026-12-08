@@ -1,0 +1,744 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\laragon\www\LTMNM_WebBanGiay-main\qa\upgrade\evidence\phpunit.xml" tests="114" assertions="611" errors="3" failures="66" skipped="0" time="62.195746">
+    <testsuite name="Unit" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.005633">
+      <testsuite name="Tests\Unit\ExampleTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Unit\ExampleTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.005633">
+        <testcase name="test_that_true_is_true" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Unit\ExampleTest.php" line="12" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" assertions="1" time="0.005633"/>
+      </testsuite>
+    </testsuite>
+    <testsuite name="Feature" tests="113" assertions="610" errors="3" failures="66" skipped="0" time="62.190113">
+      <testsuite name="Tests\Feature\AcceptanceContractsTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" tests="6" assertions="81" errors="0" failures="2" skipped="0" time="24.472345">
+        <testcase name="test_tc_aa_001_002_003_004_005_real_token_lifecycle_and_profile" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="37" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="19" time="15.413097"/>
+        <testcase name="test_tc_acat_001_004_public_catalog_and_hidden_slug" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="56" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="13" time="4.902728"/>
+        <testcase name="test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="71" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="32" time="3.139137"/>
+        <testcase name="test_tc_ar_001_002_rev_004_rating_and_comment_boundaries" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="101" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="14" time="0.189934"/>
+        <testcase name="test_tc_ao_003_005_007_and_admin_acl" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="117" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="2" time="0.504489">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceContractsTest::test_tc_ao_003_005_007_and_admin_acl&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php:127</failure>
+        </testcase>
+        <testcase name="test_tc_reg_003_004_reset_003_004_and_password_change" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="142" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="1" time="0.322960">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceContractsTest::test_tc_reg_003_004_reset_003_004_and_password_change&#13;
+Session is missing expected key [errors].
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1584
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1695
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php:145</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\AcceptanceRegressionTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" tests="11" assertions="27" errors="2" failures="7" skipped="0" time="5.121775">
+        <testcase name="test_tc_cart_009_chk_005_web_uses_sku_sale_price_and_shipping_boundary" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="46" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="6" time="0.501322">
+          <error type="Illuminate\Database\Eloquent\ModelNotFoundException">Tests\Feature\AcceptanceRegressionTest::test_tc_cart_009_chk_005_web_uses_sku_sale_price_and_shipping_boundary&#13;
+Illuminate\Database\Eloquent\ModelNotFoundException: No query results for model [App\Models\Order].
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php:786
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:23
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:52
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\Relation.php:538
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:52</error>
+        </testcase>
+        <testcase name="test_tc_chk_006_api_500000_free_shipping_and_immutable_snapshot" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="65" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="7" time="0.131324"/>
+        <testcase name="test_tc_chk_007_008_rejects_unavailable_cart_without_partial_inventory" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="76" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="1" time="0.108114">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceRegressionTest::test_tc_chk_007_008_rejects_unavailable_cart_without_partial_inventory&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:91</failure>
+        </testcase>
+        <testcase name="test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="99" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="1" time="0.127133">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceRegressionTest::test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:107</failure>
+        </testcase>
+        <testcase name="test_tc_chk_008_queue_failure_after_commit_keeps_success_response" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="117" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="0" time="1.258921">
+          <error type="Illuminate\Database\Eloquent\ModelNotFoundException">Tests\Feature\AcceptanceRegressionTest::test_tc_chk_008_queue_failure_after_commit_keeps_success_response&#13;
+Illuminate\Database\Eloquent\ModelNotFoundException: No query results for model [App\Models\Order].
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php:786
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:23
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:52
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\Relation.php:538
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:125</error>
+        </testcase>
+        <testcase name="test_tc_chk_005_both_shipping_boundaries_on_both_checkout_channels" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="132" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="4" time="0.126533">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceRegressionTest::test_tc_chk_005_both_shipping_boundaries_on_both_checkout_channels&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:139</failure>
+        </testcase>
+        <testcase name="test_tc_ap_009_foreign_variant_after_valid_row_is_atomic_including_files" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="150" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="1" time="1.924566">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceRegressionTest::test_tc_ap_009_foreign_variant_after_valid_row_is_atomic_including_files&#13;
+Session is missing expected key [errors].
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1584
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1695
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:162</failure>
+        </testcase>
+        <testcase name="test_tc_ac_005_ab_005_soft_deleted_products_preserve_orders_and_images" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="168" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="1" time="0.169349">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceRegressionTest::test_tc_ac_005_ab_005_soft_deleted_products_preserve_orders_and_images&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:175</failure>
+        </testcase>
+        <testcase name="test_tc_rev_005_guest_is_redirected_to_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="183" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="1" time="0.104818">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceRegressionTest::test_tc_rev_005_guest_is_redirected_to_login&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:186</failure>
+        </testcase>
+        <testcase name="test_tc_bot_003_006_validation_is_json_and_service_is_mocked" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="190" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="2" time="0.452021">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceRegressionTest::test_tc_bot_003_006_validation_is_json_and_service_is_mocked&#13;
+Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:193</failure>
+        </testcase>
+        <testcase name="test_tc_bot_007_dev_route_is_not_public" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="197" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="3" time="0.217674"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\AcceptanceValidationTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" tests="12" assertions="57" errors="0" failures="5" skipped="0" time="3.056994">
+        <testcase name="test_tc_ap_005_duplicate_sku_and_negative_fractional_stock_are_atomic" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="43" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="1" time="0.109575">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceValidationTest::test_tc_ap_005_duplicate_sku_and_negative_fractional_stock_are_atomic&#13;
+Session is missing expected key [errors].
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1584
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1695
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php:64</failure>
+        </testcase>
+        <testcase name="test_tc_ap_007_failed_gallery_insert_cleans_new_files_and_keeps_old_files" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="71" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="1" time="0.106632">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceValidationTest::test_tc_ap_007_failed_gallery_insert_cleans_new_files_and_keeps_old_files&#13;
+Expected response status code [&gt;=500, &lt; 600] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:158
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php:82</failure>
+        </testcase>
+        <testcase name="test_tc_acart_003_put_and_delete_return_404_for_another_customer" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="91" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="7" time="0.114087"/>
+        <testcase name="test_tc_rev_002_003_cancelled_purchase_is_currently_eligible_and_duplicate_rejected" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="105" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="1" time="0.095897">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceValidationTest::test_tc_rev_002_003_cancelled_purchase_is_currently_eligible_and_duplicate_rejected&#13;
+Session is missing expected key [error].
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1584
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php:109</failure>
+        </testcase>
+        <testcase name="test_tc_ar_001_api_review_appears_in_warmed_product_detail" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="123" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="12" time="0.615813"/>
+        <testcase name="test_tc_bot_004_005_mocked_unavailable_and_throttle_contract" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="144" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="1" time="0.074852">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceValidationTest::test_tc_bot_004_005_mocked_unavailable_and_throttle_contract&#13;
+Expected response status code [503] but received 419.
+Failed asserting that 419 is identical to 503.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php:148</failure>
+        </testcase>
+        <testcase name="test_tc_cli_003_repeated_force_preserves_ids_prices_stock_retired_rows_and_references" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="153" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="10" time="0.970943"/>
+        <testcase name="test_tc_cli_003_force_regenerates_the_unreferenced_legacy_fixture_in_place" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="175" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="6" time="0.297442"/>
+        <testcase name="test_tc_cli_003_rolls_back_the_product_and_reports_an_insert_error" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="195" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="5" time="0.303521"/>
+        <testcase name="test_tc_pdp_001_database_cache_can_read_variant_models_on_second_request" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="220" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="3" time="0.139214"/>
+        <testcase name="test_tc_cli_001_002_generation_and_skip_preserve_the_full_variant_state" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="229" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="9" time="0.127749"/>
+        <testcase name="test_tc_ap_008_010_remove_all_variants_and_explicit_hidden_status" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php" line="253" class="Tests\Feature\AcceptanceValidationTest" classname="Tests.Feature.AcceptanceValidationTest" assertions="1" time="0.101267">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceValidationTest::test_tc_ap_008_010_remove_all_variants_and_explicit_hidden_status&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceValidationTest.php:258</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\AfterFixRegressionTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php" tests="6" assertions="44" errors="0" failures="4" skipped="0" time="0.717803">
+        <testcase name="test_checkout_rejects_invalid_phones_without_changing_cart_stock_or_orders" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php" line="35" class="Tests\Feature\AfterFixRegressionTest" classname="Tests.Feature.AfterFixRegressionTest" assertions="1" time="0.143972">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AfterFixRegressionTest::test_checkout_rejects_invalid_phones_without_changing_cart_stock_or_orders&#13;
+Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:221
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php:49</failure>
+        </testcase>
+        <testcase name="test_catalog_rejects_non_scalar_filters_and_keeps_repeated_scalar_contract" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php" line="62" class="Tests\Feature\AfterFixRegressionTest" classname="Tests.Feature.AfterFixRegressionTest" assertions="30" time="0.153287"/>
+        <testcase name="test_duplicate_taxonomy_slug_returns_field_validation_for_create_and_edit" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php" line="77" class="Tests\Feature\AfterFixRegressionTest" classname="Tests.Feature.AfterFixRegressionTest" assertions="1" time="0.075221">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AfterFixRegressionTest::test_duplicate_taxonomy_slug_returns_field_validation_for_create_and_edit&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php:88</failure>
+        </testcase>
+        <testcase name="test_product_precision_slug_collision_and_variant_combo_are_controlled" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php" line="97" class="Tests\Feature\AfterFixRegressionTest" classname="Tests.Feature.AfterFixRegressionTest" assertions="1" time="0.071319">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AfterFixRegressionTest::test_product_precision_slug_collision_and_variant_combo_are_controlled&#13;
+Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:221
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php:105</failure>
+        </testcase>
+        <testcase name="test_reviews_remain_unique_and_wishlist_hides_soft_deleted_products" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php" line="117" class="Tests\Feature\AfterFixRegressionTest" classname="Tests.Feature.AfterFixRegressionTest" assertions="8" time="0.189525">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AfterFixRegressionTest::test_reviews_remain_unique_and_wishlist_hides_soft_deleted_products&#13;
+Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php:136</failure>
+        </testcase>
+        <testcase name="test_skechers_falls_back_without_hiding_the_samba_image_on_its_own_product" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AfterFixRegressionTest.php" line="145" class="Tests\Feature\AfterFixRegressionTest" classname="Tests.Feature.AfterFixRegressionTest" assertions="3" time="0.084479"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Auth\LoginTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" tests="8" assertions="12" errors="0" failures="6" skipped="0" time="8.114971">
+        <testcase name="test_admin_can_login_with_correct_credentials_even_when_an_old_session_exists" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="14" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="1" time="7.412896">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\Auth\LoginTest::test_admin_can_login_with_correct_credentials_even_when_an_old_session_exists&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php:28</failure>
+        </testcase>
+        <testcase name="test_wrong_password_does_not_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="34" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="1" time="0.092320">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\Auth\LoginTest::test_wrong_password_does_not_login&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php:45</failure>
+        </testcase>
+        <testcase name="test_unknown_email_does_not_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="50" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="1" time="0.092580">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\Auth\LoginTest::test_unknown_email_does_not_login&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php:55</failure>
+        </testcase>
+        <testcase name="test_regular_user_can_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="60" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="1" time="0.090584">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\Auth\LoginTest::test_regular_user_can_login&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php:71</failure>
+        </testcase>
+        <testcase name="test_admin_can_access_dashboard_after_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="76" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="1" time="0.171018">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\Auth\LoginTest::test_admin_can_access_dashboard_after_login&#13;
+Expected response status code [200] but received 302.
+Failed asserting that 302 is identical to 200.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php:89</failure>
+        </testcase>
+        <testcase name="test_guest_cannot_access_admin_dashboard" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="92" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="2" time="0.086103"/>
+        <testcase name="test_logout_invalidates_session_and_user_can_login_again" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="97" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="1" time="0.075940">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\Auth\LoginTest::test_logout_invalidates_session_and_user_can_login_again&#13;
+The current user is not authenticated.
+Failed asserting that null is not null.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\InteractsWithAuthentication.php:104
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php:109</failure>
+        </testcase>
+        <testcase name="test_api_login_is_not_blocked_by_an_existing_web_session" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="121" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="4" time="0.093531"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\CatalogAssistantTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CatalogAssistantTest.php" tests="2" assertions="2" errors="0" failures="2" skipped="0" time="0.374660">
+        <testcase name="test_matches_price_color_size_sale_and_stock_on_the_same_public_sku" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CatalogAssistantTest.php" line="16" class="Tests\Feature\CatalogAssistantTest" classname="Tests.Feature.CatalogAssistantTest" assertions="1" time="0.132000">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\CatalogAssistantTest::test_matches_price_color_size_sale_and_stock_on_the_same_public_sku&#13;
+Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CatalogAssistantTest.php:29</failure>
+        </testcase>
+        <testcase name="test_faq_off_topic_and_injection_never_call_an_external_provider" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CatalogAssistantTest.php" line="36" class="Tests\Feature\CatalogAssistantTest" classname="Tests.Feature.CatalogAssistantTest" assertions="1" time="0.242661">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\CatalogAssistantTest::test_faq_off_topic_and_injection_never_call_an_external_provider&#13;
+Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CatalogAssistantTest.php:41</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\CheckoutAddressTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php" tests="4" assertions="10" errors="1" failures="2" skipped="0" time="0.491379">
+        <testcase name="test_checkout_uses_structured_address_fields_and_prefills_profile_address" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php" line="21" class="Tests\Feature\CheckoutAddressTest" classname="Tests.Feature.CheckoutAddressTest" assertions="8" time="0.165411"/>
+        <testcase name="test_checkout_requires_each_structured_address_field" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php" line="38" class="Tests\Feature\CheckoutAddressTest" classname="Tests.Feature.CheckoutAddressTest" assertions="1" time="0.098635">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\CheckoutAddressTest::test_checkout_requires_each_structured_address_field&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php:46</failure>
+        </testcase>
+        <testcase name="test_checkout_rejects_ward_outside_selected_province" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php" line="53" class="Tests\Feature\CheckoutAddressTest" classname="Tests.Feature.CheckoutAddressTest" assertions="1" time="0.134939">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\CheckoutAddressTest::test_checkout_rejects_ward_outside_selected_province&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php:65</failure>
+        </testcase>
+        <testcase name="test_checkout_stores_full_address_and_keeps_inventory_flow" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php" line="68" class="Tests\Feature\CheckoutAddressTest" classname="Tests.Feature.CheckoutAddressTest" assertions="0" time="0.092393">
+          <error type="Illuminate\Database\Eloquent\ModelNotFoundException">Tests\Feature\CheckoutAddressTest::test_checkout_stores_full_address_and_keeps_inventory_flow&#13;
+Illuminate\Database\Eloquent\ModelNotFoundException: No query results for model [App\Models\Order].
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php:786
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:23
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:52
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\Relation.php:538
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\CheckoutAddressTest.php:86</error>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\ExampleTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ExampleTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.130082">
+        <testcase name="test_the_application_returns_a_successful_response" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ExampleTest.php" line="14" class="Tests\Feature\ExampleTest" classname="Tests.Feature.ExampleTest" assertions="1" time="0.130082"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\MembershipProfileTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MembershipProfileTest.php" tests="3" assertions="10" errors="0" failures="2" skipped="0" time="0.375403">
+        <testcase name="test_profile_is_private_and_the_earned_tier_controls_vip" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MembershipProfileTest.php" line="16" class="Tests\Feature\MembershipProfileTest" classname="Tests.Feature.MembershipProfileTest" assertions="8" time="0.192480"/>
+        <testcase name="test_avatar_is_reencoded_private_replaceable_and_removable" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MembershipProfileTest.php" line="25" class="Tests\Feature\MembershipProfileTest" classname="Tests.Feature.MembershipProfileTest" assertions="1" time="0.100197">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\MembershipProfileTest::test_avatar_is_reencoded_private_replaceable_and_removable&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MembershipProfileTest.php:31</failure>
+        </testcase>
+        <testcase name="test_avatar_rejects_invalid_content_and_size" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MembershipProfileTest.php" line="43" class="Tests\Feature\MembershipProfileTest" classname="Tests.Feature.MembershipProfileTest" assertions="1" time="0.082725">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\MembershipProfileTest::test_avatar_rejects_invalid_content_and_size&#13;
+Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:221
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MembershipProfileTest.php:47</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\MySqlCompatibilityTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" tests="5" assertions="32" errors="0" failures="4" skipped="0" time="2.384347">
+        <testcase name="test_test_suite_runs_on_mysql_with_database_driver_tables" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" line="20" class="Tests\Feature\MySqlCompatibilityTest" classname="Tests.Feature.MySqlCompatibilityTest" assertions="7" time="0.084859"/>
+        <testcase name="test_customer_can_browse_products_and_add_a_variant_to_the_cart" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" line="29" class="Tests\Feature\MySqlCompatibilityTest" classname="Tests.Feature.MySqlCompatibilityTest" assertions="5" time="0.239043">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\MySqlCompatibilityTest::test_customer_can_browse_products_and_add_a_variant_to_the_cart&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php:59</failure>
+        </testcase>
+        <testcase name="test_sanctum_token_authenticates_an_api_request_on_mysql" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" line="76" class="Tests\Feature\MySqlCompatibilityTest" classname="Tests.Feature.MySqlCompatibilityTest" assertions="18" time="1.898176">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\MySqlCompatibilityTest::test_sanctum_token_authenticates_an_api_request_on_mysql&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php:148</failure>
+        </testcase>
+        <testcase name="test_user_can_register_on_mysql" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" line="161" class="Tests\Feature\MySqlCompatibilityTest" classname="Tests.Feature.MySqlCompatibilityTest" assertions="1" time="0.088872">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\MySqlCompatibilityTest::test_user_can_register_on_mysql&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php:169</failure>
+        </testcase>
+        <testcase name="test_admin_can_create_update_and_deactivate_a_product_with_variants_on_mysql" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php" line="175" class="Tests\Feature\MySqlCompatibilityTest" classname="Tests.Feature.MySqlCompatibilityTest" assertions="1" time="0.073398">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\MySqlCompatibilityTest::test_admin_can_create_update_and_deactivate_a_product_with_variants_on_mysql&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\MySqlCompatibilityTest.php:182</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\OrderPaymentsTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" tests="5" assertions="14" errors="0" failures="5" skipped="0" time="0.788760">
+        <testcase name="test_bank_checkout_uses_final_quote_and_snapshots_encrypted_settings" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" line="24" class="Tests\Feature\OrderPaymentsTest" classname="Tests.Feature.OrderPaymentsTest" assertions="1" time="0.074768">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\OrderPaymentsTest::test_bank_checkout_uses_final_quote_and_snapshots_encrypted_settings&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php:30</failure>
+        </testcase>
+        <testcase name="test_bank_unavailable_keeps_cart_and_stock_and_user_cannot_enable_configuration" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" line="49" class="Tests\Feature\OrderPaymentsTest" classname="Tests.Feature.OrderPaymentsTest" assertions="1" time="0.117292">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\OrderPaymentsTest::test_bank_unavailable_keeps_cart_and_stock_and_user_cannot_enable_configuration&#13;
+Expected response status code [404] but received 419.
+Failed asserting that 419 is identical to 404.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:151
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php:53</failure>
+        </testcase>
+        <testcase name="test_transfer_report_and_admin_verification_preserve_order_stages_and_are_idempotent" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" line="61" class="Tests\Feature\OrderPaymentsTest" classname="Tests.Feature.OrderPaymentsTest" assertions="1" time="0.204942">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\OrderPaymentsTest::test_transfer_report_and_admin_verification_preserve_order_stages_and_are_idempotent&#13;
+Expected response status code [404] but received 419.
+Failed asserting that 419 is identical to 404.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:151
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php:70</failure>
+        </testcase>
+        <testcase name="test_expiration_and_cancel_release_stock_once_and_late_receipts_require_manual_support" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" line="104" class="Tests\Feature\OrderPaymentsTest" classname="Tests.Feature.OrderPaymentsTest" assertions="8" time="0.241935">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\OrderPaymentsTest::test_expiration_and_cancel_release_stock_once_and_late_receipts_require_manual_support&#13;
+Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:221
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php:117</failure>
+        </testcase>
+        <testcase name="test_cod_completion_and_cash_verification_are_separate_for_loyalty" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php" line="125" class="Tests\Feature\OrderPaymentsTest" classname="Tests.Feature.OrderPaymentsTest" assertions="3" time="0.149822">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\OrderPaymentsTest::test_cod_completion_and_cash_verification_are_separate_for_loyalty&#13;
+Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:221
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\OrderPaymentsTest.php:134</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\ProductCatalogFilterTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php" tests="6" assertions="114" errors="0" failures="0" skipped="0" time="2.939945">
+        <testcase name="test_filter_options_and_combinations_use_sellable_product_variants" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php" line="18" class="Tests\Feature\ProductCatalogFilterTest" classname="Tests.Feature.ProductCatalogFilterTest" assertions="29" time="0.624734"/>
+        <testcase name="test_search_price_sale_and_sort_keep_working_together" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php" line="47" class="Tests\Feature\ProductCatalogFilterTest" classname="Tests.Feature.ProductCatalogFilterTest" assertions="18" time="0.542800"/>
+        <testcase name="test_pagination_preserves_active_filters" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php" line="66" class="Tests\Feature\ProductCatalogFilterTest" classname="Tests.Feature.ProductCatalogFilterTest" assertions="6" time="0.318853"/>
+        <testcase name="test_catalog_landing_paths_isolate_effective_filters_from_warmed_lists" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php" line="92" class="Tests\Feature\ProductCatalogFilterTest" classname="Tests.Feature.ProductCatalogFilterTest" assertions="20" time="0.774119"/>
+        <testcase name="test_guest_and_customer_see_the_same_public_products_and_images" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php" line="117" class="Tests\Feature\ProductCatalogFilterTest" classname="Tests.Feature.ProductCatalogFilterTest" assertions="25" time="0.464369"/>
+        <testcase name="test_api_uses_variants_and_image_hierarchy_is_safe" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\ProductCatalogFilterTest.php" line="139" class="Tests\Feature\ProductCatalogFilterTest" classname="Tests.Feature.ProductCatalogFilterTest" assertions="16" time="0.215069"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeCatalogTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeCatalogTest.php" tests="1" assertions="8" errors="0" failures="0" skipped="0" time="0.339306">
+        <testcase name="test_color_alias_filters_same_sku_and_keeps_conflicting_color_code" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeCatalogTest.php" line="15" class="Tests\Feature\UpgradeCatalogTest" classname="Tests.Feature.UpgradeCatalogTest" assertions="8" time="0.339306"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeGovernanceTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php" tests="4" assertions="12" errors="0" failures="3" skipped="0" time="0.639997">
+        <testcase name="test_tracking_deduplicates_refresh_excludes_bots_and_does_not_retain_query" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php" line="19" class="Tests\Feature\UpgradeGovernanceTest" classname="Tests.Feature.UpgradeGovernanceTest" assertions="8" time="0.331473"/>
+        <testcase name="test_opt_out_and_retention_remove_expired_sample_traffic" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php" line="33" class="Tests\Feature\UpgradeGovernanceTest" classname="Tests.Feature.UpgradeGovernanceTest" assertions="1" time="0.091441">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeGovernanceTest::test_opt_out_and_retention_remove_expired_sample_traffic&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php:36</failure>
+        </testcase>
+        <testcase name="test_admin_audits_price_stock_promotion_and_tier_changes" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php" line="47" class="Tests\Feature\UpgradeGovernanceTest" classname="Tests.Feature.UpgradeGovernanceTest" assertions="1" time="0.104952">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeGovernanceTest::test_admin_audits_price_stock_promotion_and_tier_changes&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php:60</failure>
+        </testcase>
+        <testcase name="test_audit_is_restricted_and_participates_in_the_write_transaction" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php" line="74" class="Tests\Feature\UpgradeGovernanceTest" classname="Tests.Feature.UpgradeGovernanceTest" assertions="2" time="0.112131">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeGovernanceTest::test_audit_is_restricted_and_participates_in_the_write_transaction&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php:79</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeInteractionTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" tests="9" assertions="16" errors="0" failures="9" skipped="0" time="0.990255">
+        <testcase name="test_guest_wishlist_merges_without_duplicates_and_stays_private_after_logout" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="17" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="1" time="0.107126">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeInteractionTest::test_guest_wishlist_merges_without_duplicates_and_stays_private_after_logout&#13;
+Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php:24</failure>
+        </testcase>
+        <testcase name="test_guest_chat_is_claimed_and_only_owner_and_admin_can_read" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="33" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="1" time="0.091338">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeInteractionTest::test_guest_chat_is_claimed_and_only_owner_and_admin_can_read&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php:36</failure>
+        </testcase>
+        <testcase name="test_admin_account_protected_and_customer_lock_revokes_token_and_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="55" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="2" time="0.107064">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeInteractionTest::test_admin_account_protected_and_customer_lock_revokes_token_and_login&#13;
+Expected response status code [403] but received 419.
+Failed asserting that 419 is identical to 403.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:141
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php:61</failure>
+        </testcase>
+        <testcase name="test_guest_can_remove_favorite_and_keeps_state_on_reload" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="69" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="1" time="0.073269">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeInteractionTest::test_guest_can_remove_favorite_and_keeps_state_on_reload&#13;
+Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php:76</failure>
+        </testcase>
+        <testcase name="test_admin_can_filter_unread_and_open_conversations" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="83" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="1" time="0.087918">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeInteractionTest::test_admin_can_filter_unread_and_open_conversations&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php:88</failure>
+        </testcase>
+        <testcase name="test_chat_enforces_message_rate_limit" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="100" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="1" time="0.125032">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeInteractionTest::test_chat_enforces_message_rate_limit&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php:103</failure>
+        </testcase>
+        <testcase name="test_admin_can_filter_and_unlock_customer_account" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="109" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="7" time="0.187545">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeInteractionTest::test_admin_can_filter_and_unlock_customer_account&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php:117</failure>
+        </testcase>
+        <testcase name="test_chat_redacts_known_credential_shapes" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="122" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="1" time="0.084671">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeInteractionTest::test_chat_redacts_known_credential_shapes&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php:125</failure>
+        </testcase>
+        <testcase name="test_ai_faq_marks_source_and_offers_handoff_for_unknown_policy" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="133" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="1" time="0.126291">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeInteractionTest::test_ai_faq_marks_source_and_offers_handoff_for_unknown_policy&#13;
+Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php:137</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeLegacyRetestTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" tests="9" assertions="103" errors="0" failures="3" skipped="0" time="1.459466">
+        <testcase name="test_legacy_logout_resets_private_route_access" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" line="24" class="Tests\Feature\UpgradeLegacyRetestTest" classname="Tests.Feature.UpgradeLegacyRetestTest" assertions="1" time="0.098783">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeLegacyRetestTest::test_legacy_logout_resets_private_route_access&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php:27</failure>
+        </testcase>
+        <testcase name="test_legacy_password_reset_rejects_fake_and_used_tokens" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" line="33" class="Tests\Feature\UpgradeLegacyRetestTest" classname="Tests.Feature.UpgradeLegacyRetestTest" assertions="1" time="0.106319">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeLegacyRetestTest::test_legacy_password_reset_rejects_fake_and_used_tokens&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php:38</failure>
+        </testcase>
+        <testcase name="test_legacy_stale_cart_rolls_back_all_lines_and_keeps_cart_contents" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" line="51" class="Tests\Feature\UpgradeLegacyRetestTest" classname="Tests.Feature.UpgradeLegacyRetestTest" assertions="7" time="0.135928"/>
+        <testcase name="test_legacy_api_token_and_profile_contract" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" line="68" class="Tests\Feature\UpgradeLegacyRetestTest" classname="Tests.Feature.UpgradeLegacyRetestTest" assertions="26" time="0.159236"/>
+        <testcase name="test_legacy_catalog_api_taxonomy_and_inactive_identifiers" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" line="99" class="Tests\Feature\UpgradeLegacyRetestTest" classname="Tests.Feature.UpgradeLegacyRetestTest" assertions="21" time="0.130034"/>
+        <testcase name="test_legacy_wishlist_order_ownership_and_checkout_contract" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" line="118" class="Tests\Feature\UpgradeLegacyRetestTest" classname="Tests.Feature.UpgradeLegacyRetestTest" assertions="33" time="0.279161"/>
+        <testcase name="test_legacy_admin_cancellation_releases_exact_quantity_once" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" line="148" class="Tests\Feature\UpgradeLegacyRetestTest" classname="Tests.Feature.UpgradeLegacyRetestTest" assertions="2" time="0.147331">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeLegacyRetestTest::test_legacy_admin_cancellation_releases_exact_quantity_once&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php:158</failure>
+        </testcase>
+        <testcase name="test_legacy_dashboard_links_to_five_most_recent_orders" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" line="164" class="Tests\Feature\UpgradeLegacyRetestTest" classname="Tests.Feature.UpgradeLegacyRetestTest" assertions="10" time="0.277472"/>
+        <testcase name="test_legacy_artisan_inspire_prints_a_quote" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeLegacyRetestTest.php" line="184" class="Tests\Feature\UpgradeLegacyRetestTest" classname="Tests.Feature.UpgradeLegacyRetestTest" assertions="2" time="0.125201"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeOrderFlowTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" tests="6" assertions="12" errors="0" failures="5" skipped="0" time="0.900627">
+        <testcase name="test_completion_requires_shop_and_owner_and_is_idempotent" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="20" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="1" time="0.164552">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeOrderFlowTest::test_completion_requires_shop_and_owner_and_is_idempotent&#13;
+Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:221
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php:29</failure>
+        </testcase>
+        <testcase name="test_early_customer_confirmation_waits_for_shop" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="47" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="1" time="0.140866">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeOrderFlowTest::test_early_customer_confirmation_waits_for_shop&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php:53</failure>
+        </testcase>
+        <testcase name="test_cancel_validates_restocks_once_and_reorder_preserves_cart" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="62" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="2" time="0.138951">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeOrderFlowTest::test_cancel_validates_restocks_once_and_reorder_preserves_cart&#13;
+Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:221
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php:68</failure>
+        </testcase>
+        <testcase name="test_legacy_completed_stays_visible_but_is_excluded_from_two_side_totals" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="82" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="6" time="0.188677"/>
+        <testcase name="test_cancel_rejects_orders_in_delivery_or_finished" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="92" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="1" time="0.118853">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeOrderFlowTest::test_cancel_rejects_orders_in_delivery_or_finished&#13;
+Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:221
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php:98</failure>
+        </testcase>
+        <testcase name="test_reorder_reports_sold_out_and_removed_variants_without_losing_available_items" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="104" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="1" time="0.148729">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeOrderFlowTest::test_reorder_reports_sold_out_and_removed_variants_without_losing_available_items&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php:108</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradePricingTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" tests="7" assertions="36" errors="0" failures="1" skipped="0" time="7.741847">
+        <testcase name="test_coupon_is_capped_snapshotted_idempotent_and_cannot_exceed_limit" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="23" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="10" time="0.175522"/>
+        <testcase name="test_loyalty_accrues_once_after_both_sides_and_applies_next_order" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="50" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="6" time="4.550873"/>
+        <testcase name="test_coupon_enforces_scope_minimum_and_customer_limit" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="75" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="5" time="0.203165"/>
+        <testcase name="test_coupon_rejects_missing_expired_and_future_promotions" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="102" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="5" time="0.112290"/>
+        <testcase name="test_auto_discount_competes_with_loyalty_and_entered_code_takes_priority" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="119" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="6" time="0.170180"/>
+        <testcase name="test_cancelled_and_historical_orders_do_not_accrue_loyalty" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="138" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="3" time="0.200837"/>
+        <testcase name="test_admin_activates_a_tier_by_schedule_and_spend_threshold" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="153" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="1" time="2.328979">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradePricingTest::test_admin_activates_a_tier_by_schedule_and_spend_threshold&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php:168</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\UxEnhancementsTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UxEnhancementsTest.php" tests="4" assertions="15" errors="0" failures="2" skipped="0" time="0.518902">
+        <testcase name="test_user_can_update_structured_profile_address" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UxEnhancementsTest.php" line="18" class="Tests\Feature\UxEnhancementsTest" classname="Tests.Feature.UxEnhancementsTest" assertions="5" time="0.120251">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UxEnhancementsTest::test_user_can_update_structured_profile_address&#13;
+Session is missing expected key [success].
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1584
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UxEnhancementsTest.php:37</failure>
+        </testcase>
+        <testcase name="test_profile_rejects_ward_outside_selected_province" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UxEnhancementsTest.php" line="47" class="Tests\Feature\UxEnhancementsTest" classname="Tests.Feature.UxEnhancementsTest" assertions="1" time="0.088965">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UxEnhancementsTest::test_profile_rejects_ward_outside_selected_province&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UxEnhancementsTest.php:56</failure>
+        </testcase>
+        <testcase name="test_product_detail_has_editable_stock_bound_quantity_and_variant_controls" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UxEnhancementsTest.php" line="59" class="Tests\Feature\UxEnhancementsTest" classname="Tests.Feature.UxEnhancementsTest" assertions="5" time="0.164744"/>
+        <testcase name="test_admin_order_status_requires_explicit_modal_confirmation" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UxEnhancementsTest.php" line="71" class="Tests\Feature\UxEnhancementsTest" classname="Tests.Feature.UxEnhancementsTest" assertions="4" time="0.144942"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\VisualSearchTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\VisualSearchTest.php" tests="4" assertions="4" errors="0" failures="4" skipped="0" time="0.631250">
+        <testcase name="test_labeled_catalog_exact_and_resized_images_rank_the_correct_product" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\VisualSearchTest.php" line="19" class="Tests\Feature\VisualSearchTest" classname="Tests.Feature.VisualSearchTest" assertions="1" time="0.206594">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\VisualSearchTest::test_labeled_catalog_exact_and_resized_images_rank_the_correct_product&#13;
+Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\VisualSearchTest.php:24</failure>
+        </testcase>
+        <testcase name="test_invalid_large_negative_and_stale_sources_are_excluded" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\VisualSearchTest.php" line="35" class="Tests\Feature\VisualSearchTest" classname="Tests.Feature.VisualSearchTest" assertions="1" time="0.167076">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\VisualSearchTest::test_invalid_large_negative_and_stale_sources_are_excluded&#13;
+Expected response status code [422] but received 419.
+Failed asserting that 419 is identical to 422.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:221
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\VisualSearchTest.php:38</failure>
+        </testcase>
+        <testcase name="test_visual_search_is_rate_limited_and_does_not_store_uploads" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\VisualSearchTest.php" line="51" class="Tests\Feature\VisualSearchTest" classname="Tests.Feature.VisualSearchTest" assertions="1" time="0.105580">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\VisualSearchTest::test_visual_search_is_rate_limited_and_does_not_store_uploads&#13;
+Expected response status code [200] but received 419.
+Failed asserting that 419 is identical to 200.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\VisualSearchTest.php:56</failure>
+        </testcase>
+        <testcase name="test_admin_upload_and_hide_update_the_visual_index" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\VisualSearchTest.php" line="62" class="Tests\Feature\VisualSearchTest" classname="Tests.Feature.VisualSearchTest" assertions="1" time="0.152001">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\VisualSearchTest::test_admin_upload_and_hide_update_the_visual_index&#13;
+Expected response status code [201, 301, 302, 303, 307, 308] but received 419.
+Failed asserting that false is true.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:201
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\VisualSearchTest.php:72</failure>
+        </testcase>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "TC_RT_002-connect",
+    "steps": "Real Reverb connection and admin private channel subscription",
+    "actual": {
+      "websocket": "connected",
+      "channel": "private-admin.orders",
+      "subscribed": true,
+      "prior_failed_jobs": 0,
+      "backlog_failures_during_setup": 0
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_MAIL_004",
+    "steps": "Stop worker; A places order through API; inspect queued jobs and Mailpit before starting worker",
+    "actual": {
+      "order_id": 130,
+      "order_code": "DH20261120ZDGYKKTI",
+      "http": 201,
+      "jobs_before": 0,
+      "jobs_after": 2,
+      "mailpit_before": 76,
+      "mailpit_after": 76
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_RT_004",
+    "steps": "Authorize broadcasting separately from the actual WebSocket; A/admin 200 and B 403 for A order",
+    "actual": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    a: 200,\n+   admin: 401,\n-   admin: 200,\n    b: 403\n  }\n",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_RT_002 TC_MAIL_001",
+    "steps": "Worker processes queued jobs; admin receives event without reload; harmless markup remains text; open exact order; email appears in Mailpit",
+    "actual": "page.waitForURL: Timeout 12000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/admin/don-hang/130\" until \"load\"\n============================================================",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_RT_003 TC_MAIL_002",
+    "steps": "A subscribes to order; B fails subscription; admin changes status; A badge updates without F5 and B receives no status payload; status email arrives",
+    "actual": "page.waitForFunction: Timeout 12000ms exceeded.",
+    "status": "Không đạt"
+  }
+]

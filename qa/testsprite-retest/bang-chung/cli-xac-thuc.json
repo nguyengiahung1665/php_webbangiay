@@ -1,0 +1,39 @@
+{
+  "version": "0.18.0",
+  "http_api_response_observed": false,
+  "commands": [
+    {
+      "name": "testsprite.cmd --version",
+      "exit": 0
+    },
+    {
+      "name": "testsprite.cmd auth status",
+      "exit": 1,
+      "error": "EPERM",
+      "phase": "open credentials"
+    },
+    {
+      "name": "testsprite.cmd project list",
+      "exit": 1,
+      "error": "EPERM",
+      "phase": "open credentials"
+    }
+  ],
+  "open_probe": {
+    "metadata": "readable",
+    "acl": "UnauthorizedAccessException",
+    "windows_open": "0x80070005",
+    "node_open": "EPERM",
+    "bytes_read": 0
+  },
+  "outside_sandbox": {
+    "requested_actions": [
+      "auth status",
+      "project list"
+    ],
+    "executed": false,
+    "rejected_by": "sandbox_approval=false"
+  },
+  "tunnel_started": false,
+  "run_id": null
+}

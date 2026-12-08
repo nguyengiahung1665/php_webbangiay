@@ -1,0 +1,20 @@
+[
+    {
+        "http_port":  8099,
+        "pid":  30968,
+        "schema":  "sneakershop_qa_after_fix",
+        "db_port":  3307
+    },
+    {
+        "http_port":  8183,
+        "pid":  33964,
+        "schema":  "sneakershop_qa_after_fix",
+        "db_port":  3307
+    },
+    {
+        "http_port":  8140,
+        "pid":  32312,
+        "schema":  "sneakershop_qa_after_fix",
+        "db_port":  3307
+    }
+]

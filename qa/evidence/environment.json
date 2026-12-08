@@ -1,0 +1,30 @@
+{
+  "php": "8.3.30",
+  "laravel": "v13.20.0",
+  "mysql": "8.4.3",
+  "mysql_database": "sneakershop_qa",
+  "mysql_data_directory": "C:\\laragon\\www\\LTMNM_WebBanGiay-main\\qa\\mysql-data\\",
+  "node": "v24.18.0",
+  "npm": "11.16.0",
+  "playwright": "1.62.1",
+  "chromium": "153.0.8010.12",
+  "vite": "8.1.5",
+  "chartjs": "4.4.8",
+  "build": {
+    "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+    "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+  },
+  "git_status": "fatal: not a git repository; branch and commit unavailable",
+  "qa_origin": "http://127.0.0.1:8091",
+  "qa_mysql_port": 3307,
+  "viewports": [
+    "1440x900",
+    "390x844",
+    "320x568"
+  ],
+  "gemini": "No QA key used; real-provider smoke blocked",
+  "mailpit": "http://127.0.0.1:8026",
+  "reverb": "ws://127.0.0.1:8092",
+  "workbook_sha256": "9c63b9469d4ddf37e3e0f0d2b25aea763aabe4a04b74b7dc1f252c0b6894790f",
+  "recorded_at": "2026-11-20T11:29:44.656Z"
+}

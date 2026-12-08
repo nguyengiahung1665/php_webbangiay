@@ -1,0 +1,102 @@
+# Danh sách tệp đã sửa
+
+Có 92 tệp mã nguồn và kiểm thử. Kiểm kê theo các tệp đã ghi trong phiên vì thư mục thiếu metadata Git.
+
+## Mã nguồn và kiểm thử
+
+- `app/Events/CustomerOrderCancelled.php`
+- `app/Events/OrderStatusUpdated.php`
+- `app/Http/Controllers/Admin/BenefitController.php`
+- `app/Http/Controllers/Admin/DashboardController.php`
+- `app/Http/Controllers/Admin/JournalController.php`
+- `app/Http/Controllers/Admin/OrderController.php`
+- `app/Http/Controllers/Admin/ProductController.php`
+- `app/Http/Controllers/Admin/SupportController.php`
+- `app/Http/Controllers/Admin/UserController.php`
+- `app/Http/Controllers/Api/AuthController.php`
+- `app/Http/Controllers/Api/OrderController.php`
+- `app/Http/Controllers/AuthController.php`
+- `app/Http/Controllers/ChatbotController.php`
+- `app/Http/Controllers/CheckoutController.php`
+- `app/Http/Controllers/HomeController.php`
+- `app/Http/Controllers/LoyaltyController.php`
+- `app/Http/Controllers/OrderController.php`
+- `app/Http/Controllers/ProductController.php`
+- `app/Http/Controllers/SupportController.php`
+- `app/Http/Controllers/WishlistController.php`
+- `app/Http/Middleware/EnsureAccountActive.php`
+- `app/Http/Middleware/TrackStoreVisit.php`
+- `app/Http/Resources/OrderResource.php`
+- `app/Models/LoyaltyTier.php`
+- `app/Models/Order.php`
+- `app/Models/OrderEvent.php`
+- `app/Models/Promotion.php`
+- `app/Models/SupportConversation.php`
+- `app/Models/SupportMessage.php`
+- `app/Models/User.php`
+- `app/Providers/AppServiceProvider.php`
+- `app/Services/ActivityJournal.php`
+- `app/Services/CartService.php`
+- `app/Services/CatalogColors.php`
+- `app/Services/CheckoutPricing.php`
+- `app/Services/LoyaltyService.php`
+- `app/Services/OrderNotifications.php`
+- `app/Services/OrderService.php`
+- `app/Services/OrderStatusService.php`
+- `app/Services/SupportFaq.php`
+- `app/Services/SupportMessagePrivacy.php`
+- `app/Services/SupportService.php`
+- `app/Services/WishlistService.php`
+- `bootstrap/app.php`
+- `config/mail.php`
+- `database/migrations/2026_11_22_000001_add_order_delivery_history.php`
+- `database/migrations/2026_11_22_000002_add_support_and_account_controls.php`
+- `database/migrations/2026_11_22_000003_add_promotions_and_loyalty.php`
+- `database/migrations/2026_11_22_000004_add_visits_and_activity_logs.php`
+- `resources/css/app.css`
+- `resources/js/admin-notifications.js`
+- `resources/js/ui.js`
+- `resources/views/admin/benefits/loyalty.blade.php`
+- `resources/views/admin/benefits/promotions.blade.php`
+- `resources/views/admin/benefits/value.blade.php`
+- `resources/views/admin/dashboard.blade.php`
+- `resources/views/admin/journal.blade.php`
+- `resources/views/admin/layouts/admin.blade.php`
+- `resources/views/admin/orders/index.blade.php`
+- `resources/views/admin/orders/show.blade.php`
+- `resources/views/admin/users/index.blade.php`
+- `resources/views/admin/users/show.blade.php`
+- `resources/views/checkout/index.blade.php`
+- `resources/views/components/chatbot.blade.php`
+- `resources/views/components/icon.blade.php`
+- `resources/views/components/product-card.blade.php`
+- `resources/views/emails/order-placed.blade.php`
+- `resources/views/home.blade.php`
+- `resources/views/layouts/app.blade.php`
+- `resources/views/orders/cancel.blade.php`
+- `resources/views/orders/index.blade.php`
+- `resources/views/orders/reorder.blade.php`
+- `resources/views/orders/show.blade.php`
+- `resources/views/products/index.blade.php`
+- `resources/views/products/show.blade.php`
+- `resources/views/profile/loyalty.blade.php`
+- `resources/views/support/admin.blade.php`
+- `resources/views/support/inbox.blade.php`
+- `resources/views/support/index.blade.php`
+- `resources/views/support/privacy.blade.php`
+- `resources/views/support/show.blade.php`
+- `resources/views/wishlist/index.blade.php`
+- `routes/api.php`
+- `routes/console.php`
+- `routes/web.php`
+- `tests/Feature/UpgradeCatalogTest.php`
+- `tests/Feature/UpgradeGovernanceTest.php`
+- `tests/Feature/UpgradeInteractionTest.php`
+- `tests/Feature/UpgradeLegacyRetestTest.php`
+- `tests/Feature/UpgradeOrderFlowTest.php`
+- `tests/Feature/UpgradePricingTest.php`
+- `tests/TestCase.php`
+
+## QA và tài liệu
+
+Các script QA, kế hoạch, báo cáo và bằng chứng nằm trong thư mục này. Vite tạo lại manifest và asset trong public/build. Workbook gốc nằm trong qa/final-acceptance-after-fix.

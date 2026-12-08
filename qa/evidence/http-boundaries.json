@@ -1,0 +1,65 @@
+[
+  {
+    "id": "TC_BOT_003",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    },
+    "fixture": "Real HTTP; guest CSRF session; Gemini QA key intentionally empty",
+    "steps": "POST message length 0",
+    "actual": {
+      "length": 0,
+      "http": 422,
+      "json": {
+        "message": "The message field is required.",
+        "errors": {
+          "message": [
+            "The message field is required."
+          ]
+        }
+      }
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_BOT_003",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    },
+    "fixture": "Real HTTP; guest CSRF session; Gemini QA key intentionally empty",
+    "steps": "POST message length 501",
+    "actual": {
+      "length": 501,
+      "http": 422,
+      "json": {
+        "message": "The message field must not be greater than 500 characters.",
+        "errors": {
+          "message": [
+            "The message field must not be greater than 500 characters."
+          ]
+        }
+      }
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_BOT_004",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    },
+    "fixture": "Real HTTP; guest CSRF session; Gemini QA key intentionally empty",
+    "steps": "POST message length 500",
+    "actual": {
+      "length": 500,
+      "http": 503,
+      "json": {
+        "success": false,
+        "reply": "Xin lỗi, Sneaker AI đang tạm thời không khả dụng. Bạn thử lại sau nhé!",
+        "products": []
+      }
+    },
+    "status": "Đạt"
+  }
+]

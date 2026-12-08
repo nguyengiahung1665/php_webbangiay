@@ -1,0 +1,13 @@
+{
+  "http": 200,
+  "assets": [
+    {
+      "file": "build/assets/app-JAFDAxyR.css",
+      "sha256": "4630196fcac1504788bb8b1c07a1de65f2702e579ee4b81fec3b8a8e903ca207"
+    },
+    {
+      "file": "build/assets/app-Bc5d27ni.js",
+      "sha256": "934c4a6fb27144bdcae105461ffd0f0094da1b5227f7fa18e45bfc9ea7337883"
+    }
+  ]
+}

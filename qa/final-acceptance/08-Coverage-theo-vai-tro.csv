@@ -1,0 +1,7 @@
+﻿Vai trò,Testcase giao,Đạt,Không đạt,Bị chặn,Chưa chạy,Số chức năng đã kiểm có kết luận,Dòng viewport giao,Viewport Đạt,Viewport Không đạt,Viewport Bị chặn,Viewport Chưa chạy
+GUEST,134,130,3,1,0,30,95,94,1,0,0
+CUSTOMER_A,164,160,4,0,0,40,80,79,1,0,0
+CUSTOMER_B,78,76,2,0,0,31,40,40,0,0,0
+ADMIN,152,146,6,0,0,46,105,104,1,0,0
+OPS_QA,21,19,1,1,0,12,5,5,0,0,0
+SYSTEM,15,15,0,0,0,6,15,15,0,0,0

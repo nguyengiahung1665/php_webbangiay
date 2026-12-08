@@ -1,0 +1,139 @@
+﻿Mã,Mã gốc,Chức năng,Tên testcase,Vai trò,Viewport,Mức độ,Điều kiện trước,Dữ liệu test,Các bước,Kết quả mong đợi,Điều kiện sau,Trạng thái,Kết quả thực tế,Bằng chứng,Mốc trước nâng cấp
+FA-160,AUDIT_TS_SMOKE,Kiểm thử TestSprite,Kiểm nhanh trang chủ bằng TestSprite,Vận hành QA,"Dự kiến 1440×900
+Nhật ký không ghi rõ viewport.",P1,Runner TestSprite đọc được cấu hình và chỉ trỏ QA 8096,Runner TestSprite đọc được cấu hình và chỉ trỏ QA 8096,"Chạy duy nhất ca hero/CTA trong test plan QA. Lấy run ID, raw report và screenshot; không tunnel cổng 8000.","Trình duyệt đến /san-pham đúng, raw report ghi đúng run ID. Nếu runner còn denied thì ghi Bị chặn lúc chạy.",Đối chiếu kết quả quan sát và dữ liệu QA theo ca.,Bị chặn,"Cấu hình TestSprite runner không đọc được (EPERM).
+Windows từ chối quyền đọc cấu hình TestSprite của dự án.","evidence/regression-retry/bot.ndjson dòng 15
+evidence/testsprite-access.txt",Bị chặn
+FA-007,TC_UI_001,Header và menu,Header desktop,Khách vãng lai,1440×900,P1,"Mở web trên trình duyệt, đã tải CSS/JS.",1440 px; hãng đang hoạt động,"1. Mở /
+2. Mở danh sách Thương hiệu
+3. Chọn hãng
+4. Bấm logo","Dropdown mở được, liên kết lọc đúng hãng, logo về trang chủ; icon và nhãn không chồng lấn.",Ở trang chủ.,Không đạt,Guest / 1440×900 · Dropdown thương hiệu của kỳ vọng cũ đã được gỡ khỏi header theo yêu cầu nâng cấp.,evidence/upgrade-flows.json,Đạt
+FA-231,FA-231,Bộ lọc kết hợp,Giao diện Ngăn bộ lọc mobile,Khách vãng lai,"1440×900, 1024×768, 768×1024, 390×844, 320×568",P1,Màn hình S-008 từ products/index.blade.php,Màn hình S-008 từ products/index.blade.php,"Mở /san-pham với trạng thái fixture tương ứng và chụp ở ba viewport. Kiểm heading, nhãn, vị trí CTA, keyboard và cuộn.","Nút mở/đóng và bộ lọc không tràn ngang, giữ giá trị đã chọn. Cuộn ngang được giới hạn trong thành phần có chủ đích.",Đối chiếu kết quả quan sát và dữ liệu QA theo ca.,Không đạt,"1440×900 · Không thấy [data-catalog-filters] input[name=min_price]
+1024×768 · Không thấy [data-catalog-filters] input[name=min_price]
+768×1024 · Không thấy [data-catalog-filters] input[name=min_price]
+390×844 · Không thấy [data-catalog-filters] input[name=min_price]
+320×568 · Không thấy [data-catalog-filters] input[name=min_price]","evidence/regression-retry/ui.ndjson dòng 10
+evidence/regression-retry/ui.ndjson dòng 74
+evidence/regression-retry/ui.ndjson dòng 138
+evidence/regression-retry/ui.ndjson dòng 202
+evidence/regression-retry/ui.ndjson dòng 266",Đạt
+FA-067,TC_WISH_003,Yêu thích,Bỏ thích,Khách hàng A,390×844,P1,Có sản phẩm đang bán.,A đã yêu thích,"1. Bấm tim của A trong danh sách hoặc chi tiết
+2. Tải lại /yeu-thich",Tim hết trạng thái chọn; A biến mất khỏi danh sách.,Mục yêu thích bị xóa.,Không đạt,"390×844 · Expected values to be strictly equal:
+
+200 !== 302
+",evidence/regression-classic/accounts-retry.json · mục 13,Đạt
+FA-068,TC_WISH_004,Yêu thích,Khách và danh sách riêng tư,"Khách vãng lai, Khách hàng A, Khách hàng B",390×844,P1,Có sản phẩm đang bán.,"A đã thích sản phẩm, B chưa thích","1. Thử bấm tim khi chưa đăng nhập
+2. Đăng nhập B
+3. Mở yêu thích",Khách được yêu cầu đăng nhập; B không thấy mục của A.,Danh sách A không đổi.,Không đạt,"390×844 · Expected values to be strictly equal:
+
+200 !== 302
+",evidence/regression-classic/accounts-retry.json · mục 13,Đạt
+FA-093,TC_DASH_002,Dashboard admin,Đối chiếu doanh thu và trạng thái,Quản trị viên,1440×900,P1,"Đăng nhập admin, có dữ liệu đơn với nhiều trạng thái.",Một completed 600.000đ hôm nay; một pending 700.000đ,"1. Tạo fixture
+2. Mở dashboard
+3. So tổng, doanh thu theo ngày và số đơn mỗi trạng thái",Chỉ completed vào doanh thu; biểu đồ 7 ngày tính theo ngày tạo đơn; tổng đơn gồm cả pending.,Không đổi dữ liệu khi xem.,Không đạt,"Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
++   'pending\t600000',
+-   'completed\t600000',
+    'pending\t700000'
+  ]",evidence/regression/finalflows.ndjson dòng 3,Đạt
+FA-108,TC_AC_002,Danh mục admin,Tạo danh mục hợp lệ,Quản trị viên,1440×900,P1,Đăng nhập admin; dùng dữ liệu QA.,QA danh mục 01,"1. Bấm tạo
+2. Điền tên; thử mô tả tiếng Việt
+3. Lưu",Có thông báo thành công; thấy mục mới trong danh sách và đối chiếu đường dẫn shop khi hoạt động.,Tạo một bản ghi.,Không đạt,"The expression evaluated to a falsy value:
+
+  assert.ok((await c.get('/san-pham').then(r=>r.text())).includes(slug))
+",evidence/regression/flows.ndjson dòng 4,Đạt
+FA-115,TC_AB_002,Thương hiệu admin,Tạo thương hiệu hợp lệ,Quản trị viên,1440×900,P1,Đăng nhập admin; dùng dữ liệu QA.,QA thương hiệu 01,"1. Bấm tạo
+2. Điền tên
+3. Lưu",Có thông báo thành công; thấy mục mới trong danh sách và đối chiếu đường dẫn shop khi hoạt động.,Tạo một bản ghi.,Không đạt,"The expression evaluated to a falsy value:
+
+  assert.ok((await c.get('/san-pham').then(r=>r.text())).includes(slug))
+",evidence/regression/flows.ndjson dòng 6,Đạt
+FA-122,TC_AO_002,Đơn hàng admin,Chi tiết đơn và hộp đổi trạng thái,Quản trị viên,"1440×900, 390×844, 320×568",P1,Admin và dữ liệu đơn QA; ghi tồn trước từng ca.,Đơn COD có biến thể,"1. Mở chi tiết đơn
+2. So người nhận và dòng hàng
+3. Quan sát tùy chọn trạng thái","Thông tin giao hàng, SKU/size/màu nếu hiển thị, tổng và trạng thái nhất quán; có 4 trạng thái hợp lệ.",Chưa đổi đơn.,Không đạt,The expression evaluated to a falsy value:,"evidence/regression-classic/dashboard-orders.json · mục 2
+evidence/regression-classic/dashboard-orders.json · mục 7
+evidence/regression-classic/dashboard-orders.json · mục 10",Đạt
+FA-263,FA-263,Đơn hàng admin,Giao diện Danh sách đơn admin,Quản trị viên,"1440×900, 1024×768, 768×1024, 390×844, 320×568",P1,Màn hình S-040 từ admin/orders/index.blade.php,Màn hình S-040 từ admin/orders/index.blade.php,"Mở /admin/don-hang với trạng thái fixture tương ứng và chụp ở ba viewport. Kiểm heading, nhãn, vị trí CTA, keyboard và cuộn.","Lọc trạng thái, badge, bảng và phân trang. Cuộn ngang được giới hạn trong thành phần có chủ đích.",Đối chiếu kết quả quan sát và dữ liệu QA theo ca.,Không đạt,"1440×900 · Expected values to be strictly equal:
+
+9 !== 5
+
+1024×768 · Expected values to be strictly equal:
+
+9 !== 5
+
+768×1024 · Expected values to be strictly equal:
+
+9 !== 5
+
+390×844 · Expected values to be strictly equal:
+
+9 !== 5
+
+320×568 · Expected values to be strictly equal:
+
+9 !== 5
+","evidence/regression-retry/ui.ndjson dòng 54
+evidence/regression-retry/ui.ndjson dòng 118
+evidence/regression-retry/ui.ndjson dòng 182
+evidence/regression-retry/ui.ndjson dòng 246
+evidence/regression-retry/ui.ndjson dòng 310",Đạt
+FA-123,TC_AO_003,Cập nhật trạng thái đơn,Chờ xử lý → xử lý → hoàn thành,Quản trị viên,—,P0,Admin và dữ liệu đơn QA; ghi tồn trước từng ca.,pending → processing → completed,"1. Lưu lần lượt trạng thái
+2. Kiểm tra danh sách, chi tiết và tồn",Badge và thông báo cập nhật; không trừ kho lần nữa.,Đơn hoàn thành.,Không đạt,"Expected values to be strictly equal:
++ actual - expected
+
++ 'pending'
+- 'processing'
+",evidence/regression/admin.ndjson dòng 10,Đạt
+FA-125,TC_AO_005,Cập nhật trạng thái đơn,Khôi phục khi đủ tồn,Quản trị viên,—,P0,Admin và dữ liệu đơn QA; ghi tồn trước từng ca.,Tồn ≥ số lượng đơn,"1. Đổi đơn đã hủy về xử lý
+2. Kiểm tra tồn",Trạng thái mới lưu; giữ lại đúng số lượng trong đơn.,"Đơn xử lý, tồn giảm tương ứng.",Không đạt,"Expected values to be strictly equal:
++ actual - expected
+
++ 'cancelled'
+- 'processing'
+",evidence/regression/admin.ndjson dòng 11,Đạt
+FA-126,TC_AO_006,Cập nhật trạng thái đơn,Không khôi phục nếu thiếu hàng,Quản trị viên,—,P0,Admin và dữ liệu đơn QA; ghi tồn trước từng ca.,Một dòng không đủ tồn,"1. Giảm tồn một SKU
+2. Thử khôi phục đơn đã hủy nhiều dòng",Hiện lỗi thiếu hàng; rollback cả các dòng còn đủ; trạng thái vẫn hủy.,Tồn và trạng thái không đổi.,Không đạt,"Tests\Feature\AcceptanceRegressionTest::test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent
+Session is missing expected key [error].
+Failed asserting that false is true.
+
+The following errors occurred during the last request:
+
+Không thể chuyển đơn hàng sang trạng thái đã chọn.
+
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1584
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:111",evidence/regression-phpunit.xml · test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent,Đạt
+FA-212,FA-212,Cập nhật trạng thái đơn,So các lựa chọn UI với POST trực tiếp từng giá trị enum hợp lệ,Quản trị viên,—,P0,"Đơn pending/completed/cancelled, không gửi job ra ngoài QA","Đơn pending/completed/cancelled, không gửi job ra ngoài QA","So các lựa chọn UI với POST trực tiếp từng giá trị enum hợp lệ. Quan sát stock, response và no-op.",Tài liệu hóa mọi nhánh đang triển khai. Ghi sai lệch nếu POST cho bước UI không cho và cần quyết định nghiệp vụ.,Đối chiếu kết quả quan sát và dữ liệu QA theo ca.,Không đạt,"Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+-   'processing',
+    'cancelled'
+  ]
+","evidence/regression/admin.ndjson dòng 8
+evidence/regression/targeted.ndjson dòng 5",Đạt
+FA-284,FA-284,Cập nhật trạng thái đơn,Hợp đồng POST /admin/don-hang/{id}/cap-nhat,Quản trị viên,—,P0,"Principal đúng quyền, trong QA. ID, pending/processing/completed/cancelled Dùng ID có tên trong fixtures.json hoặc bản ghi QA sinh cho ca. Fixture ghi riêng. Xác thực và CSRF/token đúng loại route.",Theo dữ liệu QA trong điều kiện và bước kiểm.,Gửi POST /admin/don-hang/{id}/cap-nhat và đối chiếu contract. Đối chiếu bản ghi trước/sau trên schema QA.,"302 với feedback thao tác admin; đối chiếu dữ liệu đã commit và các bất biến liên quan. UI có bước cho phép. POST admin kiểm enum, khôi phục cancelled trừ lại tồn. Hủy hoàn đúng một lần",Đối chiếu kết quả quan sát và dữ liệu QA theo ca.,Không đạt,"Expected values to be strictly equal:
++ actual - expected
+
++ 'pending'
+- 'processing'
+",evidence/regression-retry/contracts.ndjson dòng 187,Đạt
+FA-083,TC_BOT_002,Chatbot Sneaker AI,Tư vấn theo danh mục thực,Khách vãng lai,—,P1,Mở giao diện khách hàng; cần cấu hình Gemini hợp lệ cho ca luồng đúng.,Hỏi size 42 hoặc biến thể có thật trong tối đa 100 sản phẩm gửi sang Gemini,"1. Chọn một mẫu còn hàng trong danh mục
+2. Hỏi tên, size và ngân sách
+3. Đối chiếu câu trả lời với web",Tin của khách và phản hồi hiển thị; gợi ý có thể đối chiếu với hàng đang bán; không so chuỗi câu trả lời cố định.,Không tạo đơn hoặc đổi giỏ.,Bị chặn,"Profile QA chưa có khóa Gemini. Đã giữ ca gọi thật riêng khỏi fake.
+Profile QA chưa có khóa Gemini. FAQ đã được kiểm riêng.","evidence/regression-retry/bot.ndjson dòng 14
+02-Thay-doi-database.md",Bị chặn
+FA-135,TC_MAIL_002,Email và hàng đợi,Email khi quản trị cập nhật,"Quản trị viên, Hệ thống",—,P1,Dùng mail log hoặc hộp thư thử; khởi động queue:work nếu queue bất đồng bộ.,pending → processing,"1. Admin đổi trạng thái
+2. Mở email QA
+3. So với trang chi tiết",Email thể hiện đúng mã và trạng thái mới; không gửi sang tài khoản khác.,Đơn đã đổi trạng thái.,Không đạt,Mailpit chưa nhận email theo mã đơn QA trong thời gian kiểm,evidence/regression-retry/mail.ndjson dòng 6,Đạt
+FA-359,FA-359,Bảo mật và phân quyền,Mọi trang và thao tác web riêng từ chối guest,Khách vãng lai,—,P0,"Context sạch, lại một lượt request có session đã hết hạn hoặc logout","Context sạch, lại một lượt request có session đã hết hạn hoặc logout","Lặp từng endpoint trong cột Endpoint. Dùng ID fixture hợp lệ và đúng method. Với nguyên nhân auth, gửi CSRF hợp lệ nếu route web yêu cầu.","GET điều hướng login, POST có CSRF guest hợp lệ vẫn thiếu auth. Lượt token CSRF cũ nhận 419 tách riêng.",Đối chiếu kết quả quan sát và dữ liệu QA theo ca.,Không đạt,"Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   [
++     'GUEST',
++     'GET',
++     '/yeu-thich',",evidence/regression-retry/security.ndjson dòng 13,Đạt
+UP-AI-02,,Chatbot Sneaker AI,Gemini với khóa thật,Guest,HTTP,P1,,Khóa Gemini QA,Gửi câu hỏi catalog và đối chiếu phản hồi.,Nhận phản hồi từ Gemini với dữ liệu sản phẩm công khai.,,Bị chặn,Profile QA chưa có khóa Gemini. FAQ đã được kiểm riêng.,02-Thay-doi-database.md,
+UP-OPS-02,,Kiểm thử TestSprite,Runner TestSprite nâng cấp,QA,Runner,P1,,Cấu hình dự án TestSprite,"Kiểm quyền đọc cấu hình, chạy trên cổng QA khi runner hoạt động.",Runner khởi động với cấu hình trỏ đúng QA.,,Bị chặn,Windows từ chối quyền đọc cấu hình TestSprite của dự án.,evidence/testsprite-access.txt,

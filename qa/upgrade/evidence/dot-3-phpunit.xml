@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\laragon\www\LTMNM_WebBanGiay-main\qa\upgrade\evidence\phpunit.xml" tests="15" assertions="117" errors="0" failures="1" skipped="0" time="11.214407">
+    <testsuite name="Feature" tests="15" assertions="117" errors="0" failures="1" skipped="0" time="11.214407">
+      <testsuite name="Tests\Feature\Auth\LoginTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" tests="8" assertions="39" errors="0" failures="0" skipped="0" time="6.040092">
+        <testcase name="test_admin_can_login_with_correct_credentials_even_when_an_old_session_exists" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="14" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="6" time="3.379702"/>
+        <testcase name="test_wrong_password_does_not_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="34" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="5" time="0.046464"/>
+        <testcase name="test_unknown_email_does_not_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="50" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="5" time="0.056600"/>
+        <testcase name="test_regular_user_can_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="60" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="5" time="0.053571"/>
+        <testcase name="test_admin_can_access_dashboard_after_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="76" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="1" time="2.305557"/>
+        <testcase name="test_guest_cannot_access_admin_dashboard" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="92" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="2" time="0.052044"/>
+        <testcase name="test_logout_invalidates_session_and_user_can_login_again" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="97" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="11" time="0.061987"/>
+        <testcase name="test_api_login_is_not_blocked_by_an_existing_web_session" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\Auth\LoginTest.php" line="121" class="Tests\Feature\Auth\LoginTest" classname="Tests.Feature.Auth.LoginTest" assertions="4" time="0.084167"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeInteractionTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" tests="4" assertions="33" errors="0" failures="1" skipped="0" time="4.497249">
+        <testcase name="test_guest_wishlist_merges_without_duplicates_and_stays_private_after_logout" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="17" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="11" time="3.698764"/>
+        <testcase name="test_guest_chat_is_claimed_and_only_owner_and_admin_can_read" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="33" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="16" time="0.642083"/>
+        <testcase name="test_admin_account_protected_and_customer_lock_revokes_token_and_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="55" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="1" time="0.096678">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UpgradeInteractionTest::test_admin_account_protected_and_customer_lock_revokes_token_and_login&#13;
+Expected response status code [403] but received 404.
+Failed asserting that 404 is identical to 403.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:176
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:141
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php:60</failure>
+        </testcase>
+        <testcase name="test_ai_faq_marks_source_and_offers_handoff_for_unknown_policy" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="69" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="5" time="0.059724"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeOrderFlowTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" tests="3" assertions="45" errors="0" failures="0" skipped="0" time="0.677066">
+        <testcase name="test_completion_requires_shop_and_owner_and_is_idempotent" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="20" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="22" time="0.307481"/>
+        <testcase name="test_early_customer_confirmation_waits_for_shop" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="47" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="8" time="0.162103"/>
+        <testcase name="test_cancel_validates_restocks_once_and_reorder_preserves_cart" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="62" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="15" time="0.207482"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

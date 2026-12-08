@@ -1,0 +1,154 @@
+[
+  {
+    "id": "TC_HOME_002 AUDIT_SMOKE_BROWSER",
+    "viewport": "1440x900",
+    "steps": "Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ",
+    "observed": "{\"examined\":[{\"heading\":\"Sản phẩm nổi bật\",\"product\":\"QA shoe 01\",\"width\":800,\"price\":\"900,000₫\"},{\"heading\":\"Mới nhất\",\"product\":\"QA Matrix xrlwuldst 1\",\"width\":500,\"price\":\"500,000₫\"},{\"heading\":\"Sản phẩm đang sale\",\"product\":\"QA Final parent-sale\",\"width\":800,\"price\":\"800,000₫\"},{\"heading\":\"Đang được săn đón\",\"product\":\"QA Final reviewed\",\"width\":800,\"price\":\"540,000₫\"},{\"heading\":\"Bán chạy nhất\",\"product\":\"QA Final reviewed\",\"width\":800,\"price\":\"540,000₫\"}],\"detail\":\"/san-pham/qa-shoe-1\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_HOME_003",
+    "viewport": "1440x900",
+    "steps": "Bấm danh mục và hãng từ trang chủ QA; đối chiếu từng thẻ với JSON lọc",
+    "observed": "page.waitForURL: Timeout 6500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n  navigated to \"http://127.0.0.1:8099/danh-muc/qa-final-cat-running\"\n============================================================",
+    "assertion": "Không đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_HOME_004",
+    "viewport": "1440x900",
+    "steps": "Bấm CTA sale, so dữ liệu giảm ở các thẻ; bấm Xem tất cả phần Bán chạy",
+    "observed": "{\"shown\":1,\"sale\":1,\"sort\":\"best_selling\",\"sortLabel\":\"Bán chạy\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_HOME_006",
+    "viewport": "1440x900",
+    "steps": "Bấm liên kết Đăng ký phần newsletter và theo dõi href giao cho hệ điều hành",
+    "observed": "{\"scheme\":\"mailto:\",\"receiverConfigured\":true,\"subjectConfigured\":true,\"page\":\"/\",\"externalMailClientObserved\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_CAT_001",
+    "viewport": "1440x900",
+    "steps": "Kiểm ảnh/giá thẻ, năm nhóm bộ lọc; mở và đóng drawer mobile",
+    "observed": "{\"px\":500,\"price\":\"500,000₫\",\"name\":\"QA Matrix 6tgdpcx70 1\",\"groups\":[\"Danh mục\",\"Thương hiệu\",\"Kích cỡ\",\"Màu sắc\",\"Khoảng giá\"],\"width\":1440}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_CAT_002 TC_CAT_003",
+    "viewport": "1440x900",
+    "steps": "Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng",
+    "observed": "[{\"term\":\"QA shoe\",\"count\":12,\"destination\":\"/san-pham\"},{\"term\":\"qa-unfindable-zzzt3\",\"count\":0,\"destination\":\"/san-pham\"}]",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_CAT_010 AUDIT_CLEAR_FILTERS",
+    "viewport": "1440x900",
+    "steps": "Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc",
+    "observed": "{\"query\":{\"search\":\"QA shoe\",\"size\":\"42\",\"sort\":\"latest\",\"page\":\"2\"},\"pageOne\":[\"/san-pham/qa-shoe-24\",\"/san-pham/qa-shoe-23\",\"/san-pham/qa-shoe-22\",\"/san-pham/qa-shoe-21\",\"/san-pham/qa-shoe-20\",\"/san-pham/qa-shoe-19\",\"/san-pham/qa-shoe-18\",\"/san-pham/qa-shoe-17\",\"/san-pham/qa-shoe-16\",\"/san-pham/qa-shoe-15\",\"/san-pham/qa-shoe-14\",\"/san-pham/qa-shoe-13\"],\"pageTwo\":[\"/san-pham/qa-shoe-12\",\"/san-pham/qa-shoe-11\",\"/san-pham/qa-shoe-10\",\"/san-pham/qa-shoe-9\",\"/san-pham/qa-shoe-8\",\"/san-pham/qa-shoe-7\",\"/san-pham/qa-shoe-6\",\"/san-pham/qa-shoe-5\",\"/san-pham/qa-shoe-4\",\"/san-pham/qa-shoe-3\",\"/san-pham/qa-shoe-2\",\"/san-pham/qa-shoe-1\"],\"nextCleared\":true,\"image\":\"1440x900-catalog-page2.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_CAT_004",
+    "viewport": "1440x900",
+    "steps": "Bấm link danh mục rồi hãng; giữ cả hai lọc, tra JSON từng PDP hiển thị",
+    "observed": "locator.click: Timeout 6500ms exceeded.\nCall log:\n  - waiting for locator('[data-catalog-filters] a[href*=\"brand=qa-brand-1\"]').first()\n",
+    "assertion": "Không đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_PDP_005 AUDIT_HTTP_NOT_FOUND",
+    "viewport": "1440x900",
+    "steps": "Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại",
+    "observed": "ENOENT: no such file or directory, open 'C:\\Users\\ADMIN\\AppData\\Local\\Temp\\sneakershop-final-acceptance-qa\\after-fix\\execution\\replay\\evidence\\admin-crud.json'",
+    "assertion": "Không đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_HOME_002 AUDIT_SMOKE_BROWSER",
+    "viewport": "390x844",
+    "steps": "Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ",
+    "observed": "{\"examined\":[{\"heading\":\"Sản phẩm nổi bật\",\"product\":\"QA shoe 01\",\"width\":800,\"price\":\"900,000₫\"},{\"heading\":\"Mới nhất\",\"product\":\"QA Matrix omgmloygd 10\",\"width\":500,\"price\":\"500,000₫\"},{\"heading\":\"Sản phẩm đang sale\",\"product\":\"QA Final parent-sale\",\"width\":800,\"price\":\"800,000₫\"},{\"heading\":\"Đang được săn đón\",\"product\":\"QA Final reviewed\",\"width\":800,\"price\":\"540,000₫\"},{\"heading\":\"Bán chạy nhất\",\"product\":\"QA Final reviewed\",\"width\":800,\"price\":\"540,000₫\"}],\"detail\":\"/san-pham/qa-shoe-1\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_CAT_001",
+    "viewport": "390x844",
+    "steps": "Kiểm ảnh/giá thẻ, năm nhóm bộ lọc; mở và đóng drawer mobile",
+    "observed": "{\"px\":500,\"price\":\"500,000₫\",\"name\":\"QA Matrix 3t2rwv02o 2\",\"groups\":[\"Danh mục\",\"Thương hiệu\",\"Kích cỡ\",\"Màu sắc\",\"Khoảng giá\"],\"width\":390}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_CAT_002 TC_CAT_003",
+    "viewport": "390x844",
+    "steps": "Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng",
+    "observed": "[{\"term\":\"QA shoe\",\"count\":12,\"destination\":\"/san-pham\"},{\"term\":\"qa-unfindable-zzzt3\",\"count\":0,\"destination\":\"/san-pham\"}]",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_CAT_010 AUDIT_CLEAR_FILTERS",
+    "viewport": "390x844",
+    "steps": "Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc",
+    "observed": "{\"query\":{\"search\":\"QA shoe\",\"size\":\"42\",\"sort\":\"latest\",\"page\":\"2\"},\"pageOne\":[\"/san-pham/qa-shoe-24\",\"/san-pham/qa-shoe-23\",\"/san-pham/qa-shoe-22\",\"/san-pham/qa-shoe-21\",\"/san-pham/qa-shoe-20\",\"/san-pham/qa-shoe-19\",\"/san-pham/qa-shoe-18\",\"/san-pham/qa-shoe-17\",\"/san-pham/qa-shoe-16\",\"/san-pham/qa-shoe-15\",\"/san-pham/qa-shoe-14\",\"/san-pham/qa-shoe-13\"],\"pageTwo\":[\"/san-pham/qa-shoe-12\",\"/san-pham/qa-shoe-11\",\"/san-pham/qa-shoe-10\",\"/san-pham/qa-shoe-9\",\"/san-pham/qa-shoe-8\",\"/san-pham/qa-shoe-7\",\"/san-pham/qa-shoe-6\",\"/san-pham/qa-shoe-5\",\"/san-pham/qa-shoe-4\",\"/san-pham/qa-shoe-3\",\"/san-pham/qa-shoe-2\",\"/san-pham/qa-shoe-1\"],\"nextCleared\":true,\"image\":\"390x844-catalog-page2.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_PDP_005 AUDIT_HTTP_NOT_FOUND",
+    "viewport": "390x844",
+    "steps": "Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại",
+    "observed": "ENOENT: no such file or directory, open 'C:\\Users\\ADMIN\\AppData\\Local\\Temp\\sneakershop-final-acceptance-qa\\after-fix\\execution\\replay\\evidence\\admin-crud.json'",
+    "assertion": "Không đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_HOME_002 AUDIT_SMOKE_BROWSER",
+    "viewport": "320x568",
+    "steps": "Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ",
+    "observed": "{\"examined\":[{\"heading\":\"Sản phẩm nổi bật\",\"product\":\"QA shoe 01\",\"width\":800,\"price\":\"900,000₫\"},{\"heading\":\"Mới nhất\",\"product\":\"QA Matrix yvazoiiz3 1\",\"width\":500,\"price\":\"500,000₫\"},{\"heading\":\"Sản phẩm đang sale\",\"product\":\"QA Final parent-sale\",\"width\":800,\"price\":\"800,000₫\"},{\"heading\":\"Đang được săn đón\",\"product\":\"QA Final reviewed\",\"width\":800,\"price\":\"540,000₫\"},{\"heading\":\"Bán chạy nhất\",\"product\":\"QA Final reviewed\",\"width\":800,\"price\":\"540,000₫\"}],\"detail\":\"/san-pham/qa-shoe-1\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_CAT_001",
+    "viewport": "320x568",
+    "steps": "Kiểm ảnh/giá thẻ, năm nhóm bộ lọc; mở và đóng drawer mobile",
+    "observed": "{\"px\":500,\"price\":\"500,000₫\",\"name\":\"QA Matrix l4o9bekah 1\",\"groups\":[\"Danh mục\",\"Thương hiệu\",\"Kích cỡ\",\"Màu sắc\",\"Khoảng giá\"],\"width\":320}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_CAT_002 TC_CAT_003",
+    "viewport": "320x568",
+    "steps": "Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng",
+    "observed": "[{\"term\":\"QA shoe\",\"count\":12,\"destination\":\"/san-pham\"},{\"term\":\"qa-unfindable-zzzt3\",\"count\":0,\"destination\":\"/san-pham\"}]",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_CAT_010 AUDIT_CLEAR_FILTERS",
+    "viewport": "320x568",
+    "steps": "Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc",
+    "observed": "{\"query\":{\"search\":\"QA shoe\",\"size\":\"42\",\"sort\":\"latest\",\"page\":\"2\"},\"pageOne\":[\"/san-pham/qa-shoe-24\",\"/san-pham/qa-shoe-23\",\"/san-pham/qa-shoe-22\",\"/san-pham/qa-shoe-21\",\"/san-pham/qa-shoe-20\",\"/san-pham/qa-shoe-19\",\"/san-pham/qa-shoe-18\",\"/san-pham/qa-shoe-17\",\"/san-pham/qa-shoe-16\",\"/san-pham/qa-shoe-15\",\"/san-pham/qa-shoe-14\",\"/san-pham/qa-shoe-13\"],\"pageTwo\":[\"/san-pham/qa-shoe-12\",\"/san-pham/qa-shoe-11\",\"/san-pham/qa-shoe-10\",\"/san-pham/qa-shoe-9\",\"/san-pham/qa-shoe-8\",\"/san-pham/qa-shoe-7\",\"/san-pham/qa-shoe-6\",\"/san-pham/qa-shoe-5\",\"/san-pham/qa-shoe-4\",\"/san-pham/qa-shoe-3\",\"/san-pham/qa-shoe-2\",\"/san-pham/qa-shoe-1\"],\"nextCleared\":true,\"image\":\"320x568-catalog-page2.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  },
+  {
+    "id": "TC_PDP_005 AUDIT_HTTP_NOT_FOUND",
+    "viewport": "320x568",
+    "steps": "Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại",
+    "observed": "ENOENT: no such file or directory, open 'C:\\Users\\ADMIN\\AppData\\Local\\Temp\\sneakershop-final-acceptance-qa\\after-fix\\execution\\replay\\evidence\\admin-crud.json'",
+    "assertion": "Không đạt",
+    "recordedAt": "2026-11-21T04:29:00.482645+00:00"
+  }
+]

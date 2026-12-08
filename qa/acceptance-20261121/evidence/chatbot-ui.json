@@ -1,0 +1,77 @@
+[
+  {
+    "id": "TC_BOT_003",
+    "viewport": "1440x900",
+    "steps": "Mở widget bằng Enter; gửi trống và khoảng trắng; đếm network request và đọc maxlength",
+    "actual": {
+      "emptyRequestCount": 0,
+      "maxlength": 500
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_BOT_004 AUDIT_BOT_PENDING",
+    "viewport": "1440x900",
+    "steps": "Giữ phản hồi mock 503, quan sát nút chờ; trả lỗi và gửi lại để nhận 200",
+    "actual": {
+      "provider": "browser mock",
+      "pendingDisabled": true,
+      "serviceError": true,
+      "requests": 2,
+      "retryDisplayed": true,
+      "keyboardClose": true,
+      "image": "1440x900-bot-pending.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_BOT_003",
+    "viewport": "390x844",
+    "steps": "Mở widget bằng Enter; gửi trống và khoảng trắng; đếm network request và đọc maxlength",
+    "actual": {
+      "emptyRequestCount": 0,
+      "maxlength": 500
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_BOT_004 AUDIT_BOT_PENDING",
+    "viewport": "390x844",
+    "steps": "Giữ phản hồi mock 503, quan sát nút chờ; trả lỗi và gửi lại để nhận 200",
+    "actual": {
+      "provider": "browser mock",
+      "pendingDisabled": true,
+      "serviceError": true,
+      "requests": 2,
+      "retryDisplayed": true,
+      "keyboardClose": true,
+      "image": "390x844-bot-pending.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_BOT_003",
+    "viewport": "320x568",
+    "steps": "Mở widget bằng Enter; gửi trống và khoảng trắng; đếm network request và đọc maxlength",
+    "actual": {
+      "emptyRequestCount": 0,
+      "maxlength": 500
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_BOT_004 AUDIT_BOT_PENDING",
+    "viewport": "320x568",
+    "steps": "Giữ phản hồi mock 503, quan sát nút chờ; trả lỗi và gửi lại để nhận 200",
+    "actual": {
+      "provider": "browser mock",
+      "pendingDisabled": true,
+      "serviceError": true,
+      "requests": 2,
+      "retryDisplayed": true,
+      "keyboardClose": true,
+      "image": "320x568-bot-pending.png"
+    },
+    "status": "Đạt"
+  }
+]

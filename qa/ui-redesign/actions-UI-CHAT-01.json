@@ -1,0 +1,14 @@
+[
+  {
+    "id": "UI-CHAT-01",
+    "role": "Guest",
+    "width": 320,
+    "height": 568,
+    "route": "/ho-tro?mode=ai",
+    "title": "Trợ lý trên điện thoại",
+    "expected": "Hộp thoại vừa viewport, hiển thị phản hồi từ endpoint thật và phục hồi focus.",
+    "actual": "Nhận hướng dẫn chuyển sang nhân viên từ server QA và đóng được qua Escape.",
+    "status": "Đạt",
+    "screenshot": "after/UI-CHAT-01.jpg"
+  }
+]

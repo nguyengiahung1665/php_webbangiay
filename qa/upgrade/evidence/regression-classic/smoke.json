@@ -1,0 +1,98 @@
+[
+  {
+    "id": "TC_HOME_001",
+    "viewport": "1440x900",
+    "steps": "Mở trang chủ; kiểm tiêu đề hiển thị; bấm Mua sắm ngay",
+    "actual": {
+      "http": 200,
+      "title": "BƯỚC RA. BỨT PHÁ.",
+      "destination": "/san-pham",
+      "image": "1440x900-home.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "AUDIT_SMOKE_BROWSER",
+    "viewport": "1440x900",
+    "steps": "Cuộn tới ảnh sản phẩm; chờ ảnh decode; bấm mở chi tiết; mở trang đăng nhập",
+    "actual": {
+      "decoded": {
+        "width": 800,
+        "height": 800,
+        "src": "/images/product-placeholder.svg"
+      },
+      "product": "/san-pham/qa-sort-7223fd6d-alpha",
+      "login": 200,
+      "image": "1440x900-product-image.png",
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_HOME_001",
+    "viewport": "390x844",
+    "steps": "Mở trang chủ; kiểm tiêu đề hiển thị; bấm Mua sắm ngay",
+    "actual": {
+      "http": 200,
+      "title": "BƯỚC RA. BỨT PHÁ.",
+      "destination": "/san-pham",
+      "image": "390x844-home.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "AUDIT_SMOKE_BROWSER",
+    "viewport": "390x844",
+    "steps": "Cuộn tới ảnh sản phẩm; chờ ảnh decode; bấm mở chi tiết; mở trang đăng nhập",
+    "actual": {
+      "decoded": {
+        "width": 800,
+        "height": 800,
+        "src": "/images/product-placeholder.svg"
+      },
+      "product": "/san-pham/qa-sort-7223fd6d-alpha",
+      "login": 200,
+      "image": "390x844-product-image.png",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_HOME_001",
+    "viewport": "320x568",
+    "steps": "Mở trang chủ; kiểm tiêu đề hiển thị; bấm Mua sắm ngay",
+    "actual": {
+      "http": 200,
+      "title": "BƯỚC RA. BỨT PHÁ.",
+      "destination": "/san-pham",
+      "image": "320x568-home.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "AUDIT_SMOKE_BROWSER",
+    "viewport": "320x568",
+    "steps": "Cuộn tới ảnh sản phẩm; chờ ảnh decode; bấm mở chi tiết; mở trang đăng nhập",
+    "actual": {
+      "decoded": {
+        "width": 800,
+        "height": 800,
+        "src": "/images/product-placeholder.svg"
+      },
+      "product": "/san-pham/qa-sort-7223fd6d-alpha",
+      "login": 200,
+      "image": "320x568-product-image.png",
+      "viewport": [
+        320,
+        568
+      ]
+    },
+    "status": "Đạt"
+  }
+]

@@ -1,0 +1,4 @@
+﻿orders	id	PRIMARY
+product_images	id	PRIMARY
+products	id	PRIMARY
+users	id	PRIMARY

@@ -1,0 +1,39 @@
+{
+    "filesMoved":  [
+                       {
+                           "mainDbReferences":  0,
+                           "qaDbReferences":  1,
+                           "kind":  "public fixture product"
+                       },
+                       {
+                           "mainDbReferences":  0,
+                           "qaDbReferences":  1,
+                           "kind":  "public fixture product"
+                       },
+                       {
+                           "mainDbReferences":  0,
+                           "qaDbReferences":  1,
+                           "kind":  "public fixture product"
+                       },
+                       {
+                           "mainDbReferences":  0,
+                           "qaDbReferences":  1,
+                           "kind":  "public fixture product"
+                       },
+                       {
+                           "mainDbReferences":  0,
+                           "qaDbReferences":  1,
+                           "kind":  "public fixture product"
+                       },
+                       {
+                           "mainDbReferences":  0,
+                           "qaDbReferences":  1,
+                           "kind":  "public fixture product"
+                       },
+                       {
+                           "kind":  "private signed QA upload"
+                       }
+                   ],
+    "tool":  "exact file path verification",
+    "sourceCodeChanged":  false
+}

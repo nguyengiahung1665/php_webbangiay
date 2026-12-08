@@ -1,0 +1,39 @@
+[
+  {
+    "id": "TC_CHK_006",
+    "steps": "Đọc MySQL cho đơn thành công 126 sau browser COD; đối chiếu địa chỉ, giỏ, SKU/trạng thái",
+    "actual": {
+      "sameRecipientAsFixture": true,
+      "addressSaved": true,
+      "cartRows": 0,
+      "stock": 3,
+      "quantity": 2,
+      "payment": "cod",
+      "status": "pending",
+      "code": "DH20261121VQYG0RQZ"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "AUDIT_REVIEW_CACHE_POST_CLEAR",
+    "steps": "GET PDP, xóa duy nhất cache key PDP của fixture, GET lại",
+    "actual": {
+      "slug": "qa-review-web-5bcdca95",
+      "beforeShows": false,
+      "afterShows": true,
+      "cacheRemoved": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "AUDIT_REVIEW_CACHE_POST_CLEAR",
+    "steps": "GET PDP, xóa duy nhất cache key PDP của fixture, GET lại",
+    "actual": {
+      "slug": "qa-review-api-5bcdca95",
+      "beforeShows": false,
+      "afterShows": true,
+      "cacheRemoved": true
+    },
+    "status": "Đạt"
+  }
+]

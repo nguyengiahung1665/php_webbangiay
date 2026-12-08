@@ -1,0 +1,139 @@
+[
+  {
+    "id": "TC_AU_001",
+    "steps": "Đọc ID và vai trò ở trang 1 và 2, đối chiếu giá trị và cột với MySQL.",
+    "viewport": "1440x900",
+    "actual": {
+      "columns": [
+        "ID",
+        "TÊN",
+        "EMAIL",
+        "SĐT",
+        "ĐỊA CHỈ",
+        "ADMIN",
+        "NGÀY TẠO"
+      ],
+      "pageOne": 15,
+      "pageTwo": 15,
+      "rolesMatched": 30,
+      "defect": false
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AU_002",
+    "steps": "Bấm link trang 2 trên UI rồi đối chiếu kích thước, ID trùng và thứ tự ngày tạo của hai trang.",
+    "viewport": "1440x900",
+    "actual": {
+      "pageOne": 15,
+      "pageTwo": 15,
+      "overlap": [],
+      "descending": true,
+      "latestFirst": true,
+      "sameTimestamp": false,
+      "defect": false
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_HISTORY_ADMIN",
+    "steps": "Mở đúng đơn chứa sản phẩm đã xóa mềm và so người nhận, snapshot và lựa chọn trạng thái với MySQL.",
+    "viewport": "1440x900",
+    "actual": {
+      "orderId": 36,
+      "recipientMatched": true,
+      "originalSku": "UI-SKU-1440-1795222802826",
+      "size": "42",
+      "color": "Black",
+      "total": 529999,
+      "current": "pending",
+      "statuses": [
+        "cancelled",
+        "completed",
+        "pending",
+        "processing"
+      ],
+      "choices": [
+        "processing",
+        "cancelled"
+      ],
+      "deletedProduct": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AC_002",
+    "steps": "Tạo danh mục bằng form, tìm mục vừa tạo và mở đường dẫn storefront hoạt động.",
+    "viewport": "1440x900",
+    "actual": {
+      "created": true,
+      "rowCount": 1,
+      "publicHttp": 200,
+      "path": "/danh-muc/qa-category-5223664999"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AB_002",
+    "steps": "Tạo thương hiệu bằng form, tìm mục vừa tạo và mở đường dẫn storefront hoạt động.",
+    "viewport": "1440x900",
+    "actual": {
+      "created": true,
+      "rowCount": 1,
+      "publicHttp": 200,
+      "path": "/thuong-hieu/qa-brand-5223664999"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AC_003",
+    "steps": "Kiểm mục hoạt động có sản phẩm trong bộ lọc, sửa tên, đối chiếu sau tải lại, ẩn rồi kiểm shop.",
+    "viewport": "1440x900",
+    "actual": {
+      "visibleBefore": true,
+      "updatedLabel": true,
+      "visibleAfterHide": false
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AB_003",
+    "steps": "Kiểm mục hoạt động có sản phẩm trong bộ lọc, sửa tên, đối chiếu sau tải lại, ẩn rồi kiểm shop.",
+    "viewport": "1440x900",
+    "actual": {
+      "visibleBefore": true,
+      "updatedLabel": true,
+      "visibleAfterHide": false
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_CHK_004",
+    "steps": "Bỏ trống lần lượt tên, điện thoại, địa chỉ và thử email lỗi. Đọc validation và số đơn trước sau.",
+    "viewport": "390x844",
+    "actual": {
+      "hits": [
+        {
+          "field": "full_name",
+          "http": 422
+        },
+        {
+          "field": "phone",
+          "http": 422
+        },
+        {
+          "field": "address_detail",
+          "http": 422
+        },
+        {
+          "field": "email",
+          "http": 422
+        }
+      ],
+      "keptValidFields": true,
+      "ordersBefore": 0,
+      "ordersAfter": 0
+    },
+    "status": "Đạt"
+  }
+]

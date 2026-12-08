@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+const exec=promisify(execFile),env={...process.env};for(const m of (await fs.readFile('qa/env.ps1','utf8')).matchAll(/\$env:(\w+)='([^']*)'/g))env[m[1]]=m[2];
+const php='C:/laragon/bin/php/php-8.3.30-Win32-vs16-x64/php.exe';
+const metrics=async()=>JSON.parse((await exec(php,['qa/metrics.php'],{env,windowsHide:true})).stdout);
+const before=await metrics();
+const retry=await exec(php,['artisan','queue:retry','all'],{env,windowsHide:true,timeout:30000});
+const worker=await exec(php,['artisan','queue:work','--stop-when-empty','--tries=1','--timeout=30'],{env,windowsHide:true,timeout:60000});
+await fs.writeFile('qa/evidence/queue-recovery.log',retry.stdout+retry.stderr+worker.stdout+worker.stderr);
+const after=await metrics();await fs.writeFile('qa/evidence/queue-recovery.json',JSON.stringify({before,after,failed_jobs_backup:'qa/private/failed-before-recovery.sql',worker_executed:true},null,2));
+console.log(JSON.stringify({before,after}));if(after.jobs||after.failed_jobs)process.exitCode=1;

@@ -1,0 +1,142 @@
+[
+    {
+        "type": "gốc",
+        "expected": "nike-air-zoom-pegasus-40",
+        "first_id": 1,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "thu nhỏ và nén JPEG",
+        "expected": "nike-air-zoom-pegasus-40",
+        "first_id": 1,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "gốc",
+        "expected": "nike-air-force-1-low",
+        "first_id": 2,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "thu nhỏ và nén JPEG",
+        "expected": "nike-air-force-1-low",
+        "first_id": 2,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "gốc",
+        "expected": "nike-metcon-9",
+        "first_id": 5,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "thu nhỏ và nén JPEG",
+        "expected": "nike-metcon-9",
+        "first_id": 5,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "gốc",
+        "expected": "adidas-ultraboost-light",
+        "first_id": 8,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "thu nhỏ và nén JPEG",
+        "expected": "adidas-ultraboost-light",
+        "first_id": 8,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "gốc",
+        "expected": "adidas-samba-og",
+        "first_id": 9,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "thu nhỏ và nén JPEG",
+        "expected": "adidas-samba-og",
+        "first_id": 9,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "gốc",
+        "expected": "adidas-gamecourt-2",
+        "first_id": 13,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "thu nhỏ và nén JPEG",
+        "expected": "adidas-gamecourt-2",
+        "first_id": 13,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "gốc",
+        "expected": "converse-chuck-70-premium",
+        "first_id": 19,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "thu nhỏ và nén JPEG",
+        "expected": "converse-chuck-70-premium",
+        "first_id": 19,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "gốc",
+        "expected": "converse-run-star-hike",
+        "first_id": 20,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "thu nhỏ và nén JPEG",
+        "expected": "converse-run-star-hike",
+        "first_id": 20,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "gốc",
+        "expected": "vans-old-skool",
+        "first_id": 23,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "thu nhỏ và nén JPEG",
+        "expected": "vans-old-skool",
+        "first_id": 23,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "âm tính một màu",
+        "expected": null,
+        "first_id": null,
+        "top1": true,
+        "in_results": true
+    },
+    {
+        "type": "âm tính một màu",
+        "expected": null,
+        "first_id": null,
+        "top1": true,
+        "in_results": true
+    }
+]

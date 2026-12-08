@@ -1,0 +1,61 @@
+.support-thread .support-messages {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow-anchor: none;
+    min-height: min(290px, 38dvh);
+    background: #f5f6fa;
+}
+.support-thread .support-messages li,
+.support-thread .support-messages li.is-shop { background: #fff; }
+.support-thread:not(.support-thread-admin) .support-messages li:not(.is-shop),
+.support-thread-admin .support-messages li.is-shop {
+    align-self: flex-end;
+    background: #fce9ee;
+    border-color: #f5cbd7;
+}
+.support-thread .support-messages time {
+    display: block;
+    color: #4b5563;
+    font-size: .75rem;
+    margin-top: .2rem;
+}
+.support-live-connection { color: #475569; font-size: .85rem; }
+.support-thread .support-composer textarea { min-height: 46px; }
+
+.support-chat-head {
+    border-bottom: 1px solid #edf0f5;
+    padding-bottom: .75rem;
+}
+.support-back { display: inline-block; color: #475569; margin-bottom: .55rem; }
+.support-chat-heading { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.support-chat-heading p { margin: 0; color: #64748b; font-size: .85rem; }
+.support-chat-heading .support-thread-title { margin: .15rem 0 0; }
+.support-chat-heading #support-status { margin: 0; white-space: nowrap; }
+.support-chat-input { display: flex; gap: .55rem; align-items: end; }
+.support-chat-input textarea { flex: 1; min-width: 0; min-height: 46px; resize: vertical; }
+.support-chat-input button { margin: 0; min-height: 46px; }
+.support-chat-actions { margin: 0 0 .75rem; }
+.support-inbox-card h1 { font-size: clamp(1.35rem, 3vw, 1.75rem); margin: 0 0 .75rem; }
+.support-conversation-list { list-style: none; padding: 0; margin: .75rem 0; }
+.support-conversation-row {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center; gap: .7rem; padding: .75rem;
+    border-bottom: 1px solid #edf0f5; color: inherit; text-decoration: none;
+}
+.support-conversation-row:hover, .support-conversation-row:focus-visible { background: #f5f6fa; }
+.support-conversation-row strong { display: block; overflow-wrap: anywhere; }
+.support-conversation-row small, .support-conversation-row time { color: #475569; font-size: .85rem; }
+.support-conversation-arrow { font-size: 1.3rem; }
+.support-conversations-empty { padding: .8rem 0; color: #475569; }
+.support-ai-stats { margin-top: 1rem; }
+.support-ai-stats summary { cursor: pointer; font-weight: 600; }
+@media (max-width: 480px) {
+    .support-chat-heading { align-items: flex-start; }
+    .support-conversation-row { gap: .45rem; }
+    .support-conversation-row time { max-width: 6.3rem; text-align: right; }
+}
+.support-thread .support-welcome { min-height: 9rem; }
+.support-start .support-policy { margin-block: .65rem; }
+.support-conversation-preview { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #475569; }
+.support-conversation-row > span:first-child { min-width: 0; }

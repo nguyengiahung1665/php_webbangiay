@@ -1,0 +1,46 @@
+[
+  {
+    "id": "TC_AC_002",
+    "steps": "Tạo qua form admin; đọc thông báo, dòng danh sách; mở landing shop và kiểm bộ lọc có phần tử mới",
+    "viewport": "1440x900",
+    "actual": {
+      "notice": "✓\nThêm danh mục thành công!\n×",
+      "adminRow": 1,
+      "apiListed": true,
+      "shaSlug": "qa-category-44a6c0ef",
+      "landingHttp": 200,
+      "selected": false,
+      "emptyCategoryOrBrandUnlistedInFilter": true,
+      "cards": 0
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AC_003",
+    "steps": "Sửa tên và tắt trạng thái; tải lại danh sách admin và kiểm phần tử biến mất khỏi danh sách/bộ lọc công khai",
+    "viewport": "1440x900",
+    "actual": {
+      "edited": true,
+      "status": "Ẩn",
+      "missingFromPublicApi": true,
+      "missingFromFilter": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AB_002",
+    "steps": "Tạo qua form admin; đọc thông báo, dòng danh sách; mở landing shop và kiểm bộ lọc có phần tử mới",
+    "viewport": "1440x900",
+    "actual": {
+      "notice": "✓\nThêm thương hiệu thành công!\n×",
+      "adminRow": 1,
+      "apiListed": true,
+      "shaSlug": "qa-brand-0a2addff",
+      "landingHttp": 200,
+      "selected": false,
+      "emptyCategoryOrBrandUnlistedInFilter": true,
+      "cards": 0
+    },
+    "status": "Đạt"
+  }
+]

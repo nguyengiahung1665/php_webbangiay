@@ -1,0 +1,154 @@
+[
+  {
+    "id": "TC_HOME_002 AUDIT_SMOKE_BROWSER",
+    "viewport": "1440x900",
+    "steps": "Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ",
+    "observed": "{\"examined\":[{\"heading\":\"Sản phẩm nổi bật\",\"product\":\"Skechers Uno Stand on Air\",\"width\":500,\"price\":\"1,950,000₫\"},{\"heading\":\"Mới nhất\",\"product\":\"Skechers Go Walk Arch Fit\",\"width\":554,\"price\":\"2,590,000₫\"},{\"heading\":\"Sản phẩm đang sale\",\"product\":\"Skechers Uno Stand on Air\",\"width\":500,\"price\":\"1,950,000₫\"},{\"heading\":\"Đang được săn đón\",\"product\":\"Puma Velocity Nitro 3\",\"width\":840,\"price\":\"2,610,000₫\"},{\"heading\":\"Bán chạy nhất\",\"product\":\"Puma Velocity Nitro 3\",\"width\":840,\"price\":\"2,610,000₫\"}],\"detail\":\"/san-pham/skechers-uno-stand-on-air\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_HOME_003",
+    "viewport": "1440x900",
+    "steps": "Bấm danh mục và hãng từ trang chủ QA; đối chiếu từng thẻ với JSON lọc",
+    "observed": "page.waitForURL: Timeout 6500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n  navigated to \"http://127.0.0.1:8111/danh-muc/qa-category-1\"\n============================================================",
+    "assertion": "Không đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_HOME_004",
+    "viewport": "1440x900",
+    "steps": "Bấm CTA sale, so dữ liệu giảm ở các thẻ; bấm Xem tất cả phần Bán chạy",
+    "observed": "{\"shown\":2,\"sale\":2,\"sort\":\"best_selling\",\"sortLabel\":\"Bán chạy\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_HOME_006",
+    "viewport": "1440x900",
+    "steps": "Bấm liên kết Đăng ký phần newsletter và theo dõi href giao cho hệ điều hành",
+    "observed": "{\"scheme\":\"mailto:\",\"receiverConfigured\":true,\"subjectConfigured\":true,\"page\":\"/\",\"externalMailClientObserved\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_CAT_001",
+    "viewport": "1440x900",
+    "steps": "Kiểm ảnh/giá thẻ, năm nhóm bộ lọc; mở và đóng drawer mobile",
+    "observed": "{\"px\":800,\"price\":\"600,000₫\",\"name\":\"QA Review api cc587d8a\",\"groups\":[\"Danh mục\",\"Thương hiệu\",\"Kích cỡ\",\"Màu sắc\",\"Khoảng giá\"],\"width\":1440}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_CAT_002 TC_CAT_003",
+    "viewport": "1440x900",
+    "steps": "Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng",
+    "observed": "[{\"term\":\"QA shoe\",\"count\":12,\"destination\":\"/san-pham\"},{\"term\":\"qa-unfindable-zzzt3\",\"count\":0,\"destination\":\"/san-pham\"}]",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_CAT_010 AUDIT_CLEAR_FILTERS",
+    "viewport": "1440x900",
+    "steps": "Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc",
+    "observed": "{\"query\":{\"search\":\"QA shoe\",\"size\":\"42\",\"sort\":\"latest\",\"page\":\"2\"},\"pageOne\":[\"/san-pham/qa-shoe-24\",\"/san-pham/qa-shoe-23\",\"/san-pham/qa-shoe-22\",\"/san-pham/qa-shoe-21\",\"/san-pham/qa-shoe-20\",\"/san-pham/qa-shoe-19\",\"/san-pham/qa-shoe-18\",\"/san-pham/qa-shoe-17\",\"/san-pham/qa-shoe-16\",\"/san-pham/qa-shoe-15\",\"/san-pham/qa-shoe-14\",\"/san-pham/qa-shoe-13\"],\"pageTwo\":[\"/san-pham/qa-shoe-12\",\"/san-pham/qa-shoe-11\",\"/san-pham/qa-shoe-10\",\"/san-pham/qa-shoe-9\",\"/san-pham/qa-shoe-8\",\"/san-pham/qa-shoe-7\",\"/san-pham/qa-shoe-6\",\"/san-pham/qa-shoe-5\",\"/san-pham/qa-shoe-4\",\"/san-pham/qa-shoe-3\",\"/san-pham/qa-shoe-2\",\"/san-pham/qa-shoe-1\"],\"nextCleared\":true,\"image\":\"1440x900-catalog-page2.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_CAT_004",
+    "viewport": "1440x900",
+    "steps": "Bấm link danh mục rồi hãng; giữ cả hai lọc, tra JSON từng PDP hiển thị",
+    "observed": "{\"query\":\"?category=qa-category-1&brand=qa-brand-1\",\"shown\":[\"/san-pham/qa-review-api-cc587d8a\",\"/san-pham/qa-review-web-cc587d8a\",\"/san-pham/ui-shoe-320-1795228958584-1795228973\",\"/san-pham/ui-shoe-390-1795228935808-1795228949\",\"/san-pham/qa-sort-701419f2-alpha\",\"/san-pham/ui-shoe-1440-1795228916535-1795228929\",\"/san-pham/qa-sort-701419f2-beta\",\"/san-pham/qa-sort-701419f2-zulu\",\"/san-pham/qa-review-api-76609ea9\",\"/san-pham/qa-review-web-76609ea9\",\"/san-pham/qa-price-ff67748b58\",\"/san-pham/race-6b0104512a92f\"]}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_PDP_005 AUDIT_HTTP_NOT_FOUND",
+    "viewport": "1440x900",
+    "steps": "Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại",
+    "observed": "{\"routes\":[{\"slug\":\"/san-pham/qa-does-not-exist-r711\",\"http\":404},{\"slug\":\"/qa-page-missing-r711\",\"http\":404}],\"hiddenProductHttp\":404}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_HOME_002 AUDIT_SMOKE_BROWSER",
+    "viewport": "390x844",
+    "steps": "Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ",
+    "observed": "{\"examined\":[{\"heading\":\"Sản phẩm nổi bật\",\"product\":\"Skechers Uno Stand on Air\",\"width\":500,\"price\":\"1,950,000₫\"},{\"heading\":\"Mới nhất\",\"product\":\"Skechers Go Walk Arch Fit\",\"width\":554,\"price\":\"2,590,000₫\"},{\"heading\":\"Sản phẩm đang sale\",\"product\":\"Skechers Uno Stand on Air\",\"width\":500,\"price\":\"1,950,000₫\"},{\"heading\":\"Đang được săn đón\",\"product\":\"Puma Velocity Nitro 3\",\"width\":840,\"price\":\"2,610,000₫\"},{\"heading\":\"Bán chạy nhất\",\"product\":\"Puma Velocity Nitro 3\",\"width\":840,\"price\":\"2,610,000₫\"}],\"detail\":\"/san-pham/skechers-uno-stand-on-air\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_CAT_001",
+    "viewport": "390x844",
+    "steps": "Kiểm ảnh/giá thẻ, năm nhóm bộ lọc; mở và đóng drawer mobile",
+    "observed": "{\"px\":800,\"price\":\"600,000₫\",\"name\":\"QA Review api cc587d8a\",\"groups\":[\"Danh mục\",\"Thương hiệu\",\"Kích cỡ\",\"Màu sắc\",\"Khoảng giá\"],\"width\":390}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_CAT_002 TC_CAT_003",
+    "viewport": "390x844",
+    "steps": "Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng",
+    "observed": "[{\"term\":\"QA shoe\",\"count\":12,\"destination\":\"/san-pham\"},{\"term\":\"qa-unfindable-zzzt3\",\"count\":0,\"destination\":\"/san-pham\"}]",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_CAT_010 AUDIT_CLEAR_FILTERS",
+    "viewport": "390x844",
+    "steps": "Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc",
+    "observed": "{\"query\":{\"search\":\"QA shoe\",\"size\":\"42\",\"sort\":\"latest\",\"page\":\"2\"},\"pageOne\":[\"/san-pham/qa-shoe-24\",\"/san-pham/qa-shoe-23\",\"/san-pham/qa-shoe-22\",\"/san-pham/qa-shoe-21\",\"/san-pham/qa-shoe-20\",\"/san-pham/qa-shoe-19\",\"/san-pham/qa-shoe-18\",\"/san-pham/qa-shoe-17\",\"/san-pham/qa-shoe-16\",\"/san-pham/qa-shoe-15\",\"/san-pham/qa-shoe-14\",\"/san-pham/qa-shoe-13\"],\"pageTwo\":[\"/san-pham/qa-shoe-12\",\"/san-pham/qa-shoe-11\",\"/san-pham/qa-shoe-10\",\"/san-pham/qa-shoe-9\",\"/san-pham/qa-shoe-8\",\"/san-pham/qa-shoe-7\",\"/san-pham/qa-shoe-6\",\"/san-pham/qa-shoe-5\",\"/san-pham/qa-shoe-4\",\"/san-pham/qa-shoe-3\",\"/san-pham/qa-shoe-2\",\"/san-pham/qa-shoe-1\"],\"nextCleared\":true,\"image\":\"390x844-catalog-page2.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_PDP_005 AUDIT_HTTP_NOT_FOUND",
+    "viewport": "390x844",
+    "steps": "Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại",
+    "observed": "{\"routes\":[{\"slug\":\"/san-pham/qa-does-not-exist-r711\",\"http\":404},{\"slug\":\"/qa-page-missing-r711\",\"http\":404}],\"hiddenProductHttp\":404}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_HOME_002 AUDIT_SMOKE_BROWSER",
+    "viewport": "320x568",
+    "steps": "Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ",
+    "observed": "{\"examined\":[{\"heading\":\"Sản phẩm nổi bật\",\"product\":\"Skechers Uno Stand on Air\",\"width\":500,\"price\":\"1,950,000₫\"},{\"heading\":\"Mới nhất\",\"product\":\"Skechers Go Walk Arch Fit\",\"width\":554,\"price\":\"2,590,000₫\"},{\"heading\":\"Sản phẩm đang sale\",\"product\":\"Skechers Uno Stand on Air\",\"width\":500,\"price\":\"1,950,000₫\"},{\"heading\":\"Đang được săn đón\",\"product\":\"Puma Velocity Nitro 3\",\"width\":840,\"price\":\"2,610,000₫\"},{\"heading\":\"Bán chạy nhất\",\"product\":\"Puma Velocity Nitro 3\",\"width\":840,\"price\":\"2,610,000₫\"}],\"detail\":\"/san-pham/skechers-uno-stand-on-air\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_CAT_001",
+    "viewport": "320x568",
+    "steps": "Kiểm ảnh/giá thẻ, năm nhóm bộ lọc; mở và đóng drawer mobile",
+    "observed": "{\"px\":800,\"price\":\"600,000₫\",\"name\":\"QA Review api cc587d8a\",\"groups\":[\"Danh mục\",\"Thương hiệu\",\"Kích cỡ\",\"Màu sắc\",\"Khoảng giá\"],\"width\":320}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_CAT_002 TC_CAT_003",
+    "viewport": "320x568",
+    "steps": "Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng",
+    "observed": "[{\"term\":\"QA shoe\",\"count\":12,\"destination\":\"/san-pham\"},{\"term\":\"qa-unfindable-zzzt3\",\"count\":0,\"destination\":\"/san-pham\"}]",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_CAT_010 AUDIT_CLEAR_FILTERS",
+    "viewport": "320x568",
+    "steps": "Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc",
+    "observed": "{\"query\":{\"search\":\"QA shoe\",\"size\":\"42\",\"sort\":\"latest\",\"page\":\"2\"},\"pageOne\":[\"/san-pham/qa-shoe-24\",\"/san-pham/qa-shoe-23\",\"/san-pham/qa-shoe-22\",\"/san-pham/qa-shoe-21\",\"/san-pham/qa-shoe-20\",\"/san-pham/qa-shoe-19\",\"/san-pham/qa-shoe-18\",\"/san-pham/qa-shoe-17\",\"/san-pham/qa-shoe-16\",\"/san-pham/qa-shoe-15\",\"/san-pham/qa-shoe-14\",\"/san-pham/qa-shoe-13\"],\"pageTwo\":[\"/san-pham/qa-shoe-12\",\"/san-pham/qa-shoe-11\",\"/san-pham/qa-shoe-10\",\"/san-pham/qa-shoe-9\",\"/san-pham/qa-shoe-8\",\"/san-pham/qa-shoe-7\",\"/san-pham/qa-shoe-6\",\"/san-pham/qa-shoe-5\",\"/san-pham/qa-shoe-4\",\"/san-pham/qa-shoe-3\",\"/san-pham/qa-shoe-2\",\"/san-pham/qa-shoe-1\"],\"nextCleared\":true,\"image\":\"320x568-catalog-page2.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  },
+  {
+    "id": "TC_PDP_005 AUDIT_HTTP_NOT_FOUND",
+    "viewport": "320x568",
+    "steps": "Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại",
+    "observed": "{\"routes\":[{\"slug\":\"/san-pham/qa-does-not-exist-r711\",\"http\":404},{\"slug\":\"/qa-page-missing-r711\",\"http\":404}],\"hiddenProductHttp\":404}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:02:26.274845+00:00"
+  }
+]

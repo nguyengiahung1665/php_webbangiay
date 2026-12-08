@@ -1,0 +1,26 @@
+[
+  {
+    "id": "FA-172",
+    "status": "Đạt",
+    "role": "Customer, Admin và worker QA",
+    "actual": "Hai request cùng giỏ, một đơn, trừ một ở hai SKU, một job email và một job thông báo."
+  },
+  {
+    "id": "FA-173",
+    "status": "Đạt",
+    "role": "Customer, Admin và worker QA",
+    "actual": "Hai yêu cầu admin, đơn nhiều SKU hủy một lần, kho phục hồi và có một job cập nhật."
+  },
+  {
+    "id": "FA-137",
+    "status": "Đạt",
+    "role": "Customer, Admin và worker QA",
+    "actual": "Khi worker dừng, đơn và job vẫn tồn tại. Sau khởi động worker, Mailpit nhận thư."
+  },
+  {
+    "id": "FA-216",
+    "status": "Đạt",
+    "role": "Customer, Admin và worker QA",
+    "actual": "SMTP cổng QA đóng tạo failed_jobs; retry đúng job gửi thư, giữ nguyên số đơn và tồn."
+  }
+]

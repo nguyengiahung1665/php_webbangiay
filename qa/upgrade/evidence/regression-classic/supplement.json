@@ -1,0 +1,110 @@
+[
+  {
+    "id": "TC_DASH_002",
+    "viewport": "1440x900",
+    "steps": "So bốn KPI và dataset canvas 7 ngày với truy vấn QA MySQL cùng lúc",
+    "actual": "Expected values to be strictly deep-equal:",
+    "status": "Chưa chạy"
+  },
+  {
+    "id": "TC_DASH_003",
+    "viewport": "1440x900",
+    "steps": "Đếm và đối chiếu 5 mã đơn gần đây; bấm Xem và kiểm đúng mã tiêu đề",
+    "actual": {
+      "codes": [
+        "DH2026112205OXCFGE",
+        "QASORT-7223fd6d-Beta-0",
+        "QASORT-7223fd6d-Beta-1",
+        "QASORT-7223fd6d-Alpha-0",
+        "DH20261122RRTKZNX5"
+      ],
+      "target": "/admin/don-hang/55",
+      "expected": [
+        "DH2026112205OXCFGE",
+        "QASORT-7223fd6d-Beta-0",
+        "QASORT-7223fd6d-Alpha-0",
+        "QASORT-7223fd6d-Beta-1",
+        "DH20261122RRTKZNX5"
+      ]
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_MODAL_A11Y",
+    "viewport": "1440x900",
+    "steps": "Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy",
+    "actual": {
+      "choices": [
+        "confirmed",
+        "cancelled"
+      ],
+      "visibleBeforeEscape": true,
+      "ariaHidden": null,
+      "accessibleDialogCount": 1,
+      "stillOpenAfterEscape": false,
+      "closedByClick": true,
+      "defect": false,
+      "image": "1440x900-order-modal-a11y.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_MODAL_A11Y",
+    "viewport": "390x844",
+    "steps": "Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy",
+    "actual": {
+      "choices": [
+        "confirmed",
+        "cancelled"
+      ],
+      "visibleBeforeEscape": true,
+      "ariaHidden": null,
+      "accessibleDialogCount": 1,
+      "stillOpenAfterEscape": false,
+      "closedByClick": true,
+      "defect": false,
+      "image": "390x844-order-modal-a11y.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_MODAL_A11Y",
+    "viewport": "320x568",
+    "steps": "Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy",
+    "actual": {
+      "choices": [
+        "confirmed",
+        "cancelled"
+      ],
+      "visibleBeforeEscape": true,
+      "ariaHidden": null,
+      "accessibleDialogCount": 1,
+      "stillOpenAfterEscape": false,
+      "closedByClick": true,
+      "defect": false,
+      "image": "320x568-order-modal-a11y.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_CHK_002",
+    "viewport": "390x844",
+    "steps": "Tạo cart A bằng SKU QA, mở checkout, chọn tỉnh/phường rồi đổi tỉnh và quan sát phường được làm rỗng",
+    "actual": {
+      "initialProvince": "01",
+      "changedTo": "04",
+      "wardAfter": "",
+      "oldOptions": 126,
+      "newOptions": 56,
+      "commonWardIds": 0
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AORD_001",
+    "viewport": "QA HTTP / MySQL",
+    "steps": "Đối chiếu danh sách API đơn của A đúng order QA tạo qua API và kiểm server/API còn lưu snapshot",
+    "actual": "ENOENT: no such file or directory, open 'C:\\Users\\ADMIN\\AppData\\Local\\Temp\\sneakershop-upgrade-regression-classic\\execution\\replay\\evidence\\realtime-qa-bundle.json'",
+    "status": "Chưa chạy"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "schema": "sneakershop_upgrade_regression_retry",
+    "port": 3307,
+    "pid": 33356
+  },
+  {
+    "schema": "sneakershop_upgrade_regression_retry",
+    "port": 3307,
+    "pid": 10288
+  }
+]

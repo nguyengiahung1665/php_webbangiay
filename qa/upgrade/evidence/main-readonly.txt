@@ -1,0 +1,6 @@
+Database chính được kiểm bằng SELECT trên TCP 3306.
+Số bảng nâng cấp, kiểm đủ 12 tên; trạng thái đơn và số dòng; người dùng; sản phẩm
+0
+completed	2
+3	2026-11-21 05:34:07
+62	2026-11-17 06:50:33

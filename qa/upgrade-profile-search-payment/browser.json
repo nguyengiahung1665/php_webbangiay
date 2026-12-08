@@ -1,0 +1,90 @@
+[
+  {
+    "id": "NT-HS-B01",
+    "group": "Hồ sơ",
+    "title": "Hồ sơ thường và VIP trên desktop và mobile",
+    "expected": "VIP bám cấp hiện tại và tắt animation khi reduced motion.",
+    "role": "Khách thường / VIP",
+    "tool": "Chromium / MySQL QA",
+    "actual": "VIP 15 giây, reduced-motion tắt animation. Hồ sơ thường có banner riêng. Sổ QA hiển thị 800.000₫.",
+    "evidence": "screenshots/profile-vip-390.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "NT-HS-B02",
+    "group": "Hồ sơ",
+    "title": "Preview và tải avatar thật",
+    "expected": "Ảnh hiện ở cả hồ sơ và header. Xóa về ký tự mặc định.",
+    "role": "Khách VIP",
+    "tool": "Chromium / MySQL QA",
+    "actual": "Preview tải cục bộ. Hai vị trí hiển thị JPEG do server tái mã hóa. Xóa avatar thành công.",
+    "evidence": "screenshots/profile-avatar-390.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "NT-ANH-B01",
+    "group": "Tìm bằng ảnh",
+    "title": "Tìm ảnh từ header mobile",
+    "expected": "Chọn ảnh thật, thấy preview và sản phẩm đầu đúng nhãn.",
+    "role": "Guest",
+    "tool": "Chromium / MySQL QA",
+    "actual": "Header mở trang tải ảnh. Ảnh Pegasus trong catalog đưa Pegasus lên đầu.",
+    "evidence": "screenshots/image-search-results-390.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "NT-AI-B01",
+    "group": "Trợ lý",
+    "title": "Gợi ý catalog và chuyển nhân viên",
+    "expected": "Gợi ý có link và giá SKU. Câu ngoài phạm vi chỉ trả hướng dẫn khi cần.",
+    "role": "Guest",
+    "tool": "Chromium / MySQL QA",
+    "actual": "Catalog trả giá và link nội bộ. Handoff chỉ chép câu hỏi khi người dùng bấm xác nhận.",
+    "evidence": "screenshots/assistant-results-390.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "NT-TT-B01",
+    "group": "Thanh toán",
+    "title": "Checkout chuyển khoản và thông báo đã chuyển",
+    "expected": "Đúng mã tham chiếu và ngân hàng QA. Thông báo chỉ đưa vào chờ xác minh.",
+    "role": "Khách chuyển khoản",
+    "tool": "Chromium / MySQL QA",
+    "actual": "Đơn có số tiền và tham chiếu SNK riêng. Nút khách gửi thông báo chỉ chuyển sang chờ xác minh.",
+    "evidence": "screenshots/transfer-instructions-390.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "NT-TT-B02",
+    "group": "Thanh toán",
+    "title": "Hai admin gửi xác minh song song",
+    "expected": "Hai kết nối thật, một bản ghi đối soát và một audit. Đơn đã trả tiền vẫn chờ xác nhận giao.",
+    "role": "Admin A / Admin B",
+    "tool": "Chromium / MySQL QA",
+    "actual": "Hai HTTP server nhận yêu cầu đồng thời. Trạng thái Paid hiển thị. Số audit và tồn kho tiếp tục được đối chiếu trực tiếp MySQL.",
+    "evidence": "screenshots/admin-transfer-paid-1440.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "NT-TT-B03",
+    "group": "Thanh toán",
+    "title": "Luồng COD và theo dõi Reverb",
+    "expected": "Đơn COD mới chờ thu tiền. Trạng thái đơn được phát qua Reverb cho chủ đơn.",
+    "role": "Khách COD / Admin",
+    "tool": "Chromium / MySQL QA",
+    "actual": "Tạo đơn COD chưa thu tiền. Reverb truyền bước Đã xác nhận tới chủ đơn mà không tải lại trang.",
+    "evidence": "screenshots/cod-created-390.jpg",
+    "status": "Đạt"
+  },
+  {
+    "id": "NT-TT-B04",
+    "group": "Thanh toán",
+    "title": "Email sau xác minh",
+    "expected": "Mailpit nhận thư từ giao dịch thanh toán đã commit.",
+    "role": "Mailpit QA",
+    "tool": "Chromium / MySQL QA",
+    "actual": "Mailpit ghi đúng một thư xác nhận thanh toán dù có hai yêu cầu đồng thời.",
+    "evidence": "mailpit.json",
+    "status": "Đạt"
+  }
+]

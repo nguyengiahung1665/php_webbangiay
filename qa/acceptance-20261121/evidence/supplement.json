@@ -1,0 +1,140 @@
+[
+  {
+    "id": "TC_DASH_002",
+    "viewport": "1440x900",
+    "steps": "So bốn KPI và dataset canvas 7 ngày với truy vấn QA MySQL cùng lúc",
+    "actual": {
+      "kpi": [
+        14899976,
+        38,
+        34,
+        31
+      ],
+      "expected": [
+        14899976,
+        38,
+        34,
+        31
+      ],
+      "completedByDay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14899976
+      ],
+      "ordersIncludingPending": 38,
+      "pending": 8
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_DASH_003",
+    "viewport": "1440x900",
+    "steps": "Đếm và đối chiếu 5 mã đơn gần đây; bấm Xem và kiểm đúng mã tiêu đề",
+    "actual": {
+      "codes": [
+        "DH20261121FSOJZI6Q",
+        "DH202611218JTPG8L3",
+        "DH20261121F8SAOUME",
+        "QAREV-web-5bcdca95",
+        "QAREV-api-5bcdca95"
+      ],
+      "target": "/admin/don-hang/38",
+      "expected": [
+        "DH20261121FSOJZI6Q",
+        "DH202611218JTPG8L3",
+        "DH20261121F8SAOUME",
+        "QAREV-web-5bcdca95",
+        "QAREV-api-5bcdca95"
+      ]
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_MODAL_A11Y",
+    "viewport": "1440x900",
+    "steps": "Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy",
+    "actual": {
+      "choices": [
+        "processing",
+        "cancelled"
+      ],
+      "visibleBeforeEscape": true,
+      "ariaHidden": "true",
+      "accessibleDialogCount": 0,
+      "stillOpenAfterEscape": true,
+      "closedByClick": true,
+      "defect": true,
+      "image": "1440x900-order-modal-a11y.png"
+    },
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_MODAL_A11Y",
+    "viewport": "390x844",
+    "steps": "Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy",
+    "actual": {
+      "choices": [
+        "processing",
+        "cancelled"
+      ],
+      "visibleBeforeEscape": true,
+      "ariaHidden": "true",
+      "accessibleDialogCount": 0,
+      "stillOpenAfterEscape": true,
+      "closedByClick": true,
+      "defect": true,
+      "image": "390x844-order-modal-a11y.png"
+    },
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_MODAL_A11Y",
+    "viewport": "320x568",
+    "steps": "Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy",
+    "actual": {
+      "choices": [
+        "processing",
+        "cancelled"
+      ],
+      "visibleBeforeEscape": true,
+      "ariaHidden": "true",
+      "accessibleDialogCount": 0,
+      "stillOpenAfterEscape": true,
+      "closedByClick": true,
+      "defect": true,
+      "image": "320x568-order-modal-a11y.png"
+    },
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_CHK_002",
+    "viewport": "390x844",
+    "steps": "Tạo cart A bằng SKU QA, mở checkout, chọn tỉnh/phường rồi đổi tỉnh và quan sát phường được làm rỗng",
+    "actual": {
+      "initialProvince": "01",
+      "changedTo": "04",
+      "wardAfter": "",
+      "oldOptions": 126,
+      "newOptions": 56,
+      "commonWardIds": 0
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_AORD_001",
+    "viewport": "QA HTTP / MySQL",
+    "steps": "Đối chiếu danh sách API đơn của A đúng order QA tạo qua API và kiểm server/API còn lưu snapshot",
+    "actual": {
+      "id": 38,
+      "listed": true,
+      "detailHttp": 200,
+      "sku": "QA-SKU-2-42-BLACK",
+      "cartRows": 0
+    },
+    "status": "Đạt"
+  }
+]

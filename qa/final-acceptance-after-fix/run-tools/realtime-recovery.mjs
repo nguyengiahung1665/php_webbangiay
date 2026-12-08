@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+import { chromium, base, mail, browserOptions, signIn, loginAPI, php, csrf, htmlForm, bearer, check } from './shared.mjs';
+const tool='qa/final-acceptance-after-fix/run-tools/fixture.php';
+const b=await chromium.launch(browserOptions);
+const A='CUSTOMER_A',B='CUSTOMER_B',D='ADMIN';
+const c=await b.newContext({viewport:{width:1440,height:900}});
+const buyer=await b.newContext();
+const user=await b.newContext({viewport:{width:1440,height:900}});
+try {
+await check('realtime','FA-214','Ngắt một context admin khỏi transport Reverb, tạo đơn trong khi offline, khôi phục/reload, logout và so phiên khách',async seen=>{
+   const a=php(tool,'user',A),admin=php(tool,'user',D),other=php(tool,'user',B),item=php(tool,'catalog','1').products[0];
+   let adminToken=await signIn(c.request,D,admin);
+   const aToken=await loginAPI(buyer.request,A,a);
+   await signIn(user.request,B,other);
+   const p=await c.newPage();await p.goto(base+'/admin/don-hang',{waitUntil:'domcontentloaded'});
+   await p.waitForFunction(()=>window.Echo?.connector?.pusher?.connection.state==='connected');
+   await p.evaluate(()=>window.Echo.disconnect());
+   await c.setOffline(true);
+   const added=await buyer.request.post(base+'/api/cart',{headers:bearer(aToken),data:{product_id:item.id,product_variant_id:item.variant,quantity:1}});
+   assert.equal(added.status(),201);
+   const ord=await buyer.request.post(base+'/api/orders',{headers:bearer(aToken),data:{full_name:'QA offline order',email:a.email,phone:'0900000010',address:'QA network'}});
+   assert.equal(ord.status(),201);
+   const order=(await ord.json()).data;
+   const oldRows=await p.locator('#notification-list .notification-item').count();
+   assert.equal(await p.locator('tbody').getByText(order.order_code,{exact:true}).count(),0);
+   await c.setOffline(false);
+   await p.reload({waitUntil:'domcontentloaded'});
+   await p.waitForFunction(()=>window.Echo?.connector?.pusher?.connection.state==='connected');
+   const landed = await p.goto(base+'/admin/don-hang/'+order.id,{waitUntil:'domcontentloaded'});
+   assert.equal(landed.status(),200);
+   assert.ok((await p.locator('body').innerText()).includes(order.order_code));
+   await p.waitForFunction(()=>window.Echo?.connector?.pusher?.connection.state==='connected');
+   const rowsAfterReload=await p.locator('#notification-list .notification-item').count();
+   const storage=await p.evaluate(()=>!!localStorage.getItem('admin_order_notifications_v1'));
+   adminToken=await csrf(c.request,'/admin');
+   const bye=await c.request.post(base+'/dang-xuat',htmlForm(adminToken,{}));assert.equal(bye.status(),302);
+   await signIn(c.request,B,php(tool,'user',B));
+   const direct=await c.request.get(base+'/admin',{maxRedirects:0});assert.equal(direct.status(),404);
+   const customer=await user.request.get(base+'/don-hang/'+order.id,{maxRedirects:0});
+   assert.equal(customer.status(),404);
+   const list=await user.request.get(base+'/don-hang');assert.ok(!(await list.text()).includes(order.order_code));
+   seen.socketRecovered=true;seen.order=order.order_code;seen.bellBeforeReload=oldRows;seen.bellAfterReload=rowsAfterReload;
+   seen.notificationStoragePresent=storage;seen.customerIsolation=404;
+},{actors:[D,'SYSTEM'],viewport:'1440×900',tool:'Chromium WebSocket / HTTP QA'});
+}finally{await b.close();}

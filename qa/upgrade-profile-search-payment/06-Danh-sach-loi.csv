@@ -1,0 +1,3 @@
+﻿Mã TC,Chức năng,Testcase,Bước kiểm,Dữ liệu,Mong đợi,Thực tế,Trạng thái,Công cụ,Bằng chứng
+NT-TT-REAL01,Thanh toán,Giao dịch và ứng dụng ngân hàng thật,Quét bằng ứng dụng ngân hàng và đối soát tiền thực nhận sau khi được duyệt.,Tài khoản và sao kê thật.,"Ứng dụng điền đúng số tài khoản, số tiền, nội dung và ngân hàng nhận tiền.",Đã kiểm mô phỏng và đối chiếu ma trận. Giao dịch thật nằm ngoài lượt QA.,Chưa chạy,Thực địa,09-Huong-dan-demo.md
+NT-ANH-GOC01,Tìm bằng ảnh,Tìm theo góc chụp khác,Đánh giá trên bộ ảnh chụp khác góc có nhãn.,Bộ ảnh thực địa theo góc chụp.,Đo tỷ lệ khớp trên bộ ảnh thực địa.,"Bộ QA chỉ đo ảnh catalog, chỉnh nhẹ và âm tính một màu.",Chưa chạy,Ảnh thực địa,01-Kien-truc.md

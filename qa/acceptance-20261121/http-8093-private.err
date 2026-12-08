@@ -1,0 +1,30 @@
+[Sat Nov 21 07:53:55 2026] PHP 8.3.30 Development Server (http://127.0.0.1:8093) started
+[Sat Nov 21 07:54:00 2026] 127.0.0.1:49656 Accepted
+[Sat Nov 21 07:54:00 2026] 127.0.0.1:49656 Closing
+[Sat Nov 21 07:54:00 2026] 127.0.0.1:49658 Accepted
+[Sat Nov 21 07:54:00 2026] 127.0.0.1:49658 Closing
+[Sat Nov 21 07:54:00 2026] 127.0.0.1:49660 Accepted
+[Sat Nov 21 07:54:01 2026] 127.0.0.1:49660 Closing
+[Sat Nov 21 07:54:01 2026] 127.0.0.1:49662 Accepted
+[Sat Nov 21 07:54:01 2026] 127.0.0.1:49662 Closing
+[Sat Nov 21 07:54:01 2026] 127.0.0.1:49666 Accepted
+[Sat Nov 21 07:54:01 2026] 127.0.0.1:49666 Closing
+[Sat Nov 21 07:56:33 2026] 127.0.0.1:57949 Accepted
+[Sat Nov 21 07:56:38 2026] 127.0.0.1:57949 Closing
+[Sat Nov 21 07:56:39 2026] 127.0.0.1:49230 Accepted
+[Sat Nov 21 07:56:44 2026] 127.0.0.1:49230 Closing
+[Sat Nov 21 07:56:45 2026] 127.0.0.1:60197 Accepted
+[Sat Nov 21 07:56:50 2026] 127.0.0.1:60197 Closing
+[Sat Nov 21 08:06:51 2026] 127.0.0.1:51403 Accepted
+[Sat Nov 21 08:06:51 2026] 127.0.0.1:51403 Closing
+[Sat Nov 21 08:06:51 2026] 127.0.0.1:51405 Accepted
+[Sat Nov 21 08:06:52 2026] 127.0.0.1:51405 Closing
+[Sat Nov 21 08:06:52 2026] 127.0.0.1:51407 Accepted
+[Sat Nov 21 08:06:52 2026] 127.0.0.1:51407 Closing
+[Sat Nov 21 08:06:52 2026] 127.0.0.1:51408 Accepted
+[Sat Nov 21 08:06:52 2026] 127.0.0.1:51408 Closing
+[Sat Nov 21 08:06:52 2026] 127.0.0.1:51410 Accepted
+[Sat Nov 21 08:06:53 2026] 127.0.0.1:51410 Closing
+[Sat Nov 21 08:06:53 2026] 127.0.0.1:51412 Accepted
+[Sat Nov 21 08:06:53 2026] 127.0.0.1:51412 [200]: GET /images/product-placeholder.svg
+[Sat Nov 21 08:06:53 2026] 127.0.0.1:51412 Closing

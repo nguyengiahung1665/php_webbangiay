@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+import {spawn} from 'node:child_process';
+const env={...process.env};
+for(const match of (await fs.readFile('qa/env.ps1','utf8')).matchAll(/\$env:(\w+)='([^']*)'/g))env[match[1]]=match[2];
+const output=[];
+const code=await new Promise((resolve,reject)=>{const child=spawn('cmd.exe',['/d','/s','/c','npm.cmd run build'],{env,windowsHide:true});child.stdout.on('data',b=>output.push(b));child.stderr.on('data',b=>output.push(b));child.on('error',reject);child.on('exit',resolve);});
+await fs.writeFile('qa/evidence/build.log',Buffer.concat(output));
+await fs.writeFile('qa/evidence/build-result.json',JSON.stringify({command:'npm run build',exit_code:code},null,2));
+console.log(Buffer.concat(output).toString());
+console.log(`Frontend build exit code: ${code}`);
+process.exitCode=code;

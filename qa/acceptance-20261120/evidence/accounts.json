@@ -1,0 +1,240 @@
+[
+  {
+    "id": "TC_LOGIN_001",
+    "steps": "Mở form đăng nhập; kiểm nút, các trường, che mật khẩu và hai liên kết",
+    "viewport": "1440x900",
+    "actual": {
+      "http": 200,
+      "links": 2,
+      "image": "1440x900-login.png",
+      "width": 1440
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_LOGIN_001",
+    "steps": "Mở form đăng nhập; kiểm nút, các trường, che mật khẩu và hai liên kết",
+    "viewport": "390x844",
+    "actual": {
+      "http": 200,
+      "links": 2,
+      "image": "390x844-login.png",
+      "width": 390
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_REG_001",
+    "steps": "Mở form đăng ký; kiểm toàn bộ trường, xác nhận, nút và link đăng nhập tại viewport mobile",
+    "viewport": "390x844",
+    "actual": {
+      "fields": 5,
+      "width": 390,
+      "image": "390x844-signup.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_RESET_001",
+    "steps": "Mở form quên mật khẩu và kiểm nút/chiều rộng thật trên mobile",
+    "viewport": "390x844",
+    "actual": {
+      "http": 200,
+      "width": 390,
+      "image": "390x844-forgot.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_LOGIN_001",
+    "steps": "Mở form đăng nhập; kiểm nút, các trường, che mật khẩu và hai liên kết",
+    "viewport": "320x568",
+    "actual": {
+      "http": 200,
+      "links": 2,
+      "image": "320x568-login.png",
+      "width": 320
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_REG_001",
+    "steps": "Mở form đăng ký; kiểm toàn bộ trường, xác nhận, nút và link đăng nhập tại viewport mobile",
+    "viewport": "320x568",
+    "actual": {
+      "fields": 5,
+      "width": 320,
+      "image": "320x568-signup.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_RESET_001",
+    "steps": "Mở form quên mật khẩu và kiểm nút/chiều rộng thật trên mobile",
+    "viewport": "320x568",
+    "actual": {
+      "http": 200,
+      "width": 320,
+      "image": "320x568-forgot.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_LOGIN_004 TC_LOGIN_005",
+    "steps": "Thử email và mật khẩu trống, email sai định dạng rồi email hợp lệ với mật khẩu sai; quan sát lỗi và phiên",
+    "viewport": "390x844",
+    "actual": {
+      "emptyError": true,
+      "invalidEmail": true,
+      "wrongPasswordError": true,
+      "session": "guest",
+      "clearedPassword": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_REG_002 TC_REG_003 TC_REG_004",
+    "steps": "Thử mật khẩu 5 ký tự, xác nhận lệch, email fixture đã có; đăng ký mới qua form và kiểm phiên",
+    "viewport": "390x844",
+    "actual": {
+      "observations": [
+        {
+          "length": 5,
+          "matching": true,
+          "duplicate": false,
+          "accepted": false
+        },
+        {
+          "length": 6,
+          "matching": false,
+          "duplicate": false,
+          "accepted": false
+        },
+        {
+          "length": 18,
+          "matching": true,
+          "duplicate": true,
+          "accepted": false
+        },
+        {
+          "length": 18,
+          "matching": true,
+          "duplicate": false,
+          "accepted": true
+        }
+      ],
+      "autoLogin": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_ORD_002 TC_WISH_001 TC_CART_001 TC_CHK_009",
+    "steps": "Dùng tài khoản mới, mở ba trang rỗng và bấm đường dẫn; truy cập checkout khi không có giỏ",
+    "viewport": "390x844",
+    "actual": {
+      "states": [
+        {
+          "url": "/don-hang",
+          "title": "Chưa có đơn hàng"
+        },
+        {
+          "url": "/yeu-thich",
+          "title": "Bạn chưa có sản phẩm yêu thích."
+        },
+        {
+          "url": "/gio-hang",
+          "title": "Giỏ hàng của bạn đang trống"
+        }
+      ],
+      "emptyCheckout": {
+        "http": 302,
+        "to": "/gio-hang",
+        "notice": "!\nGiỏ hàng trống!\n×"
+      }
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_PRO_001 TC_PRO_002 TC_PRO_004",
+    "steps": "Mở hồ sơ; chọn tỉnh/phường, đổi tỉnh kiểm reset phường, lưu và tải lại",
+    "viewport": "390x844",
+    "actual": {
+      "afterSwitch": "",
+      "savedProvince": "04",
+      "savedWard": "01273",
+      "nameUpdated": true,
+      "feedback": "✓\nThông tin cá nhân đã được cập nhật.\n×",
+      "image": "390x844-profile.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_PRO_005",
+    "steps": "Gửi điện thoại chữ qua form rồi cập nhật số QA +84, tải lại và xác nhận giá trị lưu",
+    "viewport": "390x844",
+    "actual": {
+      "invalidRejected": "Số điện thoại chưa đúng định dạng.",
+      "validPlus84Persisted": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_WISH_002 TC_WISH_003 TC_WISH_004",
+    "steps": "Bấm tim của thẻ, tải lại danh sách A; đối chiếu B và khách; bỏ bằng nút tim trong danh sách",
+    "viewport": "390x844",
+    "actual": {
+      "item": "/san-pham/shoe6b003b0cacb37",
+      "afterReload": 1,
+      "other": 0,
+      "guest": 302,
+      "afterRemove": 0
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_PWD_001 TC_PWD_002 TC_PWD_003 TC_LOGIN_006",
+    "steps": "Mở tab mật khẩu, gửi sai mật khẩu cũ, gửi xác nhận lệch rồi gửi hợp lệ. Đăng xuất và thử hai mật khẩu ở phiên mới",
+    "viewport": "390x844",
+    "actual": "page.waitForNavigation: Timeout 7000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================",
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_LOGIN_002",
+    "steps": "Tạo phiên Chromium mới, đăng nhập khách có mật khẩu đúng, xem trạng thái header",
+    "viewport": "390x844",
+    "actual": {
+      "url": "/",
+      "loggedIn": "1",
+      "navigation": 4
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_LOGIN_003",
+    "steps": "Mở /admin bằng phiên mới, đi qua form đăng nhập admin rồi xem sidebar",
+    "viewport": "390x844",
+    "actual": {
+      "destination": "/admin",
+      "sidebar": true
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_RESET_003",
+    "steps": "Thử địa chỉ email sai định dạng và email QA chưa tồn tại",
+    "viewport": "390x844",
+    "actual": {
+      "invalid": 422,
+      "unknown": 302,
+      "successReported": false
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_RESET_002 TC_MAIL_003",
+    "steps": "Gửi form quên mật khẩu, lấy message QA trong Mailpit, mở link đúng host, đặt lại, thử mật khẩu cũ và mới",
+    "viewport": "390x844",
+    "actual": "page.waitForNavigation: Timeout 7000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================",
+    "status": "Không đạt"
+  }
+]

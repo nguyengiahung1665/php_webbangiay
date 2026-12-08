@@ -1,0 +1,98 @@
+[
+  {
+    "id": "TC_DASH_002 TC_DASH_003",
+    "viewport": "",
+    "steps": "Đối chiếu KPI/biểu đồ 7 ngày và 5 đơn mới với truy vấn MySQL, bấm mở đơn gần đây",
+    "observed": "Expected values to be strictly deep-equal:",
+    "assertion": "Không đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_AO_002",
+    "viewport": "1440x900",
+    "steps": "Đọc chi tiết đơn pending và bấm mở form đổi trạng thái, rồi đóng không lưu",
+    "observed": "{\"total\":1300000,\"snapshot\":\"PRICE-ff67748b58\",\"choices\":[\"processing\",\"cancelled\"],\"dialogClosed\":true,\"image\":\"1440x900-order-status-modal.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_RT_001",
+    "viewport": "1440x900",
+    "steps": "Mở và đóng chuông thông báo, đo hộp hiển thị trong viewport",
+    "observed": "{\"panelWidth\":390,\"viewport\":1440,\"closed\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_AU_001 TC_AU_002",
+    "viewport": "1440x900",
+    "steps": "Kiểm cột và vai trò của bảng người dùng, bấm trang 2, so ID và đối chiếu user mới nhất với DB",
+    "observed": "{\"heads\":[\"ID\",\"TÊN\",\"EMAIL\",\"SĐT\",\"ĐỊA CHỈ\",\"ADMIN\",\"NGÀY TẠO\"],\"pageOne\":[\"36\",\"35\",\"34\",\"33\",\"32\",\"31\",\"30\",\"29\",\"28\",\"27\",\"26\",\"25\",\"24\",\"23\",\"22\"],\"pageTwo\":[\"21\",\"20\",\"19\",\"18\",\"17\",\"16\",\"15\",\"14\",\"13\",\"12\",\"11\",\"10\",\"9\",\"8\",\"7\"],\"page\":2}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_ORD_001 AUDIT_ORDER_HISTORY",
+    "viewport": "1440x900",
+    "steps": "Mở lịch sử khách và chi tiết đơn có SKU đã đổi và sản phẩm đã xóa mềm. Đối chiếu snapshot MySQL và API",
+    "observed": "{\"sql\":{\"code\":\"DH20261121JXH5SQK0\",\"status\":\"pending\",\"total\":529999,\"sku\":\"UI-SKU-1440-1795229845979\",\"size\":\"42\",\"color\":\"Black\",\"name\":\"UI Shoe 1440-1795229845979\",\"price\":499999,\"quantity\":1,\"productIsDeleted\":true},\"apiHttp\":200,\"uiItem\":\"UI Shoe 1440-1795229845979\\nSize 42 - Black · SL 1\\n499,999₫\",\"orderID\":42,\"width\":1440,\"fromList\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_ORD_003",
+    "viewport": "1440x900",
+    "steps": "Bấm trang 2 lịch sử khách A, so mã hiển thị giữa 2 trang với truy vấn sở hữu DB",
+    "observed": "{\"pageOne\":10,\"pageTwo\":10,\"owned\":38,\"overlap\":0}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_AO_002",
+    "viewport": "390x844",
+    "steps": "Đọc chi tiết đơn pending và bấm mở form đổi trạng thái, rồi đóng không lưu",
+    "observed": "{\"total\":1300000,\"snapshot\":\"PRICE-ff67748b58\",\"choices\":[\"processing\",\"cancelled\"],\"dialogClosed\":true,\"image\":\"390x844-order-status-modal.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_RT_001",
+    "viewport": "390x844",
+    "steps": "Mở và đóng chuông thông báo, đo hộp hiển thị trong viewport",
+    "observed": "{\"panelWidth\":350,\"viewport\":390,\"closed\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_ORD_001 AUDIT_ORDER_HISTORY",
+    "viewport": "390x844",
+    "steps": "Mở lịch sử khách và chi tiết đơn có SKU đã đổi và sản phẩm đã xóa mềm. Đối chiếu snapshot MySQL và API",
+    "observed": "{\"sql\":{\"code\":\"DH20261121JXH5SQK0\",\"status\":\"pending\",\"total\":529999,\"sku\":\"UI-SKU-1440-1795229845979\",\"size\":\"42\",\"color\":\"Black\",\"name\":\"UI Shoe 1440-1795229845979\",\"price\":499999,\"quantity\":1,\"productIsDeleted\":true},\"apiHttp\":200,\"uiItem\":\"UI Shoe 1440-1795229845979\\nSize 42 - Black · SL 1\\n499,999₫\",\"orderID\":42,\"width\":390,\"fromList\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_AO_002",
+    "viewport": "320x568",
+    "steps": "Đọc chi tiết đơn pending và bấm mở form đổi trạng thái, rồi đóng không lưu",
+    "observed": "{\"total\":1300000,\"snapshot\":\"PRICE-ff67748b58\",\"choices\":[\"processing\",\"cancelled\"],\"dialogClosed\":true,\"image\":\"320x568-order-status-modal.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_RT_001",
+    "viewport": "320x568",
+    "steps": "Mở và đóng chuông thông báo, đo hộp hiển thị trong viewport",
+    "observed": "{\"panelWidth\":280,\"viewport\":320,\"closed\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  },
+  {
+    "id": "TC_ORD_001 AUDIT_ORDER_HISTORY",
+    "viewport": "320x568",
+    "steps": "Mở lịch sử khách và chi tiết đơn có SKU đã đổi và sản phẩm đã xóa mềm. Đối chiếu snapshot MySQL và API",
+    "observed": "{\"sql\":{\"code\":\"DH20261121JXH5SQK0\",\"status\":\"pending\",\"total\":529999,\"sku\":\"UI-SKU-1440-1795229845979\",\"size\":\"42\",\"color\":\"Black\",\"name\":\"UI Shoe 1440-1795229845979\",\"price\":499999,\"quantity\":1,\"productIsDeleted\":true},\"apiHttp\":200,\"uiItem\":\"UI Shoe 1440-1795229845979\\nSize 42 - Black · SL 1\\n499,999₫\",\"orderID\":42,\"width\":383,\"fromList\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:00:48.732891+00:00"
+  }
+]

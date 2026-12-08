@@ -1,0 +1,2 @@
+﻿Windows direct file open, read access only; no bytes read
+Exception UnauthorizedAccessException | HResult -2147024891 | Access to the path 'C:\Users\ADMIN\.testsprite\credentials' is denied.

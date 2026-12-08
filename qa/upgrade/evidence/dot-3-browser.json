@@ -1,0 +1,92 @@
+[
+  {
+    "id": "UP-UI-01",
+    "viewport": "1440×900",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-02",
+    "viewport": "1440×900",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-03",
+    "viewport": "1440×900",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-01",
+    "viewport": "1024×768",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-02",
+    "viewport": "1024×768",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-03",
+    "viewport": "1024×768",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-01",
+    "viewport": "768×1024",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-02",
+    "viewport": "768×1024",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-03",
+    "viewport": "768×1024",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-01",
+    "viewport": "390×844",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-02",
+    "viewport": "390×844",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-03",
+    "viewport": "390×844",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-01",
+    "viewport": "320×568",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-02",
+    "viewport": "320×568",
+    "actor": "Guest",
+    "status": "Đạt"
+  },
+  {
+    "id": "UP-UI-03",
+    "viewport": "320×568",
+    "actor": "Guest",
+    "status": "Đạt"
+  }
+]

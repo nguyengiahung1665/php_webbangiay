@@ -1,0 +1,34 @@
+[
+  {
+    "id": "TC_HOME_003 AUDIT_CATALOG_PATH_CACHE",
+    "viewport": "1440x900",
+    "steps": "Bấm liên kết category trên homepage QA; so tập slug với API; mở danh sách trước rồi mở landing theo slug với cùng query",
+    "observed": "{\"homepageHttp\":200,\"landing\":\"/danh-muc/qa-category-12\",\"expected\":[\"/san-pham/qa-shoe-12\"],\"onClick\":[\"/san-pham/qa-shoe-12\"],\"unfiltered\":[\"/san-pham/qa-matrix-l4o9bekah-1\",\"/san-pham/qa-matrix-roausxnop-2\",\"/san-pham/qa-matrix-roausxnop-1\",\"/san-pham/qa-matrix-3t2rwv02o-2\",\"/san-pham/qa-matrix-3t2rwv02o-1\",\"/san-pham/qa-test-6443e9cc6e-1795235269\",\"/san-pham/qa-test-f55f32dac4-1795235266\",\"/san-pham/qa-matrix-9k4cn1uxu-1\",\"/san-pham/qa-matrix-omgmloygd-11\",\"/san-pham/qa-matrix-omgmloygd-10\",\"/san-pham/qa-matrix-omgmloygd-9\",\"/san-pham/qa-matrix-omgmloygd-8\"],\"afterWarm\":[\"/san-pham/qa-shoe-12\"],\"mismatches\":[],\"selected\":[\"QA category 12\",\"Tất cả\"],\"directQueryHttp\":200,\"explicitlyFiltered\":[\"/san-pham/qa-shoe-12\"]}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:39.284361+00:00"
+  },
+  {
+    "id": "TC_HOME_003 AUDIT_CATALOG_PATH_CACHE",
+    "viewport": "1440x900",
+    "steps": "Bấm liên kết brand trên homepage QA; so tập slug với API; mở danh sách trước rồi mở landing theo slug với cùng query",
+    "observed": "{\"homepageHttp\":200,\"landing\":\"/thuong-hieu/qa-brand-18\",\"expected\":[\"/san-pham/qa-shoe-18\"],\"onClick\":[\"/san-pham/qa-shoe-18\"],\"unfiltered\":[\"/san-pham/qa-matrix-l4o9bekah-1\",\"/san-pham/qa-matrix-roausxnop-2\",\"/san-pham/qa-matrix-roausxnop-1\",\"/san-pham/qa-matrix-3t2rwv02o-2\",\"/san-pham/qa-matrix-3t2rwv02o-1\",\"/san-pham/qa-test-6443e9cc6e-1795235269\",\"/san-pham/qa-test-f55f32dac4-1795235266\",\"/san-pham/qa-matrix-9k4cn1uxu-1\",\"/san-pham/qa-matrix-omgmloygd-11\",\"/san-pham/qa-matrix-omgmloygd-10\",\"/san-pham/qa-matrix-omgmloygd-9\",\"/san-pham/qa-matrix-omgmloygd-8\"],\"afterWarm\":[\"/san-pham/qa-shoe-18\"],\"mismatches\":[],\"selected\":[\"Tất cả\",\"QA brand 18\"],\"directQueryHttp\":200,\"explicitlyFiltered\":[\"/san-pham/qa-shoe-18\"]}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:39.284361+00:00"
+  },
+  {
+    "id": "TC_HOME_004",
+    "viewport": "1440x900",
+    "steps": "Bấm CTA Sale và Bán chạy trên 8000; đếm các thẻ có giá gạch và đọc tùy chọn sắp xếp",
+    "observed": "{\"shown\":1,\"sale\":1,\"heading\":\"SALE\",\"label\":\"Bán chạy\",\"sort\":\"best_selling\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:39.284361+00:00"
+  },
+  {
+    "id": "TC_UI_005",
+    "viewport": "1440x900",
+    "steps": "Rà link footer, mở từng đường web bằng GET, kiểm giao thức liên hệ",
+    "observed": "{\"links\":[{\"text\":\"Sản phẩm\",\"kind\":\"http\",\"path\":\"/san-pham\"},{\"text\":\"Nổi bật\",\"kind\":\"http\",\"path\":\"/san-pham\"},{\"text\":\"Khuyến mãi\",\"kind\":\"http\",\"path\":\"/san-pham\"},{\"text\":\"Tài khoản\",\"kind\":\"http\",\"path\":\"/dang-nhap\"},{\"text\":\"Theo dõi đơn hàng\",\"kind\":\"http\",\"path\":\"/dang-nhap\"},{\"text\":\"Email\",\"kind\":\"mailto\",\"path\":null},{\"text\":\"Điện thoại\",\"kind\":\"tel\",\"path\":null},{\"text\":\"Email\",\"kind\":\"mailto\",\"path\":null}],\"broken\":[]}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:29:39.284361+00:00"
+  }
+]

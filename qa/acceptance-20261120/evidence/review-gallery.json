@@ -1,0 +1,102 @@
+[
+  {
+    "id": "TC_PDP_001 TC_PDP_004",
+    "steps": "Mở PDP, bấm hai ảnh gallery, chờ ảnh decode; kiểm mô tả/sản phẩm liên quan, giảm số lượng hai lần tại biên 1",
+    "viewport": "1440x900",
+    "actual": {
+      "http": 200,
+      "gallerySources": [
+        "/storage/qa-acceptance/8df2238a/0.png",
+        "/storage/qa-acceptance/8df2238a/1.png"
+      ],
+      "thumbnailCount": 3,
+      "quantity": 1,
+      "width": 1440,
+      "image": "1440x900-pdp-gallery.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_PDP_001 TC_PDP_004",
+    "steps": "Mở PDP, bấm hai ảnh gallery, chờ ảnh decode; kiểm mô tả/sản phẩm liên quan, giảm số lượng hai lần tại biên 1",
+    "viewport": "390x844",
+    "actual": {
+      "http": 200,
+      "gallerySources": [
+        "/storage/qa-acceptance/8df2238a/0.png",
+        "/storage/qa-acceptance/8df2238a/1.png"
+      ],
+      "thumbnailCount": 3,
+      "quantity": 1,
+      "width": 390,
+      "image": "390x844-pdp-gallery.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_PDP_001 TC_PDP_004",
+    "steps": "Mở PDP, bấm hai ảnh gallery, chờ ảnh decode; kiểm mô tả/sản phẩm liên quan, giảm số lượng hai lần tại biên 1",
+    "viewport": "320x568",
+    "actual": {
+      "http": 200,
+      "gallerySources": [
+        "/storage/qa-acceptance/8df2238a/0.png",
+        "/storage/qa-acceptance/8df2238a/1.png"
+      ],
+      "thumbnailCount": 3,
+      "quantity": 1,
+      "width": 320,
+      "image": "320x568-pdp-gallery.png"
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_REV_004",
+    "steps": "POST web có CSRF hợp lệ với rating 0, 6 và comment 501; kiểm maxlength và số bản ghi",
+    "viewport": "1440x900",
+    "actual": {
+      "statuses": [
+        422,
+        422,
+        422
+      ],
+      "uiMaxLength": "500",
+      "reviewsAfter": 0
+    },
+    "status": "Đạt"
+  },
+  {
+    "id": "TC_REV_002 AUDIT_REVIEW_CACHE",
+    "steps": "Làm nóng PDP khi 0 review; gửi review web với khách đã mua; đọc lại trình duyệt và MySQL",
+    "viewport": "1440x900",
+    "actual": {
+      "slug": "qa-review-web-8df2238a",
+      "before": 0,
+      "postStatus": 302,
+      "uiCount": 0,
+      "dbCount": 1,
+      "dbRating": 4,
+      "commentVisible": false,
+      "defect": true,
+      "image": "web-review-state.png"
+    },
+    "status": "Không đạt"
+  },
+  {
+    "id": "TC_AR_001 AUDIT_REVIEW_CACHE",
+    "steps": "Làm nóng PDP khi 0 review; gửi review api với khách đã mua; đọc lại trình duyệt và MySQL",
+    "viewport": "1440x900",
+    "actual": {
+      "slug": "qa-review-api-8df2238a",
+      "before": 0,
+      "postStatus": 201,
+      "uiCount": 0,
+      "dbCount": 1,
+      "dbRating": 4,
+      "commentVisible": false,
+      "defect": true,
+      "image": "api-review-state.png"
+    },
+    "status": "Không đạt"
+  }
+]

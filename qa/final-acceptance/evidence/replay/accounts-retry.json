@@ -1,0 +1,146 @@
+[
+  {
+    "id": "TC_LOGIN_001",
+    "viewport": "1440x900",
+    "steps": "Mở form đăng nhập; kiểm nút, các trường, che mật khẩu và hai liên kết",
+    "observed": "{\"http\":200,\"links\":2,\"image\":\"1440x900-login.png\",\"width\":1440}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_LOGIN_001",
+    "viewport": "390x844",
+    "steps": "Mở form đăng nhập; kiểm nút, các trường, che mật khẩu và hai liên kết",
+    "observed": "{\"http\":200,\"links\":2,\"image\":\"390x844-login.png\",\"width\":390}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_REG_001",
+    "viewport": "390x844",
+    "steps": "Mở form đăng ký; kiểm toàn bộ trường, xác nhận, nút và link đăng nhập tại viewport mobile",
+    "observed": "{\"fields\":5,\"width\":390,\"image\":\"390x844-signup.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_RESET_001",
+    "viewport": "390x844",
+    "steps": "Mở form quên mật khẩu và kiểm nút/chiều rộng thật trên mobile",
+    "observed": "{\"http\":200,\"width\":390,\"image\":\"390x844-forgot.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_LOGIN_001",
+    "viewport": "320x568",
+    "steps": "Mở form đăng nhập; kiểm nút, các trường, che mật khẩu và hai liên kết",
+    "observed": "{\"http\":200,\"links\":2,\"image\":\"320x568-login.png\",\"width\":320}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_REG_001",
+    "viewport": "320x568",
+    "steps": "Mở form đăng ký; kiểm toàn bộ trường, xác nhận, nút và link đăng nhập tại viewport mobile",
+    "observed": "{\"fields\":5,\"width\":320,\"image\":\"320x568-signup.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_RESET_001",
+    "viewport": "320x568",
+    "steps": "Mở form quên mật khẩu và kiểm nút/chiều rộng thật trên mobile",
+    "observed": "{\"http\":200,\"width\":320,\"image\":\"320x568-forgot.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_LOGIN_004 TC_LOGIN_005",
+    "viewport": "390x844",
+    "steps": "Thử email và mật khẩu trống, email sai định dạng rồi email hợp lệ với mật khẩu sai; quan sát lỗi và phiên",
+    "observed": "{\"emptyError\":true,\"invalidEmail\":true,\"wrongPasswordError\":true,\"session\":\"guest\",\"clearedPassword\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_REG_002 TC_REG_003 TC_REG_004",
+    "viewport": "390x844",
+    "steps": "Thử mật khẩu 5 ký tự, xác nhận lệch, email fixture đã có; đăng ký mới qua form và kiểm phiên",
+    "observed": "{\"observations\":[{\"length\":5,\"matching\":true,\"duplicate\":false,\"accepted\":false},{\"length\":6,\"matching\":false,\"duplicate\":false,\"accepted\":false},{\"length\":18,\"matching\":true,\"duplicate\":true,\"accepted\":false},{\"length\":18,\"matching\":true,\"duplicate\":false,\"accepted\":true}],\"autoLogin\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_ORD_002 TC_WISH_001 TC_CART_001 TC_CHK_009",
+    "viewport": "390x844",
+    "steps": "Dùng tài khoản mới, mở ba trang rỗng và bấm đường dẫn; truy cập checkout khi không có giỏ",
+    "observed": "{\"states\":[{\"url\":\"/don-hang\",\"title\":\"Chưa có đơn hàng\"},{\"url\":\"/yeu-thich\",\"title\":\"Bạn chưa có sản phẩm yêu thích.\"},{\"url\":\"/gio-hang\",\"title\":\"Giỏ hàng của bạn đang trống\"}],\"emptyCheckout\":{\"http\":302,\"to\":\"/gio-hang\",\"notice\":\"!\\nGiỏ hàng trống!\\n×\"}}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_PRO_001 TC_PRO_002 TC_PRO_004",
+    "viewport": "390x844",
+    "steps": "Mở hồ sơ; chọn tỉnh/phường, đổi tỉnh kiểm reset phường, lưu và tải lại",
+    "observed": "{\"afterSwitch\":\"\",\"savedProvince\":\"04\",\"savedWard\":\"01273\",\"nameUpdated\":true,\"feedback\":\"✓\\nThông tin cá nhân đã được cập nhật.\\n×\",\"image\":\"390x844-profile.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_PRO_005",
+    "viewport": "390x844",
+    "steps": "Gửi điện thoại chữ qua form rồi cập nhật số QA +84, tải lại và xác nhận giá trị lưu",
+    "observed": "{\"invalidRejected\":\"Số điện thoại chưa đúng định dạng.\",\"validPlus84Persisted\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_WISH_002 TC_WISH_003 TC_WISH_004",
+    "viewport": "390x844",
+    "steps": "Bấm tim của thẻ, tải lại danh sách A; đối chiếu B và khách; bỏ bằng nút tim trong danh sách",
+    "observed": "{\"item\":\"/san-pham/qa-shoe-24\",\"afterReload\":1,\"other\":0,\"guest\":302,\"afterRemove\":0}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_PWD_001 TC_PWD_002 TC_PWD_003 TC_LOGIN_006",
+    "viewport": "390x844",
+    "steps": "Mở tab mật khẩu, gửi sai mật khẩu cũ, gửi xác nhận lệch rồi gửi hợp lệ. Đăng xuất và thử hai mật khẩu ở phiên mới",
+    "observed": "page.waitForURL: Timeout 7000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n  navigated to \"http://127.0.0.1:8111/thong-tin\"\n============================================================",
+    "assertion": "Không đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_LOGIN_002",
+    "viewport": "390x844",
+    "steps": "Tạo phiên Chromium mới, đăng nhập khách có mật khẩu đúng, xem trạng thái header",
+    "observed": "{\"url\":\"/\",\"loggedIn\":\"1\",\"navigation\":4}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_LOGIN_003",
+    "viewport": "390x844",
+    "steps": "Mở /admin bằng phiên mới, đi qua form đăng nhập admin rồi xem sidebar",
+    "observed": "{\"destination\":\"/admin\",\"sidebar\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_RESET_003",
+    "viewport": "390x844",
+    "steps": "Thử địa chỉ email sai định dạng và email QA chưa tồn tại",
+    "observed": "{\"invalid\":422,\"unknown\":302,\"successReported\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  },
+  {
+    "id": "TC_RESET_002 TC_MAIL_003",
+    "viewport": "390x844",
+    "steps": "Gửi form quên mật khẩu, lấy message QA trong Mailpit, mở link đúng host, đặt lại, thử mật khẩu cũ và mới",
+    "observed": "page.waitForNavigation: Timeout 7000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================",
+    "assertion": "Không đạt",
+    "recordedAt": "2026-11-21T02:41:43+00:00"
+  }
+]

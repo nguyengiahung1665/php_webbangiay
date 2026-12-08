@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {createRequire} from 'node:module';
+import {createHash} from 'node:crypto';
+import {chromium} from 'playwright';
+import {build} from './provenance.mjs';
+const require=createRequire(import.meta.url);
+const php=JSON.parse(execFileSync('C:/laragon/bin/php/php-8.3.30-Win32-vs16-x64/php.exe',['qa/version.php'],{encoding:'utf8'}));
+const browser=await chromium.launch({headless:true,executablePath:'C:/Users/ADMIN/AppData/Local/ms-playwright/chromium-1243/chrome-win64/chrome.exe'});
+const metadata={...php,node:process.version,npm:execFileSync('cmd.exe',['/d','/s','/c','npm.cmd --version'],{encoding:'utf8'}).trim(),playwright:require('playwright/package.json').version,chromium:browser.version(),vite:JSON.parse(await fs.readFile('node_modules/vite/package.json','utf8')).version,chartjs:JSON.parse(await fs.readFile('node_modules/chart.js/package.json','utf8')).version,build,git_status:'fatal: not a git repository; branch and commit unavailable',qa_origin:'http://127.0.0.1:8091',qa_mysql_port:3307,viewports:['1440x900','390x844','320x568'],gemini:'No QA key used; real-provider smoke blocked',mailpit:'http://127.0.0.1:8026',reverb:'ws://127.0.0.1:8092',workbook_sha256:createHash('sha256').update(await fs.readFile('C:/Users/ADMIN/Downloads/Test_Case_SneakerShop (1).xlsx')).digest('hex'),recorded_at:new Date().toISOString()};
+await browser.close();await fs.writeFile('qa/evidence/environment.json',JSON.stringify(metadata,null,2));console.log(JSON.stringify(metadata));

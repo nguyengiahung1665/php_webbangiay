@@ -1,0 +1,27 @@
+{
+  "cases": {
+    "FA": {
+      "Đạt": 365,
+      "Bị chặn": 2,
+      "Không đạt": 16
+    },
+    "UP": {
+      "Đạt": 46,
+      "Bị chặn": 2
+    },
+    "Tổng cộng": {
+      "Đạt": 411,
+      "Bị chặn": 4,
+      "Không đạt": 16
+    }
+  },
+  "phpunit": {
+    "name": "C:\\laragon\\www\\LTMNM_WebBanGiay-main\\qa\\upgrade\\evidence\\phpunit.xml",
+    "tests": "100",
+    "assertions": "1122",
+    "errors": "0",
+    "failures": "3",
+    "skipped": "0",
+    "time": "11.326752"
+  }
+}

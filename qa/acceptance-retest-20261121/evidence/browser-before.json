@@ -1,0 +1,347 @@
+{
+  "rows": [
+    {
+      "id": "TC_HOME_003",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "groups": []
+      },
+      "passed": false,
+      "error": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main a[href$=\"/danh-muc/qa-web-b751c0a8\"]').first()\u001b[22m\n"
+    },
+    {
+      "id": "TC_UI_001",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "brandProducts": [
+          "/san-pham/qa-web-b751c0a8",
+          "/san-pham/qa-api-b751c0a8",
+          "/san-pham/qa-web-634a3289",
+          "/san-pham/qa-api-634a3289",
+          "/san-pham/qa-web-30221fab",
+          "/san-pham/qa-api-30221fab"
+        ],
+        "logoDestination": "/"
+      },
+      "passed": false,
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   '/san-pham/qa-web-b751c0a8',\n    '/san-pham/qa-api-b751c0a8',\n+   '/san-pham/qa-web-634a3289',\n+   '/san-pham/qa-api-634a3289',\n+   '/san-pham/qa-web-30221fab',\n+   '/san-pham/qa-api-30221fab'\n  ]\n"
+    },
+    {
+      "id": "AUDIT_CATALOG_PATH_CACHE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "/san-pham?sort=price_asc": [
+          "/san-pham/qa-web-30221fab",
+          "/san-pham/qa-api-30221fab",
+          "/san-pham/qa-web-634a3289",
+          "/san-pham/qa-api-634a3289",
+          "/san-pham/qa-web-b751c0a8",
+          "/san-pham/qa-api-b751c0a8"
+        ],
+        "/danh-muc/qa-web-b751c0a8?sort=price_asc": [
+          "/san-pham/qa-web-30221fab",
+          "/san-pham/qa-api-30221fab",
+          "/san-pham/qa-web-634a3289",
+          "/san-pham/qa-api-634a3289",
+          "/san-pham/qa-web-b751c0a8",
+          "/san-pham/qa-api-b751c0a8"
+        ],
+        "/thuong-hieu/qa-api-b751c0a8?sort=price_asc": [
+          "/san-pham/qa-web-30221fab",
+          "/san-pham/qa-api-30221fab",
+          "/san-pham/qa-web-634a3289",
+          "/san-pham/qa-api-634a3289",
+          "/san-pham/qa-web-b751c0a8",
+          "/san-pham/qa-api-b751c0a8"
+        ]
+      },
+      "passed": false,
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   '/san-pham/qa-web-30221fab',\n+   '/san-pham/qa-api-30221fab',\n+   '/san-pham/qa-web-634a3289',\n+   '/san-pham/qa-api-634a3289',\n    '/san-pham/qa-web-b751c0a8',\n+   '/san-pham/qa-api-b751c0a8'\n  ]\n"
+    },
+    {
+      "id": "GUEST_IMAGE_PARITY",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "guest": {
+          "src": "/storage/products/nike-air-force-1-low.jpg",
+          "width": 480,
+          "height": 600,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            307,
+            307
+          ],
+          "wishlist": [
+            307,
+            307
+          ]
+        },
+        "customer": {
+          "src": "/storage/products/nike-air-force-1-low.jpg",
+          "width": 480,
+          "height": 600,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            307,
+            307
+          ],
+          "wishlist": [
+            42,
+            42
+          ]
+        }
+      },
+      "passed": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(result.guest.wishlist[0] <= 44)\n"
+    },
+    {
+      "id": "TC_REV_002",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "post": 302,
+        "visible": false,
+        "thankYou": true
+      },
+      "passed": false,
+      "error": "Expected values to be strictly equal:\n\nfalse !== true\n"
+    },
+    {
+      "id": "TC_AR_001",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "post": 201,
+        "review": "Giày vừa",
+        "visible": false
+      },
+      "passed": false,
+      "error": "Expected values to be strictly equal:\n\nfalse !== true\n"
+    },
+    {
+      "id": "AUDIT_REVIEW_CACHE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "qa-web-b751c0a8": {
+          "showsReview": false,
+          "count": "0 đánh giá"
+        },
+        "qa-api-b751c0a8": {
+          "showsReview": false,
+          "count": "0 đánh giá"
+        }
+      },
+      "passed": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(Object.values(result).every(review => review.showsReview && review.count.startsWith('1 ')))\n"
+    },
+    {
+      "id": "AUDIT_HOME_IMAGE_CLICK_QA",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "http://127.0.0.1:8095": {
+          "src": "/storage/products/nike-air-force-1-low.jpg",
+          "width": 480,
+          "height": 600,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            307,
+            307
+          ],
+          "wishlist": [
+            307,
+            307
+          ],
+          "clickError": "\u001b[2m      - <a href=\"http://127.0.0.1:8095/dang-nhap\" class=\"product-card__wishlist icon-button\" aria-label=\"Đăng nhập để thêm vào yêu thích\">…</a> intercepts pointer events\u001b[22m"
+        },
+        "http://127.0.0.1:8000": {
+          "src": "/storage/products/adidas-samba-og.jpg",
+          "width": 500,
+          "height": 500,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            307,
+            307
+          ],
+          "wishlist": [
+            307,
+            307
+          ],
+          "clickError": "\u001b[2m      - <a href=\"http://127.0.0.1:8000/dang-nhap\" class=\"product-card__wishlist icon-button\" aria-label=\"Đăng nhập để thêm vào yêu thích\">…</a> intercepts pointer events\u001b[22m"
+        }
+      },
+      "passed": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(Object.values(result).every(state => state.destination?.startsWith('/san-pham/')))\n"
+    },
+    {
+      "id": "AUDIT_ORDER_MODAL_A11Y",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "observed": {
+        "choices": [
+          "processing",
+          "cancelled"
+        ],
+        "accessibleDialogs": 0,
+        "initialFocus": "status",
+        "ariaHidden": "true",
+        "closedWithEscape": false,
+        "returnedFocus": "status"
+      },
+      "passed": false,
+      "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
+    },
+    {
+      "id": "AUDIT_HOME_IMAGE_CLICK_QA",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "observed": {
+        "http://127.0.0.1:8095": {
+          "src": "/storage/products/nike-air-force-1-low.jpg",
+          "width": 480,
+          "height": 600,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            178,
+            178
+          ],
+          "wishlist": [
+            35,
+            35
+          ],
+          "destination": "/san-pham/qa-web-b751c0a8"
+        },
+        "http://127.0.0.1:8000": {
+          "src": "/storage/products/adidas-samba-og.jpg",
+          "width": 500,
+          "height": 500,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            178,
+            178
+          ],
+          "wishlist": [
+            35,
+            35
+          ],
+          "destination": "/san-pham/skechers-uno-stand-on-air"
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "AUDIT_ORDER_MODAL_A11Y",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "observed": {
+        "choices": [
+          "processing",
+          "cancelled"
+        ],
+        "accessibleDialogs": 0,
+        "initialFocus": "status",
+        "ariaHidden": "true",
+        "closedWithEscape": false,
+        "returnedFocus": "status"
+      },
+      "passed": false,
+      "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
+    },
+    {
+      "id": "AUDIT_HOME_IMAGE_CLICK_QA",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "observed": {
+        "http://127.0.0.1:8095": {
+          "src": "/storage/products/nike-air-force-1-low.jpg",
+          "width": 480,
+          "height": 600,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            143,
+            143
+          ],
+          "wishlist": [
+            35,
+            35
+          ],
+          "destination": "/san-pham/qa-web-b751c0a8"
+        },
+        "http://127.0.0.1:8000": {
+          "src": "/storage/products/adidas-samba-og.jpg",
+          "width": 500,
+          "height": 500,
+          "opacity": "1",
+          "filter": "none",
+          "media": [
+            143,
+            143
+          ],
+          "wishlist": [
+            35,
+            35
+          ],
+          "destination": "/san-pham/skechers-uno-stand-on-air"
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "AUDIT_ORDER_MODAL_A11Y",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "observed": {
+        "choices": [
+          "processing",
+          "cancelled"
+        ],
+        "accessibleDialogs": 0,
+        "initialFocus": "status",
+        "ariaHidden": "true",
+        "closedWithEscape": false,
+        "returnedFocus": "status"
+      },
+      "passed": false,
+      "error": "Expected values to be strictly equal:\n\n0 !== 1\n"
+    }
+  ],
+  "errors": []
+}

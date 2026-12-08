@@ -1,0 +1,63 @@
+
+.sneaker-chat-launcher {
+    position: fixed;
+    right: max(18px, env(safe-area-inset-right));
+    bottom: max(18px, env(safe-area-inset-bottom));
+    z-index: 1100;
+    display: grid;
+    justify-items: center;
+    gap: 4px;
+    width: 78px;
+    padding: 0;
+    border: 0;
+    border-radius: 16px;
+    background: transparent;
+    cursor: pointer;
+}
+.sneaker-chat-launcher:hover .sneaker-chat-launcher__circle { border-color: #4d849c; }
+.sneaker-chat-launcher:focus-visible { outline: 3px solid #202024; outline-offset: 3px; }
+#sneaker-chat-box {
+    inset: auto max(18px, env(safe-area-inset-right)) calc(max(18px, env(safe-area-inset-bottom)) + 96px) auto;
+    z-index: 1101;
+    width: min(380px, calc(100% - 36px));
+    height: min(515px, calc(100dvh - 132px));
+    margin: 0;
+    border-radius: 18px;
+}
+.sneaker-chat-shop, .sneaker-chat-privacy { color: #5b4750; padding: 8px 14px; }
+.sneaker-chat-shop { color: #87152f; border-bottom: 1px solid #eee8ea; font-weight: 650; }
+.sneaker-chat-privacy { padding-block: 6px; font-size: 11px; }
+#sneaker-chat-older { margin: 0 10px; min-height: 32px; }
+.sneaker-chat-status { margin: 0; padding: 4px 12px; color: #475569; }
+.sneaker-chat-status.is-error { color: #a61b28; }
+@media (max-width: 540px) {
+    .sneaker-chat-launcher { right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); width: 72px; }
+    #sneaker-chat-box { inset: auto 12px calc(max(12px, env(safe-area-inset-bottom)) + 90px); width: auto; height: min(515px, calc(100dvh - 116px)); }
+}
+.sneaker-chat-launcher__circle {
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    border: 1px solid #b5c9d2;
+    background: transparent;
+}
+.sneaker-chat-launcher__robot {
+    display: block;
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 3px #0b2d4a24);
+}
+.sneaker-chat-launcher__label {
+    color: #25232a;
+    font: 700 12px/1.2 system-ui, sans-serif;
+    white-space: nowrap;
+    text-shadow: 0 1px 2px #fff, 0 0 4px #fff;
+}
+@media (max-width: 540px) {
+    .sneaker-chat-launcher__circle { width: 62px; height: 62px; }
+    .sneaker-chat-launcher__robot { width: 54px; height: 54px; }
+}

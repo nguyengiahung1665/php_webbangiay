@@ -1,0 +1,297 @@
+[
+  {
+    "scenario": "last",
+    "before": {
+      "product_id": 150,
+      "variant_id": 194,
+      "stock_before": 1
+    },
+    "requests": [
+      {
+        "port": 8091,
+        "role": "a",
+        "payload": {
+          "full_name": "QA race",
+          "email": "a@qa.example",
+          "phone": "0912345678",
+          "address": "QA race"
+        }
+      },
+      {
+        "port": 8093,
+        "role": "b",
+        "payload": {
+          "full_name": "QA race",
+          "email": "a@qa.example",
+          "phone": "0912345678",
+          "address": "QA race"
+        }
+      }
+    ],
+    "responses": [
+      {
+        "status": 201,
+        "body": {
+          "success": true,
+          "message": "Đặt hàng thành công.",
+          "data": {
+            "id": 90,
+            "order_code": "DH202611201OIIOKAY",
+            "full_name": "QA race",
+            "email": "a@qa.example",
+            "phone": "0912345678",
+            "address": "QA race",
+            "note": null,
+            "shipping_fee": 30000,
+            "total_price": 529999,
+            "status": "pending",
+            "status_label": "Chờ xác nhận",
+            "payment_method": "cod",
+            "created_at": "2026-11-20T11:13:28.000000Z",
+            "items": [
+              {
+                "id": 91,
+                "product_id": 150,
+                "product_variant_id": 194,
+                "sku": "race-6b002b533994b",
+                "product_name": "QA race last",
+                "product_price": 499999,
+                "quantity": 1,
+                "subtotal": 499999,
+                "size": "42",
+                "color": "Black"
+              }
+            ]
+          }
+        },
+        "elapsed_ms": 5411
+      },
+      {
+        "status": 422,
+        "body": {
+          "message": "Sản phẩm trong giỏ không còn bán hoặc không đủ hàng.",
+          "errors": {
+            "cart": [
+              "Sản phẩm trong giỏ không còn bán hoặc không đủ hàng."
+            ]
+          }
+        },
+        "elapsed_ms": 5387
+      }
+    ],
+    "after": {
+      "stock": 0,
+      "orders": 1,
+      "order_ids": [
+        90
+      ]
+    },
+    "mysql_connections": [
+      {
+        "id": 1985,
+        "database": "sneakershop_qa",
+        "command": "Sleep",
+        "state": ""
+      },
+      {
+        "id": 1986,
+        "database": "sneakershop_qa",
+        "command": "Execute",
+        "state": "statistics"
+      },
+      {
+        "id": 1987,
+        "database": "sneakershop_qa",
+        "command": "Execute",
+        "state": "statistics"
+      }
+    ],
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "scenario": "duplicate",
+    "before": {
+      "product_id": 151,
+      "variant_id": 195,
+      "stock_before": 5
+    },
+    "requests": [
+      {
+        "port": 8091,
+        "role": "a",
+        "payload": {
+          "full_name": "QA race",
+          "email": "a@qa.example",
+          "phone": "0912345678",
+          "address": "QA race"
+        }
+      },
+      {
+        "port": 8093,
+        "role": "a",
+        "payload": {
+          "full_name": "QA race",
+          "email": "a@qa.example",
+          "phone": "0912345678",
+          "address": "QA race"
+        }
+      }
+    ],
+    "responses": [
+      {
+        "status": 422,
+        "body": {
+          "message": "Giỏ hàng trống.",
+          "errors": {
+            "cart": [
+              "Giỏ hàng trống."
+            ]
+          }
+        },
+        "elapsed_ms": 5337
+      },
+      {
+        "status": 201,
+        "body": {
+          "success": true,
+          "message": "Đặt hàng thành công.",
+          "data": {
+            "id": 91,
+            "order_code": "DH20261120DANIHXJN",
+            "full_name": "QA race",
+            "email": "a@qa.example",
+            "phone": "0912345678",
+            "address": "QA race",
+            "note": null,
+            "shipping_fee": 30000,
+            "total_price": 529999,
+            "status": "pending",
+            "status_label": "Chờ xác nhận",
+            "payment_method": "cod",
+            "created_at": "2026-11-20T11:13:34.000000Z",
+            "items": [
+              {
+                "id": 92,
+                "product_id": 151,
+                "product_variant_id": 195,
+                "sku": "race-6b002b59483d2",
+                "product_name": "QA race duplicate",
+                "product_price": 499999,
+                "quantity": 1,
+                "subtotal": 499999,
+                "size": "42",
+                "color": "Black"
+              }
+            ]
+          }
+        },
+        "elapsed_ms": 5380
+      }
+    ],
+    "after": {
+      "stock": 4,
+      "orders": 1,
+      "order_ids": [
+        91
+      ]
+    },
+    "mysql_connections": [
+      {
+        "id": 1991,
+        "database": "sneakershop_qa",
+        "command": "Sleep",
+        "state": ""
+      },
+      {
+        "id": 1992,
+        "database": "sneakershop_qa",
+        "command": "Execute",
+        "state": "statistics"
+      },
+      {
+        "id": 1993,
+        "database": "sneakershop_qa",
+        "command": "Execute",
+        "state": "statistics"
+      }
+    ],
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "scenario": "cancel",
+    "before": {
+      "product_id": 152,
+      "variant_id": 196,
+      "stock_before": 4,
+      "order_id": 92
+    },
+    "requests": [
+      {
+        "port": 8091,
+        "role": "a",
+        "payload": {
+          "status": "cancelled"
+        }
+      },
+      {
+        "port": 8093,
+        "role": "a",
+        "payload": {
+          "status": "cancelled"
+        }
+      }
+    ],
+    "responses": [
+      {
+        "status": 302,
+        "body": "http://127.0.0.1:8091/admin",
+        "elapsed_ms": 5344
+      },
+      {
+        "status": 302,
+        "body": "http://127.0.0.1:8091/admin",
+        "elapsed_ms": 5372
+      }
+    ],
+    "after": {
+      "stock": 5,
+      "orders": 1,
+      "order_ids": [
+        92
+      ]
+    },
+    "mysql_connections": [
+      {
+        "id": 1997,
+        "database": "sneakershop_qa",
+        "command": "Sleep",
+        "state": ""
+      },
+      {
+        "id": 1998,
+        "database": "sneakershop_qa",
+        "command": "Execute",
+        "state": "statistics"
+      },
+      {
+        "id": 1999,
+        "database": "sneakershop_qa",
+        "command": "Execute",
+        "state": "statistics"
+      }
+    ],
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  }
+]

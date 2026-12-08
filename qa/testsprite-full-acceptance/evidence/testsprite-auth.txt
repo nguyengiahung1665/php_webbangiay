@@ -1,0 +1,3 @@
+﻿testsprite.cmd auth status
+Exit: 1
+Error: EPERM: operation not permitted, open 'C:\Users\ADMIN\.testsprite\credentials'

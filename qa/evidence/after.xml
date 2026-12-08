@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\laragon\www\LTMNM_WebBanGiay-main\phpunit.xml" tests="10" assertions="85" errors="0" failures="0" skipped="0" time="3.724448">
+    <testsuite name="Feature" tests="10" assertions="85" errors="0" failures="0" skipped="0" time="3.724448">
+      <testsuite name="Tests\Feature\AcceptanceRegressionTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" tests="10" assertions="85" errors="0" failures="0" skipped="0" time="3.724448">
+        <testcase name="test_tc_cart_009_chk_005_web_uses_sku_sale_price_and_shipping_boundary" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="36" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="12" time="1.693595"/>
+        <testcase name="test_tc_chk_006_api_500000_free_shipping_and_immutable_snapshot" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="52" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="7" time="0.079988"/>
+        <testcase name="test_tc_chk_007_008_rejects_unavailable_cart_without_partial_inventory" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="63" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="32" time="0.232206"/>
+        <testcase name="test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="86" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="8" time="0.153096"/>
+        <testcase name="test_tc_chk_008_queue_failure_after_commit_keeps_success_response" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="104" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="3" time="0.142532"/>
+        <testcase name="test_tc_ap_009_foreign_variant_after_valid_row_is_atomic_including_files" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="116" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="5" time="0.483576"/>
+        <testcase name="test_tc_ac_005_ab_005_soft_deleted_products_preserve_orders_and_images" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="134" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="6" time="0.205099"/>
+        <testcase name="test_tc_rev_005_guest_is_redirected_to_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="149" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="3" time="0.151373"/>
+        <testcase name="test_tc_bot_003_006_validation_is_json_and_service_is_mocked" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="156" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="6" time="0.098392"/>
+        <testcase name="test_tc_bot_007_dev_route_is_not_public" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="163" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="3" time="0.484591"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

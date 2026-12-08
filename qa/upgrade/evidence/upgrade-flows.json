@@ -1,0 +1,116 @@
+[
+  {
+    "id": "UP-WISH-02",
+    "role": "Guest → Customer A",
+    "status": "Đạt",
+    "actual": "Một sản phẩm được giữ qua đăng ký mới."
+  },
+  {
+    "id": "FA-007",
+    "role": "Guest / 1440×900",
+    "status": "Không đạt",
+    "actual": "Dropdown thương hiệu của kỳ vọng cũ đã được gỡ khỏi header theo yêu cầu nâng cấp."
+  },
+  {
+    "id": "FA-234",
+    "role": "Guest / Customer A · 1440×900, 390×844, 320×568",
+    "status": "Đạt",
+    "actual": "Header dùng được với Tab/Enter/Escape, có Hỗ trợ và menu đúng phiên trên ba viewport."
+  },
+  {
+    "id": "UP-CHAT-02",
+    "role": "Guest / Customer B / Admin",
+    "status": "Đạt",
+    "actual": "Khách khác nhận 404; khách vãng lai thấy phản hồi mới qua polling và nội dung HTML hiển thị dưới dạng chữ."
+  },
+  {
+    "id": "UP-CHAT-06",
+    "role": "Guest / Admin",
+    "status": "Đạt",
+    "actual": "Hai phản hồi đồng thời được lưu mỗi tin một lần. Polling trả thứ tự ID tăng dần."
+  },
+  {
+    "id": "UP-AI-03",
+    "role": "Guest / 390×844",
+    "status": "Đạt",
+    "actual": "Câu hỏi chỉ được chép sau xác nhận và chỉ xuất hiện trong hội thoại sau khi người dùng gửi."
+  },
+  {
+    "id": "UP-PROMO-05",
+    "role": "Customer A / 390×844",
+    "status": "Đạt",
+    "actual": "Checkout hiển thị ưu đãi sau khi áp dụng và cập nhật lại khi xóa."
+  },
+  {
+    "id": "UP-PROMO-03",
+    "role": "Admin / Customer A / Customer B",
+    "status": "Đạt",
+    "actual": "Hai tiến trình HTTP, một đơn 201 và một yêu cầu 422. Một lượt dùng mã, tồn kho giảm một."
+  },
+  {
+    "id": "UP-ORDER-04",
+    "role": "Customer A / Customer B",
+    "status": "Đạt",
+    "actual": "Hai phản hồi 302. Một lần hoàn kho và một sự kiện hủy."
+  },
+  {
+    "id": "UP-ORDER-05",
+    "role": "Customer",
+    "status": "Đạt",
+    "actual": "Giỏ nhận dòng SKU hiện tại. Đơn gốc vẫn có một bản ghi."
+  },
+  {
+    "id": "UP-WISH-03",
+    "role": "Guest / hai tab",
+    "status": "Đạt",
+    "actual": "Hai yêu cầu song song từ cùng phiên được gộp thành hai bản ghi sau đăng ký."
+  },
+  {
+    "id": "UP-VISIT-02",
+    "role": "Guest / Customer A / Admin",
+    "status": "Đạt",
+    "actual": "Guest và tài khoản đã đăng nhập có hàng thống kê riêng. Dashboard hiển thị biểu đồ lượt xem."
+  },
+  {
+    "id": "UP-SEC-01",
+    "role": "Guest / Customer A / Admin",
+    "status": "Đạt",
+    "actual": "Bốn POST thiếu CSRF trả 419 cho wishlist, chat, hủy và cập nhật trạng thái admin."
+  },
+  {
+    "id": "UP-SEC-02",
+    "role": "Customer A / Customer B",
+    "status": "Đạt",
+    "actual": "Một checkout thành công, một yêu cầu nhận 422, tồn SKU ở 0 trước khi hoàn lại giá trị fixture."
+  },
+  {
+    "id": "UP-UI-04",
+    "role": "Admin 1440×900",
+    "status": "Đạt",
+    "actual": "Tám trang admin phản hồi HTTP 200 và vừa chiều ngang viewport."
+  },
+  {
+    "id": "UP-UI-04",
+    "role": "Admin 1024×768",
+    "status": "Đạt",
+    "actual": "Tám trang admin phản hồi HTTP 200 và vừa chiều ngang viewport."
+  },
+  {
+    "id": "UP-UI-04",
+    "role": "Admin 768×1024",
+    "status": "Đạt",
+    "actual": "Tám trang admin phản hồi HTTP 200 và vừa chiều ngang viewport."
+  },
+  {
+    "id": "UP-UI-04",
+    "role": "Admin 390×844",
+    "status": "Đạt",
+    "actual": "Tám trang admin phản hồi HTTP 200 và vừa chiều ngang viewport."
+  },
+  {
+    "id": "UP-UI-04",
+    "role": "Admin 320×568",
+    "status": "Đạt",
+    "actual": "Tám trang admin phản hồi HTTP 200 và vừa chiều ngang viewport."
+  }
+]

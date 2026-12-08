@@ -1,0 +1,14 @@
+[
+  {
+    "id": "TC_MAIL_002",
+    "steps": "Mở hai email của đúng mã đơn trên Mailpit; đối chiếu chủ đề, trạng thái trên UI và cùng người nhận tổng hợp.",
+    "actual": {
+      "messageId": "mFnbFFjANp22SGi45D5m5P",
+      "matchingCode": true,
+      "status": "Đang xử lý",
+      "recipientSame": true,
+      "oneRecipient": true
+    },
+    "status": "Đạt"
+  }
+]

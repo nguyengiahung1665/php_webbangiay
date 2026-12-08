@@ -1,0 +1,459 @@
+{
+  "summary": {
+    "tests": 64,
+    "assertions": 791,
+    "Đạt": 64,
+    "Không đạt": 0,
+    "Chưa chạy": 0
+  },
+  "tests": [
+    {
+      "method": "test_that_true_is_true",
+      "testClass": "Tests\\Unit\\ExampleTest",
+      "assertions": 1,
+      "time": "0.001198",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_aa_001_002_003_004_005_real_token_lifecycle_and_profile",
+      "testClass": "Tests\\Feature\\AcceptanceContractsTest",
+      "assertions": 19,
+      "time": "0.562633",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_acat_001_004_public_catalog_and_hidden_slug",
+      "testClass": "Tests\\Feature\\AcceptanceContractsTest",
+      "assertions": 13,
+      "time": "0.284527",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart",
+      "testClass": "Tests\\Feature\\AcceptanceContractsTest",
+      "assertions": 32,
+      "time": "0.391959",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_ar_001_002_rev_004_rating_and_comment_boundaries",
+      "testClass": "Tests\\Feature\\AcceptanceContractsTest",
+      "assertions": 14,
+      "time": "0.273657",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_ao_003_005_007_and_admin_acl",
+      "testClass": "Tests\\Feature\\AcceptanceContractsTest",
+      "assertions": 33,
+      "time": "0.305229",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_reg_003_004_reset_003_004_and_password_change",
+      "testClass": "Tests\\Feature\\AcceptanceContractsTest",
+      "assertions": 21,
+      "time": "0.472903",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_cart_009_chk_005_web_uses_sku_sale_price_and_shipping_boundary",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 16,
+      "time": "0.297695",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_chk_006_api_500000_free_shipping_and_immutable_snapshot",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 7,
+      "time": "0.278123",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_chk_007_008_rejects_unavailable_cart_without_partial_inventory",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 32,
+      "time": "0.383866",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 8,
+      "time": "0.354951",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_chk_008_queue_failure_after_commit_keeps_success_response",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 5,
+      "time": "0.317796",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_chk_005_both_shipping_boundaries_on_both_checkout_channels",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 20,
+      "time": "0.223473",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_ap_009_foreign_variant_after_valid_row_is_atomic_including_files",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 5,
+      "time": "0.160676",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_ac_005_ab_005_soft_deleted_products_preserve_orders_and_images",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 6,
+      "time": "0.124341",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_rev_005_guest_is_redirected_to_login",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 3,
+      "time": "0.074633",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_bot_003_006_validation_is_json_and_service_is_mocked",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 6,
+      "time": "0.085645",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_bot_007_dev_route_is_not_public",
+      "testClass": "Tests\\Feature\\AcceptanceRegressionTest",
+      "assertions": 3,
+      "time": "0.123346",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_ap_005_duplicate_sku_and_negative_fractional_stock_are_atomic",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 16,
+      "time": "0.107924",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_ap_007_failed_gallery_insert_cleans_new_files_and_keeps_old_files",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 4,
+      "time": "0.099882",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_acart_003_put_and_delete_return_404_for_another_customer",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 7,
+      "time": "0.113867",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_rev_002_003_cancelled_purchase_is_currently_eligible_and_duplicate_rejected",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 10,
+      "time": "0.137771",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_ar_001_api_review_appears_in_warmed_product_detail",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 12,
+      "time": "0.321111",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_bot_004_005_mocked_unavailable_and_throttle_contract",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 41,
+      "time": "0.170312",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_cli_003_repeated_force_preserves_ids_prices_stock_retired_rows_and_references",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 10,
+      "time": "0.328030",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_cli_003_force_regenerates_the_unreferenced_legacy_fixture_in_place",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 6,
+      "time": "0.059987",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_cli_003_rolls_back_the_product_and_reports_an_insert_error",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 5,
+      "time": "0.071212",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_pdp_001_database_cache_can_read_variant_models_on_second_request",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 3,
+      "time": "0.117404",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_cli_001_002_generation_and_skip_preserve_the_full_variant_state",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 9,
+      "time": "0.086514",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_tc_ap_008_010_remove_all_variants_and_explicit_hidden_status",
+      "testClass": "Tests\\Feature\\AcceptanceValidationTest",
+      "assertions": 7,
+      "time": "0.078955",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_checkout_rejects_invalid_phones_without_changing_cart_stock_or_orders",
+      "testClass": "Tests\\Feature\\AfterFixRegressionTest",
+      "assertions": 63,
+      "time": "0.161471",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_catalog_rejects_non_scalar_filters_and_keeps_repeated_scalar_contract",
+      "testClass": "Tests\\Feature\\AfterFixRegressionTest",
+      "assertions": 30,
+      "time": "0.101453",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_duplicate_taxonomy_slug_returns_field_validation_for_create_and_edit",
+      "testClass": "Tests\\Feature\\AfterFixRegressionTest",
+      "assertions": 16,
+      "time": "0.086170",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_product_precision_slug_collision_and_variant_combo_are_controlled",
+      "testClass": "Tests\\Feature\\AfterFixRegressionTest",
+      "assertions": 13,
+      "time": "0.116510",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_reviews_remain_unique_and_wishlist_hides_soft_deleted_products",
+      "testClass": "Tests\\Feature\\AfterFixRegressionTest",
+      "assertions": 17,
+      "time": "0.108683",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_skechers_falls_back_without_hiding_the_samba_image_on_its_own_product",
+      "testClass": "Tests\\Feature\\AfterFixRegressionTest",
+      "assertions": 3,
+      "time": "0.081153",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_admin_can_login_with_correct_credentials_even_when_an_old_session_exists",
+      "testClass": "Tests\\Feature\\Auth\\LoginTest",
+      "assertions": 6,
+      "time": "0.093108",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_wrong_password_does_not_login",
+      "testClass": "Tests\\Feature\\Auth\\LoginTest",
+      "assertions": 5,
+      "time": "0.065568",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_unknown_email_does_not_login",
+      "testClass": "Tests\\Feature\\Auth\\LoginTest",
+      "assertions": 5,
+      "time": "0.066581",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_regular_user_can_login",
+      "testClass": "Tests\\Feature\\Auth\\LoginTest",
+      "assertions": 5,
+      "time": "0.072226",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_admin_can_access_dashboard_after_login",
+      "testClass": "Tests\\Feature\\Auth\\LoginTest",
+      "assertions": 1,
+      "time": "0.104439",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_guest_cannot_access_admin_dashboard",
+      "testClass": "Tests\\Feature\\Auth\\LoginTest",
+      "assertions": 2,
+      "time": "0.053288",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_logout_invalidates_session_and_user_can_login_again",
+      "testClass": "Tests\\Feature\\Auth\\LoginTest",
+      "assertions": 11,
+      "time": "0.080501",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_api_login_is_not_blocked_by_an_existing_web_session",
+      "testClass": "Tests\\Feature\\Auth\\LoginTest",
+      "assertions": 4,
+      "time": "0.059550",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_checkout_uses_structured_address_fields_and_prefills_profile_address",
+      "testClass": "Tests\\Feature\\CheckoutAddressTest",
+      "assertions": 8,
+      "time": "0.098602",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_checkout_requires_each_structured_address_field",
+      "testClass": "Tests\\Feature\\CheckoutAddressTest",
+      "assertions": 6,
+      "time": "0.054340",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_checkout_rejects_ward_outside_selected_province",
+      "testClass": "Tests\\Feature\\CheckoutAddressTest",
+      "assertions": 4,
+      "time": "0.073054",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_checkout_stores_full_address_and_keeps_inventory_flow",
+      "testClass": "Tests\\Feature\\CheckoutAddressTest",
+      "assertions": 10,
+      "time": "0.136659",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_the_application_returns_a_successful_response",
+      "testClass": "Tests\\Feature\\ExampleTest",
+      "assertions": 1,
+      "time": "0.082930",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_test_suite_runs_on_mysql_with_database_driver_tables",
+      "testClass": "Tests\\Feature\\MySqlCompatibilityTest",
+      "assertions": 7,
+      "time": "0.070296",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_customer_can_browse_products_and_add_a_variant_to_the_cart",
+      "testClass": "Tests\\Feature\\MySqlCompatibilityTest",
+      "assertions": 13,
+      "time": "0.166876",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_sanctum_token_authenticates_an_api_request_on_mysql",
+      "testClass": "Tests\\Feature\\MySqlCompatibilityTest",
+      "assertions": 23,
+      "time": "0.217202",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_user_can_register_on_mysql",
+      "testClass": "Tests\\Feature\\MySqlCompatibilityTest",
+      "assertions": 4,
+      "time": "0.078357",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_admin_can_create_update_and_deactivate_a_product_with_variants_on_mysql",
+      "testClass": "Tests\\Feature\\MySqlCompatibilityTest",
+      "assertions": 27,
+      "time": "0.142724",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_filter_options_and_combinations_use_sellable_product_variants",
+      "testClass": "Tests\\Feature\\ProductCatalogFilterTest",
+      "assertions": 29,
+      "time": "0.313048",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_search_price_sale_and_sort_keep_working_together",
+      "testClass": "Tests\\Feature\\ProductCatalogFilterTest",
+      "assertions": 18,
+      "time": "0.266457",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_pagination_preserves_active_filters",
+      "testClass": "Tests\\Feature\\ProductCatalogFilterTest",
+      "assertions": 6,
+      "time": "0.195573",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_catalog_landing_paths_isolate_effective_filters_from_warmed_lists",
+      "testClass": "Tests\\Feature\\ProductCatalogFilterTest",
+      "assertions": 20,
+      "time": "0.407330",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_guest_and_customer_see_the_same_public_products_and_images",
+      "testClass": "Tests\\Feature\\ProductCatalogFilterTest",
+      "assertions": 25,
+      "time": "0.336647",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_api_uses_variants_and_image_hierarchy_is_safe",
+      "testClass": "Tests\\Feature\\ProductCatalogFilterTest",
+      "assertions": 16,
+      "time": "0.149071",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_user_can_update_structured_profile_address",
+      "testClass": "Tests\\Feature\\UxEnhancementsTest",
+      "assertions": 6,
+      "time": "0.118708",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_profile_rejects_ward_outside_selected_province",
+      "testClass": "Tests\\Feature\\UxEnhancementsTest",
+      "assertions": 4,
+      "time": "0.073156",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_product_detail_has_editable_stock_bound_quantity_and_variant_controls",
+      "testClass": "Tests\\Feature\\UxEnhancementsTest",
+      "assertions": 5,
+      "time": "0.109759",
+      "status": "Đạt"
+    },
+    {
+      "method": "test_admin_order_status_requires_explicit_modal_confirmation",
+      "testClass": "Tests\\Feature\\UxEnhancementsTest",
+      "assertions": 4,
+      "time": "0.076905",
+      "status": "Đạt"
+    }
+  ]
+}

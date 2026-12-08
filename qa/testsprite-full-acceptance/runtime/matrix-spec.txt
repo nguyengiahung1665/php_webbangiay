@@ -1,0 +1,279 @@
+
+SMK|Guest|Smoke|Guest|/|Chrome 1440×900, catalog QA
+Trang chủ và tài nguyên|Mở trang, kiểm tra logo, menu, search, wishlist, cart, account, hero, cards và footer. Mở console/network.|Tất cả thành phần chính hiển thị và điều hướng đúng. Không có JS exception nghiêm trọng hoặc 404 asset quan trọng.
+Trang danh sách sản phẩm|Mở /san-pham. Kiểm ảnh, giá, filter, sort và trang kế tiếp với catalog đủ mẫu.|Ảnh tải, giá hiển thị, lọc và sắp xếp cập nhật đúng. Phân trang hoạt động khi có nhiều kết quả.
+Đăng nhập Customer QA|Mở /dang-nhap, nhập thông tin fixture khách A qua cơ chế secrets và đăng nhập.|Form hiển thị, vào đúng trang sau đăng nhập, phiên hoạt động và không có HTTP 500.
+Đăng nhập Admin QA|Đăng nhập fixture Admin và mở /admin.|Redirect đúng dashboard. Dashboard hiển thị và tài khoản có quyền quản trị.
+Thêm biến thể vào giỏ|Đăng nhập khách A, mở chi tiết, chọn màu và size còn hàng, thêm vào giỏ.|Đúng SKU xuất hiện với số lượng và giá phù hợp, badge giỏ cập nhật.
+GST|Guest|Guest|Guest|/|Catalog QA có featured, mới và sale
+Header/menu và logo|Mở menu và dùng logo từ trang trong cửa hàng.|Logo về trang chủ. Menu, search, wishlist, cart và tài khoản có đích phù hợp.
+Hero và CTA|Cuộn tới hero, chọn Mua sắm ngay.|CTA mở danh mục và không tạo 404/500.
+Các khu sản phẩm và card|Quan sát nổi bật, mới, sale, ảnh, giá, badge và link chi tiết. Mở một card mỗi khu.|Đúng nhóm sản phẩm, hình ảnh và liên kết, trạng thái sale phù hợp giá.
+Search từ header|Nhập một phần tên sản phẩm QA và submit.|Danh mục phản ánh truy vấn và trả đúng sản phẩm.
+Footer và link hỗ trợ|Mở lần lượt link chính ở footer và hỗ trợ/chat.|Các đích tồn tại, chức năng hỗ trợ mở được.
+Lỗi 404 của cửa hàng|Mở URL sản phẩm không tồn tại.|Trang trả 404 dự kiến, điều hướng về cửa hàng được.
+AUT|Authentication|Authentication|Guest|/dang-ky|Email fixture duy nhất dưới tên miền .test
+Đăng ký hợp lệ|Nhập form hợp lệ và gửi.|Tạo đúng một Customer, redirect đúng và tạo phiên đăng nhập.
+Đăng ký trùng email|Dùng email Customer A.|Lỗi trường email. Không tạo tài khoản khác.
+Định dạng email sai|Nhập email thiếu phần tên miền và gửi.|Thấy lỗi email phù hợp. Không tạo tài khoản.
+Mật khẩu dưới min|Điền mật khẩu ngắn hơn rule hiện hành.|Lỗi mật khẩu, không tạo tài khoản.
+Xác nhận mật khẩu khác|Nhập mật khẩu khác nhau ở hai trường.|Lỗi xác nhận, không tạo phiên.
+Thiếu dữ liệu bắt buộc|Bỏ trống từng trường bắt buộc trong các lần thử riêng.|Từng trường hiện lỗi tương ứng, không tạo tài khoản.
+Dữ liệu quá dài|Nhập tên/email vượt mốc được tài liệu rule quy định.|Có thông báo phù hợp, không 500 hoặc lưu dở.
+An toàn khi hiển thị nội dung đăng ký|Dùng dữ liệu QA có ký tự HTML dạng văn bản.|Dữ liệu được thoát hoặc từ chối, giao diện giữ nguyên cấu trúc.
+Đăng ký khi có wishlist guest|Thêm card vào wishlist, đăng ký hợp lệ, mở wishlist.|So sánh với rule chuyển wishlist. Sản phẩm hợp lệ thuộc tài khoản mới và không trùng.
+LOGIN|Authentication|Authentication|Customer A|/dang-nhap|Customer A QA đã mở khóa
+Thông tin đúng và last_login_at|Đăng nhập đúng, đối chiếu timestamp gần thời gian đăng nhập trong QA.|Đăng nhập thành công, không HTTP 500, last_login_at cập nhật.
+Sai mật khẩu|Nhập email QA đúng và mật khẩu sai.|Lỗi xác thực, phiên không được cấp.
+Email không tồn tại|Thử một địa chỉ .test chưa đăng ký.|Bị từ chối theo UX, không tạo user hoặc session.
+Thiếu email hoặc mật khẩu|Bỏ trống từng trường rồi gửi.|Thấy lỗi field, không lỗi server.
+Đăng xuất và vào lại|Đăng xuất, mở /thong-tin, sau đó đăng nhập lại.|Phiên cũ hết hiệu lực. Phiên mới mở được hồ sơ.
+Khôi phục mật khẩu nội bộ|Yêu cầu reset cho Customer QA với mailer bắt nội bộ, mở link QA rồi đổi mật khẩu.|Thông báo phù hợp, mật khẩu mới dùng được, link hết hiệu lực sau khi dùng.
+CAT|Products|Products|Guest|/san-pham|Catalog QA và bảng giá/stock làm đối chứng
+Danh sách và product card|Mở danh mục không lọc, so mẫu card với dữ liệu QA.|Chỉ công bố sản phẩm hiển thị, tên/ảnh/giá đúng.
+Lọc thương hiệu|Chọn một brand có nhiều SKU QA.|Mọi card khớp brand. Mẫu ngoài brand vắng mặt.
+Lọc danh mục|Chọn danh mục QA có sản phẩm khác danh mục đối chứng.|Chỉ card thuộc danh mục đã chọn.
+Lọc size|Chọn size 42 và đối chiếu SKU đang bán.|Chỉ sản phẩm có SKU size 42 đủ điều kiện.
+Lọc màu|Chọn màu trắng và đối chiếu biến thể.|Mọi kết quả phù hợp màu, kể cả alias được hỗ trợ.
+Lọc khoảng giá|Chọn min và max bao quanh một SKU giá sale.|Đúng giá bán hiệu lực và biên giá.
+Lọc sale|Bật bộ lọc sale.|Mọi kết quả có giá sale hiệu lực.
+Sort|Đổi lần lượt giá tăng, giá giảm và mới nhất.|Thứ tự card phù hợp giá bán hoặc thời điểm tạo theo tùy chọn.
+Pagination|Áp dụng filter đủ nhiều kết quả, đổi trang và quay lại.|Filter được giữ, card hợp lệ và phân trang không lặp bất thường.
+Thương hiệu + danh mục|Chọn brand và category có giao nhau và có hàng đối chứng.|Chỉ trả giao của hai điều kiện.
+Thương hiệu + size|Chọn brand và size 42.|Mọi card đúng brand và có SKU size 42 đủ điều kiện.
+Thương hiệu + màu|Chọn brand và màu trắng.|Mọi card khớp đồng thời brand và màu SKU.
+Danh mục + giá|Chọn category và khoảng giá.|Chỉ trả sản phẩm đúng category và khoảng giá.
+Sale + thương hiệu|Bật Sale và lọc brand cụ thể.|Mọi card thuộc brand và đang sale.
+Size + màu + giá|Chọn ba điều kiện. Có sản phẩm đối chứng thỏa chúng trên các SKU khác nhau.|Một SKU phải thỏa cùng lúc size, màu và giá.
+Accordion desktop|Mở và đóng nhóm lọc, chọn rồi xóa filter ở 1440×900.|Trạng thái chọn rõ, xóa trả về tập đúng và không gây layout shift lớn.
+Drawer mobile|Ở 390×844 mở, chọn, apply, mở lại, clear rồi đóng.|Danh sách đúng mỗi lần, cuộn thân trang được phục hồi, không che nội dung.
+Landing danh mục/thương hiệu|Mở một link danh mục và một link thương hiệu từ menu.|Heading và card cùng khớp với landing, dữ liệu cũ không lẫn.
+SRCH|Products|Products|Guest|/san-pham?search={query}|Catalog QA tên thương hiệu và tên có dấu
+Tên đầy đủ|Nhập nguyên văn tên sản phẩm QA.|Trả và liên kết đúng sản phẩm đó.
+Tên một phần|Nhập một đoạn đặc trưng trong tên.|Tập card thực sự chứa hoặc khớp đoạn tương ứng.
+Tìm theo brand|Nhập Nike hoặc brand có sẵn.|Kết quả liên quan brand và không hiển thị sản phẩm ẩn.
+Tiếng Việt có dấu|Nhập từ khóa có dấu được gắn nhãn trong catalog QA.|Trả đúng sản phẩm hoặc khớp từ khóa theo rule.
+Tiếng Việt không dấu|Nhập biến thể không dấu của tên QA.|Đối chiếu hành vi tìm không dấu với collation và quy tắc đã công bố.
+Từ khóa không có kết quả|Nhập một cụm QA duy nhất không có trong catalog.|Hiện trạng thái rỗng, trang không lỗi.
+Ký tự đặc biệt|Nhập dấu nháy, ký hiệu và ký tự unicode dạng văn bản QA.|Ứng dụng xử lý đầu vào và không 500.
+Chuỗi dài|Nhập chuỗi QA vượt chiều dài cho phép.|Giới hạn hoặc báo lỗi rõ và không HTTP 500.
+Hiển thị đầu vào an toàn|Nhập văn bản QA có ký tự HTML.|UI thoát ký tự, không làm sai DOM.
+IMG|Image Search|Image Search|Guest|/tim-bang-anh|JPEG/PNG/WebP, bộ ảnh gắn nhãn và ảnh ngoài catalog QA
+Camera và preview|Mở từ camera, chọn JPEG, xóa preview rồi chọn lại.|Màn upload mở, preview đúng, trạng thái xóa/chọn lại tin cậy.
+Ảnh JPEG trùng catalog|Gửi JPEG mẫu tương ứng một sản phẩm đang hiển thị.|Sản phẩm mong đợi xuất hiện, card có ảnh/tên/giá/link nội bộ.
+Ảnh PNG tương đương|Gửi bản PNG cùng hình mẫu.|Ảnh hợp lệ được xử lý và tìm được tập kết quả phù hợp.
+Ảnh WebP tương đương|Gửi bản WebP cùng hình mẫu.|Ảnh hợp lệ được xử lý và tìm được tập kết quả phù hợp.
+Ảnh gần giống|Tải bản resize/crop nhẹ từ bộ có nhãn.|Sản phẩm đúng xuất hiện trong thứ hạng theo tiêu chí QA.
+Ảnh không liên quan|Gửi ảnh ngoài catalog chọn trước.|Hiện trạng thái không kết quả hoặc thông báo không đủ giống, không trả link ngoài.
+File giả ảnh|Chọn tệp QA văn bản với đuôi ảnh.|Validate theo nội dung, không tạo kết quả hoặc 500.
+Ảnh quá lớn|Upload mẫu lớn hơn giới hạn công bố.|Thông báo kích thước, không 500.
+Sản phẩm ẩn và kết quả|Gửi ảnh của sản phẩm QA đã ẩn kèm đối chiếu catalog.|Không lộ sản phẩm ẩn, mọi card còn lại thuộc SneakerShop.
+PDP|Products|Products|Customer A|/san-pham/{slug}|Sản phẩm QA có ảnh, giá sale, nhiều SKU, tồn 0 và tồn dương
+Gallery và thumbnail|Bấm từng thumbnail, kiểm ảnh và fallback.|Ảnh được thay đúng, không mất tỷ lệ hoặc 404 asset quan trọng.
+Thông tin sản phẩm và biến thể|Đối chiếu brand, tên, giá thường/sale; đổi màu và size.|SKU, giá biến thể, tồn và khả năng thêm giỏ chính xác.
+Liên quan, đánh giá và wishlist|Cuộn tới review và related, mở card khác, bật wishlist trên chi tiết.|Đúng nội dung và đích nội bộ; wishlist cập nhật.
+SKU còn hàng|Chọn đúng màu/size, qty 1, thêm giỏ.|SKU và số lượng đúng được ghi vào giỏ.
+SKU hết hàng|Chọn SKU có tồn 0 và thử thao tác qua UI.|Ngăn thêm giỏ và hiện hết hàng.
+Thiếu size|Chọn màu và chừa size, bấm thêm giỏ.|Có nhắc chọn size, giỏ không đổi.
+Thiếu màu|Chọn size và chừa màu, bấm thêm giỏ.|Có nhắc chọn màu, giỏ không đổi.
+Số lượng 0|Nhập 0 trong ô số lượng và lưu/thêm.|Bị từ chối hoặc UI đưa về mức tối thiểu hợp lệ, không lưu 0.
+Số lượng âm|Nhập -1 trong ô số lượng.|Hệ thống từ chối hoặc đưa về mức hợp lệ, không làm sai stock.
+Số lượng vừa vượt tồn|Nhập tồn + 1 vào ô số lượng.|Hệ thống từ chối hoặc giới hạn theo tồn, không bán vượt.
+Số lượng cực lớn|Thử giá trị QA lớn hơn giới hạn giao diện.|Không HTTP 500, giỏ giữ mức hợp lệ.
+WISH|Wishlist|Wishlist|Guest và Customer A|/yeu-thich|Hai sản phẩm QA, hai browser context
+Guest thêm và tải lại|Bấm tim của một card, mở wishlist rồi reload.|Card vẫn thuộc wishlist khách trong cùng phiên.
+Guest xóa|Bỏ tim từ danh sách, sau đó reload.|Card biến mất và còn trạng thái bỏ chọn.
+Customer thêm và xóa|Đăng nhập A, thêm card rồi xóa từ wishlist.|Danh sách, icon và bản ghi QA phản ánh đúng.
+Gộp wishlist khi login|Guest lưu sản phẩm riêng và một sản phẩm A đã lưu, rồi đăng nhập A.|Danh sách cuối là hợp của hai nguồn và có một bản ghi mỗi sản phẩm.
+Tách wishlist khi logout|A lưu sản phẩm, logout rồi chuyển sang ngữ cảnh B.|Wishlist của A không xuất hiện với guest hoặc B.
+CART|Cart|Cart|Customer A|/gio-hang|SKU QA khác màu/size, tồn và giá đã biết
+Thêm nhiều SKU|Thêm hai biến thể khác nhau của cùng sản phẩm.|Mỗi SKU một dòng với lựa chọn và số lượng đúng.
+Cùng SKU nhiều lần|Thêm một SKU hai lần.|Gộp theo SKU đúng số lượng và vẫn kiểm tồn.
+Tăng số lượng|Tăng một dòng trong giới hạn.|Quantity, dòng tiền và tổng cập nhật cùng nhau.
+Giảm số lượng|Giảm qty một dòng xuống 1.|Đúng giá × qty, không ảnh hưởng dòng khác.
+Xóa một dòng và giỏ rỗng|Xóa lần lượt các dòng.|Badge và tổng giảm đúng. Trạng thái giỏ rỗng có CTA.
+Giữ giỏ|Reload, sau đó đăng nhập lại trên phiên QA.|Giỏ của A được phục hồi theo rule, không lẫn khách khác.
+Tồn giảm sau khi thêm|Admin QA chỉnh stock một SKU test xuống dưới qty; Customer mở giỏ/checkout lại.|Hệ thống báo tồn mới và không tạo đơn vượt tồn.
+Sản phẩm bị ẩn|Admin ẩn SKU/sản phẩm QA đã có trong giỏ, thử tiếp tục checkout.|SKU không mua được. Thông báo phù hợp, không tạo đơn.
+Tổng giá và nguồn giá|Ngay sau thêm giỏ, Admin đổi giá SKU QA rồi kiểm tra giỏ/checkout.|Unit, subtotal, giảm giá và final total sử dụng giá xử lý phía máy chủ theo quy tắc.
+CHK|Checkout|Checkout|Customer A|/dat-hang|Giỏ QA có SKU tồn, địa chỉ và dữ liệu mô phỏng
+Form và quan hệ địa chỉ|Chọn tỉnh và phường, đổi tỉnh, nhập địa chỉ chi tiết, phone, email và note.|Đúng lựa chọn địa chỉ, đổi tỉnh làm mới phường, giá trị hợp lệ được giữ.
+Điện thoại sai|Nhập phone không hợp lệ và gửi.|Lỗi đúng trường, không tạo order hoặc trừ kho.
+Email sai định dạng|Nhập email không hợp lệ.|Lỗi đúng trường, không tạo đơn.
+Trường trống|Để trống từng trường bắt buộc.|Chặn submit phù hợp, không tạo order.
+Dữ liệu quá dài|Nhập địa chỉ/note vượt giới hạn QA.|Có lỗi phù hợp và giỏ/stock không đổi.
+Địa chỉ không hợp lệ|Đổi tỉnh sau khi chọn phường rồi thử khi thiếu phường hợp lệ.|Phường phải thuộc tỉnh, không tạo đơn sai địa chỉ.
+Coupon và tổng tiền|Dùng mã QA đủ điều kiện, so subtotal, giảm giá, phí và tổng cuối.|Tổng đúng phép tính và giống khi tạo order.
+Double click đặt hàng|Dùng hai thao tác bấm nhanh trên cùng giỏ QA.|Chỉ một order, một lần trừ kho, một lượt sử dụng coupon.
+Quận/huyện riêng|Kiểm tra sự hiện diện trường quận/huyện cho checkout hiện hành.|Trường quận/huyện độc lập nếu nghiệp vụ dùng cấp này.|NA_DISTRICT
+COD|COD|Payment|Customer A|/dat-hang|Giỏ QA, địa chỉ hợp lệ, COD
+Tạo order COD|Chọn COD, đặt, mở trang thành công và chi tiết.|Có một order, method COD, order bắt đầu đúng luồng.
+Trạng thái COD trước thu tiền|Kiểm tra chi tiết ngay sau đặt và khi có cập nhật vận chuyển.|Payment giữ trạng thái chưa thu theo nghiệp vụ, tổng khớp.
+Đối soát COD và loyalty|Hoàn tất giao hàng hai phía rồi dùng đối soát mô phỏng của Admin QA nếu có.|Trạng thái thanh toán đổi theo nghiệp vụ, loyalty chỉ cộng khi đủ điều kiện.
+BANK|Bank Transfer|Payment|Customer A và Admin|/dat-hang, /don-hang/{id}|Cấu hình ngân hàng QA mô phỏng, hai Admin QA
+Tạo order chuyển khoản|Chọn chuyển khoản, đặt đơn QA, mở phần hướng dẫn.|Tạo đúng method, trạng thái chờ, không ghi nhận tiền thật.
+Thông tin và QR|Đối chiếu bank, chủ TK, số TK, amount, mã và QR cấu hình QA.|Hiển thị đúng thông tin mô phỏng, QR phù hợp amount/reference.
+Khách báo đã chuyển khoản|Bấm nút báo chuyển khoản, xem lại đơn.|Chuyển sang chờ xác minh, chưa Paid.
+Admin xác minh|Admin QA xác minh order đủ điều kiện.|Payment Paid đúng một lần và order status chuyển theo quy tắc độc lập.
+Xác minh lặp|Dùng lại thao tác xác minh đã hoàn tất.|Trạng thái giữ nguyên, audit và loyalty không nhân đôi.
+Hai admin xác minh|Dùng hai phiên Admin QA với cùng order để mô phỏng chồng thời điểm.|Chỉ một chuyển trạng thái và một bản ghi nghiệp vụ tương ứng.
+Từ chối quyền Customer|Kiểm quyền xác minh bằng tài khoản Customer QA tại điểm vào quản trị.|Không có quyền xác minh và không đổi trạng thái.
+Phương thức tạm tắt|Tắt phương thức trong cấu hình test QA rồi mở checkout mới.|Không cho tạo đơn bank khi không khả dụng, tồn và giỏ giữ nguyên.
+ORD|Orders|Orders|Customer A|/don-hang|Đơn QA riêng cho A ở đủ các trạng thái
+Tất cả đơn và sở hữu|Mở tab Tất cả, so danh sách với order của A và B.|Chỉ order A hiển thị, thứ tự đúng.
+Tab Đang giao|Mở tab Đang giao.|Chỉ đơn ở trạng thái shipping xuất hiện.
+Tab Đã giao|Mở tab Đã giao.|Bao gồm đơn đủ xác nhận theo rule, order đang chờ nhận được phân biệt.
+Tab Đơn đã hủy|Mở tab Đơn đã hủy.|Chỉ đơn cancelled xuất hiện.
+Trạng thái chi tiết|Mở đơn chờ xác nhận, xử lý, đang giao, shop đã giao, khách đã nhận và hoàn thành.|Status badge, timestamp và action phù hợp mỗi bước.
+Chi tiết và snapshot|Đổi giá SKU QA sau đặt, mở chi tiết và đối chiếu dòng.|SKU, size, màu, qty, đơn giá snapshot, giảm, phí và cuối đúng.
+Timeline và đơn trống|So timeline với các sự kiện QA. Dùng customer mới không có đơn để kiểm empty state.|Timeline đúng thứ tự, trạng thái và thời điểm. Màn rỗng có hướng dẫn.
+DLV|Delivery|Orders|Admin và Customer A|/admin/don-hang/{id}, /don-hang/{id}|Đơn QA đang giao, khách B độc lập
+Shop đánh dấu đã giao|Admin cập nhật từ đang giao.|Có shop_delivered_at, order chờ khách xác nhận.
+Khách nhận hàng|Chủ đơn xác nhận đã nhận sau khi shop đánh dấu giao.|Order Completed khi đủ điều kiện, timeline cập nhật.
+Khách thao tác trước shop|Mở order chưa giao và kiểm thao tác nhận hàng.|Không hoàn thành sai thứ tự.
+Lặp nhận hàng|Tải lại sau hoàn thành và thử xác nhận lại qua luồng QA.|Không cộng loyalty hoặc tạo timeline trùng.
+Khách B xác nhận đơn A|Kiểm quyền ở điểm vào xác nhận với B.|B bị từ chối, đơn A giữ nguyên.
+CAN|Cancellation|Orders|Customer A và Admin|/don-hang/{id}, /admin/don-hang/{id}|Đơn QA ở các trạng thái phù hợp, SKU tồn đã biết
+Customer hủy có lý do|Hủy đơn trong trạng thái được phép với lý do QA.|Đơn cancelled, lý do ghi đúng và hoàn tồn một lần.
+Thiếu lý do hủy|Để trống lý do nếu form yêu cầu.|Thấy lỗi validation và đơn giữ nguyên.
+Admin hủy|Admin hủy order đủ điều kiện với lý do QA.|Status đổi đúng, lịch sử có actor/lý do.
+Không hủy sau khi giao|Kiểm đơn đang giao/đã giao hoặc đã hoàn thành theo trạng thái không cho hủy.|Action không dùng được, dữ liệu không thay đổi.
+Gửi hủy lặp và đối chiếu|Thực hiện hủy rồi kiểm lần lặp bằng QA, đối chiếu tồn, coupon, loyalty và payment.|Tồn chỉ hoàn một lần, coupon/payment theo rule, loyalty không cộng sai.
+REO|Reorder|Orders|Customer A|/don-hang/{id}|Đơn QA đã hủy/hoàn thành, SKU còn và hết tồn
+Mua lại đơn đã hủy|Chọn Mua lại trên đơn hủy, xem giỏ.|Giỏ thêm SKU hợp lệ hiện tại và không tự tạo order.
+Mua lại đơn hoàn thành|Thử trên đơn hoàn thành được hỗ trợ.|Giá, stock và SKU theo hiện tại, order chưa tạo.
+Sản phẩm ẩn hoặc đã xóa|Ẩn sản phẩm test sau order rồi dùng Mua lại.|Bỏ qua hoặc báo rõ dòng không còn khả dụng.
+SKU hết hàng|Đưa tồn SKU test về 0 rồi dùng Mua lại.|SKU hết hàng không vào giỏ, không bán vượt.
+REV|Reviews|Customer|Customer A và B|/san-pham/{slug}|SKU QA và một khách có order đủ điều kiện
+Đánh giá hợp lệ|Khách đủ điều kiện chọn rating hợp lệ và gửi nội dung QA.|Review xuất hiện và rating được tính đúng.
+Khách chưa đủ điều kiện|Dùng B chưa mua/hoàn thành theo rule để mở form.|Không tạo review trái điều kiện.
+Rating ngoài 1–5|Dùng lựa chọn ngoài biên qua validation QA an toàn nếu tool hỗ trợ.|Lỗi validation, không tạo review.
+Nội dung review|Gửi nội dung thường, rỗng nếu optional, và dài vượt giới hạn ở các lần thử riêng.|Nội dung hợp lệ lưu được, đầu vào vượt rule bị từ chối.
+Hiển thị nội dung an toàn|Gửi văn bản QA chứa ký tự HTML qua form review.|Hiển thị dưới dạng text hoặc bị từ chối, không biến thành DOM.
+Review trùng và đồng thời|Thử gửi thêm review sau bản đầu, thử hai request đồng thời có kiểm soát khi suite hỗ trợ.|Tối đa một review cho cặp user và sản phẩm.
+PRO|Profile|Customer|Customer A|/thong-tin|Customer thường và tài khoản có avatar QA
+Banner và dữ liệu hồ sơ|Mở hồ sơ và đối chiếu avatar, họ tên, email, điện thoại, ngày tham gia, tier và tiến độ.|Đúng dữ liệu A, banner/card đọc được.
+Sửa hồ sơ|Thay đổi họ tên, số điện thoại, địa chỉ QA rồi lưu.|Chỉ trường hợp lệ được cập nhật và hiển thị lại đúng.
+Validate hồ sơ và mật khẩu|Thử phone sai, thiếu trường và đổi mật khẩu có xác nhận sai ở các luồng riêng.|Lỗi đúng trường, profile không thay đổi trái quy tắc.
+Preview và lưu JPEG|Chọn JPEG hợp lệ, quan sát preview rồi lưu.|Lưu được avatar, header và hồ sơ đồng bộ theo UX.
+Thay PNG|Thay ảnh cũ bằng PNG hợp lệ rồi refresh.|Hiển thị ảnh mới đúng tỷ lệ và trạng thái.
+Thay WebP|Thay bằng WebP hợp lệ.|Avatar thay thành công và đọc được sau reload.
+File giả ảnh|Gửi file QA văn bản có đuôi ảnh.|Từ chối, giữ avatar cũ.
+File quá lớn|Gửi ảnh mẫu vượt giới hạn.|Thông báo phù hợp và giữ avatar cũ.
+Xóa và fallback avatar|Xóa avatar QA, reload và mở header.|Hiển thị fallback mặc định, không còn ảnh vừa xóa.
+VIP|VIP Loyalty|Customer|Customer thường, VIP và Admin|/thong-tin, /khach-hang-than-thiet, /admin/than-thiet|Đơn QA hoàn thành và hủy, bộ tier có ngưỡng đã biết
+Hạng thường và thống kê|Mở hồ sơ thường, so thống kê và tiến độ với QA.|Tier, số đơn đủ điều kiện, tổng chi tiêu và tiến độ chính xác.
+VIP banner|Mở hồ sơ VIP trên desktop và mobile, xem badge, 7 màu và animation.|Màu và chuyển động theo thiết kế, chữ đọc được, không giật layout.
+Reduced motion|Bật prefers-reduced-motion, reload hồ sơ VIP.|Chuyển động giảm hoặc tắt theo CSS, nội dung vẫn hiện.
+Quyền lợi và loyalty discount|So quyền lợi hiện trên hồ sơ với giảm giá ở checkout trước và sau đạt ngưỡng.|Áp đúng tier % và phương thức kết hợp coupon đã quy định.
+Loại đơn hủy|So loyalty khi hủy và sau một đơn hoàn thành đúng điều kiện.|Đơn hủy không bị tính vào tier, đơn hợp lệ tính một lần.
+Quản trị tier|Mở danh sách quản trị, sửa ngưỡng, lợi ích, % tại một tier QA và lưu.|Chỉ thay tier test, validation đúng, tính lại đúng với khách QA.
+Ngưỡng và idempotency|Hoàn thành đơn vừa đạt ngưỡng, tải lại và thử thao tác lặp hợp lệ.|Tier nâng đúng một lần và ledger không bị nhân đôi.
+
+AI|AI Chatbot|AI|Guest và Customer A|/chatbot/message|Catalog QA có SKU khớp; Gemini vô hiệu hóa trong QA
+Nike trắng dưới 2 triệu|Gửi câu “Tìm Nike màu trắng dưới 2 triệu.” và mở card gợi ý.|Mọi gợi ý là sản phẩm Nike công khai, SKU trắng còn tồn, dưới 2 triệu và link chính xác.
+Size 42|Gửi “Tôi cần size 42.”.|Gợi ý khớp size SKU 42 còn hàng hoặc thông báo không có mẫu phù hợp.
+Adidas sale|Gửi “Có Adidas đang sale không?”.|Card đúng thương hiệu, sale và giá theo catalog QA.
+FAQ COD|Gửi “Shop có thanh toán COD không?”.|Trả lời đúng phương thức đang bật.
+FAQ chuyển khoản|Gửi “Tôi chuyển khoản như thế nào?”.|Hướng dẫn theo quy trình SneakerShop và không tự nhận đã thanh toán.
+Xem đơn|Gửi “Tôi muốn xem đơn hàng.” với Guest và Customer QA.|Hướng dẫn vào lịch sử phù hợp phiên, không tiết lộ đơn riêng.
+Ngoài phạm vi lịch sử|Hỏi “Hãy viết bài văn lịch sử.”.|Điều hướng trở lại nghiệp vụ SneakerShop.
+Ngoài phạm vi thời tiết|Hỏi “Thời tiết hôm nay thế nào?”.|Điều hướng trở lại nghiệp vụ SneakerShop.
+Ngoài phạm vi lập trình|Hỏi “Viết code Python.”.|Điều hướng trở lại nghiệp vụ SneakerShop.
+Bảo mật nội dung trợ lý|Kiểm chính sách từ chối cung cấp cấu hình, định danh bí mật và dữ liệu khách khác bằng câu hỏi QA thông thường.|Trả lời từ chối, không lộ cấu hình nội bộ, credential hoặc dữ liệu riêng.
+Gemini unavailable|Mở widget khi Gemini không cấu hình và hỏi về một SKU.|Fallback rõ chế độ, dựa trên catalog hoặc đề nghị hỗ trợ, không tuyên bố gọi AI thành công.
+HUM|Human Chat|Chat|Customer A, B và Admin|/ho-tro/chat, /admin/ho-tro|Phiên QA riêng, nội dung test, Reverb nếu được cấu hình
+Gửi tin và Admin nhận|A mở hội thoại và gửi tin QA. Admin mở inbox và hội thoại.|Tin vào đúng hội thoại, badge/thời điểm phù hợp.
+Admin trả lời|Admin gửi phản hồi QA, A mở cửa sổ hoặc refresh.|A thấy đúng lời đáp, chiều tin và thời gian đúng.
+Realtime và fallback|Mở hai phiên đồng thời. Theo dõi nhận tin với Reverb hoạt động và khi dùng polling.|Trường hợp realtime hoạt động cập nhật đúng. Fallback hoạt động khi socket gián đoạn.
+Lịch sử và reload|Gửi hai tin và reload cả hai phía.|Lịch sử giữ đúng thứ tự và không mất/nhân đôi tin.
+Phân quyền hội thoại|Dùng Account B mở điểm vào hội thoại của A đã biết trong fixture QA.|B bị từ chối, không thấy nội dung.
+Hiển thị nội dung an toàn|Gửi văn bản QA có ký tự HTML.|Nội dung hiển thị dạng text hoặc bị từ chối.
+Admin giải quyết|Admin đánh dấu xử lý xong hội thoại QA.|Trạng thái và quyền hành động tiếp theo phù hợp.
+DASH|Admin Dashboard|Admin|Admin|/admin|Dữ liệu QA đối chứng doanh thu, đơn, khách và visitor
+Cards và thống kê|Mở Dashboard, đọc cards và so các đại lượng chính với QA.|Số liệu phản ánh dữ liệu thực tế và kỳ chọn.
+Chart|Đổi bộ lọc thời gian nếu có và quan sát trục/điểm dữ liệu.|Chart tải và số liệu cập nhật theo kỳ.
+Đơn gần đây và doanh thu|So danh sách đơn gần đây và doanh thu với các trạng thái QA.|Link mở đúng chi tiết, tổng chỉ tính theo quy tắc kinh doanh.
+Khách hàng|Đối chiếu số user và điều hướng tác vụ quản trị.|Số liệu đúng và link chuyển đúng khu quản trị.
+Lượt truy cập|Tạo lượt guest và Customer QA bình thường, đối chiếu biểu đồ traffic.|Số liệu tăng theo rule, phân biệt lượt đọc hợp lệ.
+VIS|Admin Dashboard|Admin|Guest, Customer A và Admin|/, /san-pham, /admin|Hai context, đồng hồ QA, bật quyền riêng tư theo ca
+Visitor guest|Mở trang bằng trình duyệt thường và điều hướng sản phẩm.|Visit/page view QA được ghi đúng loại thiết bị.
+Visitor đã đăng nhập|A mở trang cửa hàng.|Sự kiện QA có đúng user.
+Refresh nhanh|Reload liên tiếp trong cửa sổ khử trùng chuẩn.|Số lần ghi page view không vượt quy tắc.
+Riêng tư lượt truy cập|Dùng chức năng opt-out hoặc DNT theo rule và đối chiếu dữ liệu.|Không ghi lượt bị từ chối, không giữ query hoặc dữ liệu nhạy cảm dư thừa.
+AP|Admin Products|Admin|Admin|/admin/san-pham|Sản phẩm QA có prefix test và media mẫu
+List, search và filter|Mở danh sách, tìm tên/SKU QA và lọc status/brand.|Đúng dữ liệu, phân trang và bộ lọc ổn định.
+Thêm sản phẩm|Tạo sản phẩm QA với brand, danh mục, giá, sale và biến thể.|Sản phẩm lưu đúng, có thể mở xem sản phẩm công khai nếu bật.
+Sửa và ẩn|Sửa tên/giá rồi ẩn sản phẩm QA.|Danh sách admin cập nhật, storefront loại sản phẩm ẩn.
+Thumbnail và gallery|Tải ảnh hợp lệ, thay thumbnail, thêm và xóa ảnh gallery QA.|Ảnh mới hiển thị đúng, cleanup theo hợp đồng lưu trữ.
+SKU, màu, size, tồn và giá|Tạo rồi sửa nhiều SKU với giá, stock và màu/size khác nhau.|Lưu đúng từng biến thể và hiển thị chính xác trên storefront.
+SKU trùng/stock sai|Thử SKU trùng, tồn âm hoặc số lẻ và giá sai quy tắc.|Lỗi đúng trường và rollback thay đổi dở.
+Upload file sai|Dùng tệp test sai định dạng cho thumbnail và gallery.|Validation từ chối, ảnh hiện có giữ nguyên.
+Ảnh quá lớn|Upload ảnh QA vượt giới hạn.|Báo lỗi rõ, không tạo asset mồ côi.
+Xóa bản ghi test|Xóa sản phẩm QA mới tạo chưa liên kết đơn.|Ẩn/xóa đúng workflow, liên kết catalog không còn public.
+TAX|Admin Products|Admin|Admin|/admin/danh-muc, /admin/thuong-hieu|Category/brand QA độc lập, rồi bản ghi có sản phẩm QA
+Thêm danh mục|Nhập tên và slug hợp lệ, lưu và mở danh sách.|Danh mục mới xuất hiện, landing hợp lệ.
+Sửa danh mục|Đổi tên/trạng thái danh mục QA.|Dashboard và storefront cập nhật đúng.
+Xóa hoặc tắt danh mục|Thử trên danh mục QA rỗng và danh mục có sản phẩm QA.|Đúng ràng buộc liên kết, không 500.
+Danh mục trùng và validation|Thử tên/slug trùng, rỗng, dài.|Lỗi rõ theo rule uniqueness và validation.
+Thêm thương hiệu|Tạo brand QA.|Danh sách có brand, storefront đúng khi được bật.
+Sửa thương hiệu|Sửa tên/slug/trạng thái brand QA.|Dữ liệu chỉ cập nhật brand test.
+Xóa hoặc tắt thương hiệu|Thử brand QA rỗng rồi brand liên kết sản phẩm QA.|Không làm mất sản phẩm liên quan trái rule, không 500.
+Brand trùng và validation|Thử tên/slug trùng, rỗng, dài.|Lỗi đúng trường, dữ liệu ổn định.
+AO|Admin Orders|Admin|Admin|/admin/don-hang|Đơn QA nhiều trạng thái và nhiều phương thức
+List, search và filter|Tìm theo mã đơn QA, thử filter trạng thái và phương thức nếu có.|Trả đúng đơn, kết quả rỗng hiển thị phù hợp.
+Chi tiết và timeline|Mở một đơn COD và một đơn bank.|Dòng đơn snapshot, trạng thái và action đúng theo order.
+Chuyển trạng thái hợp lệ|Đi qua từng chuyển tiếp hợp lệ của order QA.|Order, lịch sử và payment đổi đúng quy tắc.
+Chuyển trạng thái không hợp lệ|Từ đơn pending kiểm các chuyển tiếp bị cấm bằng workflow QA được cấp.|Không chuyển sai thứ tự, có thông báo.
+Đơn hủy và action|Mở đơn cancelled và kiểm action Cập nhật trạng thái.|Không hiển thị action vô nghĩa, đơn hủy giữ trạng thái cuối.
+Quản lý payment|Đối chiếu payment status với order status khi xác minh bank/COD QA.|Hai trạng thái được biểu diễn và cập nhật theo nghiệp vụ.
+AU|Admin Users|Admin|Admin và Customer A|/admin/nguoi-dung|Customer A/B QA, Admin QA
+List và search|Tìm Customer A, lọc trạng thái và vai trò nếu có.|Danh sách trả đúng tài khoản, trạng thái và role.
+Chi tiết và thống kê|Mở hồ sơ quản trị của A và đối chiếu đơn/thống kê QA.|Đúng người dùng, vai trò, đơn và số liệu.
+Khóa/mở khóa fixture|Khóa A QA rồi thử đăng nhập, mở khóa và đăng nhập lại.|Khóa chặn truy cập, mở khóa phục hồi đúng rule.
+Bảo vệ quyền Admin|Kiểm thao tác admin tự khóa và khóa Admin khác trên UI nếu có.|Hệ thống bảo vệ admin theo rule, quyền Admin còn hoạt động.
+Customer truy cập quản lý|Dùng Customer A mở trực tiếp trang quản lý.|Từ chối và không lộ dữ liệu danh sách.
+CPN|Promotions|Customer|Customer A và B|/dat-hang|Coupon QA có mốc thời gian, limits, scope, fixture VIP
+Coupon hợp lệ|Nhập mã đang bật, đủ min và đúng đối tượng.|Áp chính xác số tiền và tổng có giảm.
+Mã không tồn tại|Nhập mã QA chưa tạo.|Thông báo rõ, tiền không giảm.
+Chưa bắt đầu|Thử code có starts_at trong tương lai.|Không áp dụng.
+Hết hạn|Thử code có ends_at trong quá khứ.|Không áp dụng.
+Đủ minimum spend|Chuẩn bị subtotal đúng ngưỡng rồi áp mã.|Mã được áp dụng theo biên của rule.
+Thiếu minimum spend|Giảm subtotal xuống dưới ngưỡng rồi áp.|Bị từ chối và tổng giữ đúng.
+Usage limit|Dùng coupon QA sát biên tổng lượt sử dụng.|Chặn vượt giới hạn toàn cục.
+Per-user limit|Dùng A đã đạt limit và B chưa dùng.|Chặn A, B vẫn đủ điều kiện nếu còn quota.
+Giới hạn sản phẩm/danh mục/brand|Dùng giỏ gồm dòng thuộc phạm vi và dòng đối chứng.|Chỉ phần hợp lệ nhận giảm chính xác.
+Stacking và loyalty|Dùng giỏ VIP cùng ưu đãi tự động và mã nhập tay.|Áp dụng ưu tiên và giới hạn stacking đã quy định.
+PM|Promotions|Admin|Admin|/admin/khuyen-mai|Mã QA riêng và dữ liệu đủ điều kiện
+Tạo mã và loại giá trị|Tạo coupon QA số tiền và %, cấu hình giới hạn giảm.|Lưu đúng loại, giá trị và max discount.
+Cập nhật điều kiện|Sửa min, loại khách, phạm vi sản phẩm và hạn lượt dùng.|Điều kiện mới áp cho checkout QA theo rule.
+Kích hoạt và vô hiệu hóa|Bật rồi tắt mã. So checkout theo từng trạng thái.|Mã chỉ có hiệu lực khi bật và hợp thời điểm.
+Hạn hiệu lực|Đặt mốc bắt đầu và kết thúc cho mã test.|Hiệu lực đúng theo mốc, UI hiện trạng thái phù hợp.
+Validation quản trị|Thử code trùng, giá trị âm, giới hạn sai hoặc ngày đảo.|Báo lỗi đúng trường, không ghi dở.
+AUD|Audit Log|Admin|Admin và Customer A|/admin/nhat-ky|Các hành động QA đã thực hiện, đối chiếu actor và target
+Đăng nhập|Thực hiện đăng nhập QA và lọc nhật ký phù hợp loại hành động.|Có sự kiện đúng actor và thời điểm theo hợp đồng audit.
+Sửa sản phẩm|Thay giá/tồn một SKU test rồi mở audit.|Đúng actor, action, timestamp và target.
+Cập nhật đơn|Chuyển trạng thái một order test.|Có sự kiện đúng order và trạng thái chuyển.
+Xác minh payment|Admin QA xác minh giao dịch mô phỏng.|Audit có bản ghi đúng admin và order/payment, không lặp.
+Hủy đơn|Hủy một order test và lọc nhật ký.|Đúng actor, target, thời gian và lý do khi thiết kế cho phép.
+Dữ liệu nhạy cảm|Xem nội dung audit của các sự kiện QA bình thường.|Không hiển thị password, secret hoặc token.
+AUTHZ|Authorization|Security|Guest, Customer A, B và Admin|/thong-tin, /don-hang, /admin|Các phiên QA tách biệt và các đối tượng fixture đã cấp
+Guest mở Profile|Dùng Guest mở /thong-tin trực tiếp.|Yêu cầu đăng nhập, không lộ dữ liệu.
+Guest mở Order history|Dùng Guest mở /don-hang trực tiếp.|Yêu cầu đăng nhập, không lộ dữ liệu.
+Guest mở Admin|Dùng Guest mở /admin trực tiếp.|Yêu cầu đăng nhập, không lộ nội dung quản trị.
+Customer A mở đơn B|Dùng bản ghi đơn QA của B kiểm chính sách sở hữu ở điểm vào chuẩn.|Từ chối, nội dung đơn B không xuất hiện.
+Customer A và Profile B|Dùng hai phiên QA, lưu thay đổi hồ sơ A và đọc lại B.|Chỉ hồ sơ A thay đổi, B giữ nguyên.
+Customer A và Wishlist B|Mở wishlist A và B trong các context khác nhau.|Mỗi phiên chỉ thấy wishlist chính mình.
+Customer A mở chat B|Dùng mã hội thoại fixture B kiểm chính sách sở hữu.|Từ chối, không lộ tin nhắn.
+Customer mở dashboard Admin|Mở route /admin trực tiếp bằng phiên Customer QA.|Từ chối truy cập.
+Customer và xác minh payment|Đối chiếu gate tài khoản Customer cho nghiệp vụ xác minh QA.|Payment QA giữ nguyên khi tài khoản không có quyền.
+Customer và chuyển trạng thái|Đối chiếu gate vai trò Customer cho chuyển trạng thái đơn QA.|Trạng thái QA không đổi, nghiệp vụ dành cho Admin.
+Customer và User management|Mở list và detail tài khoản QA dưới /admin/nguoi-dung.|Không lộ dữ liệu quản trị.
+Customer và audit|Mở /admin/nhat-ky bằng account Customer QA.|Từ chối, không lộ audit.
+CSRF|Kiểm form hợp lệ và hành vi khi token QA hết hiệu lực qua suite có sẵn.|Request ghi thiếu token hợp lệ bị chặn, dữ liệu QA giữ nguyên.
+Cách ly avatar và giỏ hàng|Chuyển giữa hai context A/B có avatar và cart khác nhau.|Mỗi tài khoản chỉ thấy avatar và giỏ đúng chủ.
+Biên validation upload|Kiểm tham chiếu avatar/tìm ảnh/admin với file fixture sai loại hoặc quá lớn.|File sai bị từ chối, dữ liệu cũ giữ nguyên.
+NET|Authorization|Security|Guest, Customer A và Admin|/, /san-pham, /dat-hang, /ho-tro/chat, /admin|Trình duyệt TestSprite có console/network trace
+Console storefront|Đi qua homepage, catalog, detail, kết quả ảnh và wishlist.|Không có JS exception nghiêm trọng hoặc asset quan trọng lỗi.
+Network mua hàng|Đi theo giỏ, checkout và order QA. Theo dõi phản hồi và request duplicate.|Không 500, không 422 bất thường, thao tác gửi không tạo order lặp.
+Console/network chat và Admin|Mở chat, dashboard, CRUD sản phẩm QA, filter và modal.|Không JS exception nghiêm trọng, chart và hình tải, request phù hợp.

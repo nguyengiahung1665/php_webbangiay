@@ -1,0 +1,66 @@
+[
+  {
+    "id": "TC_AU_001",
+    "viewport": "1440x900",
+    "steps": "Đọc ID và vai trò ở trang 1 và 2, đối chiếu giá trị và cột với MySQL.",
+    "observed": "{\"columns\":[\"ID\",\"TÊN\",\"EMAIL\",\"SĐT\",\"ĐỊA CHỈ\",\"ADMIN\",\"NGÀY TẠO\"],\"pageOne\":15,\"pageTwo\":15,\"rolesMatched\":30,\"defect\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:03:24.677421+00:00"
+  },
+  {
+    "id": "TC_AU_002",
+    "viewport": "1440x900",
+    "steps": "Bấm link trang 2 trên UI rồi đối chiếu kích thước, ID trùng và thứ tự ngày tạo của hai trang.",
+    "observed": "{\"pageOne\":15,\"pageTwo\":15,\"overlap\":[],\"descending\":true,\"latestFirst\":true,\"sameTimestamp\":false,\"defect\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:03:24.677421+00:00"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_HISTORY_ADMIN",
+    "viewport": "1440x900",
+    "steps": "Mở đúng đơn chứa sản phẩm đã xóa mềm và so người nhận, snapshot và lựa chọn trạng thái với MySQL.",
+    "observed": "{\"orderId\":42,\"recipientMatched\":true,\"originalSku\":\"UI-SKU-1440-1795229845979\",\"size\":\"42\",\"color\":\"Black\",\"total\":529999,\"current\":\"pending\",\"statuses\":[\"cancelled\",\"completed\",\"pending\",\"processing\"],\"choices\":[\"processing\",\"cancelled\"],\"deletedProduct\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:03:24.677421+00:00"
+  },
+  {
+    "id": "TC_AC_002",
+    "viewport": "1440x900",
+    "steps": "Tạo danh mục bằng form, tìm mục vừa tạo và mở đường dẫn storefront hoạt động.",
+    "observed": "{\"created\":true,\"rowCount\":1,\"publicHttp\":200,\"path\":\"/danh-muc/qa-category-5230155826\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:03:24.677421+00:00"
+  },
+  {
+    "id": "TC_AB_002",
+    "viewport": "1440x900",
+    "steps": "Tạo thương hiệu bằng form, tìm mục vừa tạo và mở đường dẫn storefront hoạt động.",
+    "observed": "{\"created\":true,\"rowCount\":1,\"publicHttp\":200,\"path\":\"/thuong-hieu/qa-brand-5230155826\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:03:24.677421+00:00"
+  },
+  {
+    "id": "TC_AC_003",
+    "viewport": "1440x900",
+    "steps": "Kiểm mục hoạt động có sản phẩm trong bộ lọc, sửa tên, đối chiếu sau tải lại, ẩn rồi kiểm shop.",
+    "observed": "{\"visibleBefore\":true,\"updatedLabel\":true,\"visibleAfterHide\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:03:24.677421+00:00"
+  },
+  {
+    "id": "TC_AB_003",
+    "viewport": "1440x900",
+    "steps": "Kiểm mục hoạt động có sản phẩm trong bộ lọc, sửa tên, đối chiếu sau tải lại, ẩn rồi kiểm shop.",
+    "observed": "{\"visibleBefore\":true,\"updatedLabel\":true,\"visibleAfterHide\":false}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:03:24.677421+00:00"
+  },
+  {
+    "id": "TC_CHK_004",
+    "viewport": "390x844",
+    "steps": "Bỏ trống lần lượt tên, điện thoại, địa chỉ và thử email lỗi. Đọc validation và số đơn trước sau.",
+    "observed": "{\"hits\":[{\"field\":\"full_name\",\"http\":422},{\"field\":\"phone\",\"http\":422},{\"field\":\"address_detail\",\"http\":422},{\"field\":\"email\",\"http\":422}],\"keptValidFields\":true,\"ordersBefore\":0,\"ordersAfter\":0}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:03:24.677421+00:00"
+  }
+]

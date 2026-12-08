@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Demo OCR wrong amount",
+    "result": "passed",
+    "details": {
+      "engine": "Windows.Media.Ocr (QA adapter)",
+      "status": "awaiting_transfer",
+      "home": false
+    }
+  },
+  {
+    "name": "Demo OCR wrong reference",
+    "result": "passed",
+    "details": {
+      "engine": "Windows.Media.Ocr (QA adapter)",
+      "status": "awaiting_transfer",
+      "home": false
+    }
+  },
+  {
+    "name": "Demo OCR valid receipt",
+    "result": "passed",
+    "details": {
+      "engine": "Windows.Media.Ocr (QA adapter)",
+      "status": "paid",
+      "home": true
+    }
+  }
+]

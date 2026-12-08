@@ -1,0 +1,882 @@
+﻿Sheet,Mã TC,Công cụ,Fixture/viewport,Bước thực sự đã chạy,Kết quả quan sát,Bằng chứng,Trạng thái
+Trang chủ,TC_HOME_001,Playwright / Chromium,"8091 · 24 sản phẩm QA · 1440x900
+8091 · 24 sản phẩm QA · 390x844
+8091 · 24 sản phẩm QA · 320x568",Mở trang chủ; kiểm tiêu đề hiển thị; bấm Mua sắm ngay,"{""http"": 200, ""title"": ""BƯỚC RA. BỨT PHÁ."", ""destination"": ""/san-pham"", ""image"": ""1440x900-home.png""}
+{""http"": 200, ""title"": ""BƯỚC RA. BỨT PHÁ."", ""destination"": ""/san-pham"", ""image"": ""390x844-home.png""}
+{""http"": 200, ""title"": ""BƯỚC RA. BỨT PHÁ."", ""destination"": ""/san-pham"", ""image"": ""320x568-home.png""}","evidence/smoke.json mục 1 | evidence/1440x900-home.png
+evidence/smoke.json mục 3 | evidence/390x844-home.png
+evidence/smoke.json mục 5 | evidence/320x568-home.png",Đạt
+Trang chủ,TC_HOME_002,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ","{""examined"": [{""heading"": ""Sản phẩm nổi bật"", ""product"": ""Skechers Uno Stand on Air"", ""width"": 500, ""price"": ""1,950,000₫""}, {""heading"": ""Mới nhất"", ""product"": ""Skechers Go Walk Arch Fit"", ""width"": 554, ""price"": ""2,590,000₫""}, {""heading"": ""Sản phẩm đang sale"", ""product"": ""Skechers Uno Stand on Air"", ""width"": 500, ""price"": ""1,950,000₫""}, {""heading"": ""Đang được săn đón"", ""product"": ""Puma Velocity Nitro 3"", ""width"": 840, ""price"": ""2,610,000₫""}, {""heading"": ""Bán chạy nhất"", ""product"": ""Puma Velocity Nitro 3"", ""width"": 840, ""price"": ""2,610,000₫""}], ""detail"": ""/san-pham/skechers-uno-stand-on-air""}","evidence/catalog.json mục 1
+evidence/catalog.json mục 10
+evidence/catalog.json mục 15",Đạt
+Trang chủ,TC_HOME_003,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Bấm liên kết category trên homepage QA; so tập slug với API; mở danh sách trước rồi mở landing theo slug với cùng query
+Bấm liên kết brand trên homepage QA; so tập slug với API; mở danh sách trước rồi mở landing theo slug với cùng query","{""homepageHttp"": 200, ""landing"": ""/danh-muc/qa-category-12"", ""expected"": [""/san-pham/qa-shoe-12""], ""onClick"": [""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8"", ""/san-pham/qa-shoe-9"", ""/san-pham/qa-shoe-10"", ""/san-pham/qa-shoe-11"", ""/san-pham/qa-shoe-12""], ""unfiltered"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""afterWarm"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""mismatches"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""selected"": [""QA category 12"", ""Tất cả""], ""directQueryHttp"": 200, ""explicitlyFiltered"": [""/san-pham/qa-shoe-12""]}
+{""homepageHttp"": 200, ""landing"": ""/thuong-hieu/qa-brand-18"", ""expected"": [""/san-pham/qa-shoe-18""], ""onClick"": [""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8"", ""/san-pham/qa-shoe-9"", ""/san-pham/qa-shoe-10"", ""/san-pham/qa-shoe-11"", ""/san-pham/qa-shoe-12""], ""unfiltered"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""afterWarm"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""mismatches"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""selected"": [""Tất cả"", ""QA brand 18""], ""directQueryHttp"": 200, ""explicitlyFiltered"": [""/san-pham/qa-shoe-18""]}","evidence/catalog-followup.json mục 1
+evidence/catalog-followup.json mục 2",Không đạt
+Trang chủ,TC_HOME_004,Playwright / Chromium,MySQL QA 3307 · 1440x900,Bấm CTA Sale và Bán chạy trên 8000; đếm các thẻ có giá gạch và đọc tùy chọn sắp xếp,"{""shown"": 12, ""sale"": 12, ""heading"": ""SALE"", ""label"": ""Bán chạy"", ""sort"": ""best_selling""}",evidence/catalog-followup.json mục 3,Đạt
+Trang chủ,TC_HOME_005,Playwright / Chromium,MySQL QA 3307 · 1440x900,Mở server QA 8094 dùng schema MySQL vừa migrate chưa seed; chờ trạng thái rỗng và bấm CTA,"{""http"": 200, ""text"": ""Sản phẩm đang được cập nhật"", ""cards"": 0, ""afterClick"": ""/san-pham""}",evidence/final-ui.json mục 1,Đạt
+Trang chủ,TC_HOME_006,"Playwright / Chromium
+Playwright / Chromium CDP","MySQL QA 3307 · 1440x900
+8000, công khai · 1440x900","Bấm liên kết Đăng ký phần newsletter và theo dõi href giao cho hệ điều hành
+Bấm liên kết đăng ký cuối trang và đọc sự kiện điều hướng Chromium.","{""scheme"": ""mailto:"", ""receiverConfigured"": true, ""subjectConfigured"": true, ""page"": ""/"", ""externalMailClientObserved"": false}
+{""browserEvents"": [{""reason"": ""anchorClick"", ""scheme"": ""mailto:"", ""hasRecipient"": true, ""hasSubject"": true}], ""receiverConfigured"": true, ""subjectConfigured"": true, ""osMailClientObserved"": false}","evidence/catalog.json mục 4
+evidence/mailto.json mục 1",Đạt
+Điều hướng và responsive,TC_UI_001,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Bấm dropdown hãng và link hãng trong header; so SKU hiển thị với API; bấm logo về trang chủ
+Đưa con trỏ vào dropdown hãng, dùng Tab mở link, đối chiếu hãng, sau đó bấm logo","Kết quả lượt kiểm chưa đủ để chốt. The expression evaluated to a falsy value:
+{""dropdownVisible"": true, ""listed"": 12, ""expected"": 10, ""foreign"": 3, ""logoHref"": ""/"", ""defect"": true}","evidence/navigation.json mục 1
+evidence/final-ui.json mục 2",Không đạt
+Điều hướng và responsive,TC_UI_002,Playwright / Chromium,"MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Open/close mobile menu, search, and filter drawer using real clicks
+Mở menu mobile, đóng bằng nút; mở lại và bấm Tất cả sản phẩm","{""viewport"": 390, ""width"": 390}
+{""viewport"": 320, ""width"": 320}
+{""path"": ""/san-pham"", ""width"": 390, ""menuClosedAfterClick"": true}
+{""path"": ""/san-pham"", ""width"": 320, ""menuClosedAfterClick"": true}","evidence/shop.json mục 5
+evidence/shop.json mục 9
+evidence/navigation.json mục 3
+evidence/navigation.json mục 6",Đạt
+Điều hướng và responsive,TC_UI_003,Playwright / Chromium,"MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Open/close mobile menu, search, and filter drawer using real clicks
+Mở tìm kiếm bằng icon, nhập và bấm nút Tìm, đọc các kết quả khớp","{""viewport"": 390, ""width"": 390}
+{""viewport"": 320, ""width"": 320}
+{""search"": ""QA shoe"", ""count"": 12, ""subtitle"": ""Kết quả cho “QA shoe”""}","evidence/shop.json mục 5
+evidence/shop.json mục 9
+evidence/navigation.json mục 4
+evidence/navigation.json mục 7",Đạt
+Điều hướng và responsive,TC_UI_004,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Mở header guest, khách, admin ở ba phiên riêng; bấm menu và đối chiếu các link theo vai trò
+Bấm link tài khoản ở guest, kiểm menu hồ sơ/đơn hàng ở desktop cho khách và admin trong phiên riêng","Kết quả lượt kiểm chưa đủ để chốt. The expression evaluated to a falsy value:
+{""guest"": ""/dang-nhap"", ""b"": [""/thong-tin"", ""/don-hang"", ""/yeu-thich""], ""admin"": [""/thong-tin"", ""/don-hang"", ""/yeu-thich"", ""/admin""]}","evidence/navigation.json mục 9
+evidence/final-ui.json mục 4",Đạt
+Điều hướng và responsive,TC_UI_005,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Rà link footer, mở từng đường web bằng GET, kiểm giao thức liên hệ
+Cuộn footer, đo bốn cột; bấm link nổi bật và kiểm liên hệ có tel/mailto","{""links"": [{""text"": ""Sản phẩm"", ""kind"": ""http"", ""path"": ""/san-pham""}, {""text"": ""Nổi bật"", ""kind"": ""http"", ""path"": ""/san-pham""}, {""text"": ""Khuyến mãi"", ""kind"": ""http"", ""path"": ""/san-pham""}, {""text"": ""Tài khoản"", ""kind"": ""http"", ""path"": ""/dang-nhap""}, {""text"": ""Theo dõi đơn hàng"", ""kind"": ""http"", ""path"": ""/dang-nhap""}, {""text"": ""Email"", ""kind"": ""mailto"", ""path"": null}, {""text"": ""Điện thoại"", ""kind"": ""tel"", ""path"": null}, {""text"": ""Email"", ""kind"": ""mailto"", ""path"": null}], ""broken"": []}
+{""columns"": 4, ""overlap"": false, ""contacts"": 3, ""featured"": 1}","evidence/catalog-followup.json mục 4
+evidence/navigation.json mục 2
+evidence/navigation.json mục 5
+evidence/navigation.json mục 8",Đạt
+Điều hướng và responsive,TC_UI_006,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Dùng Tab chọn bỏ qua điều hướng và Enter, mở báo lỗi giỏ trống với phiên B; dùng bàn phím để đóng toast","{""skipLinkVisible"": true, ""toast"": ""Giỏ hàng trống!"", ""buttonReachable"": true, ""closedByEnter"": true}","evidence/final-ui.json mục 5
+evidence/final-ui.json mục 6
+evidence/final-ui.json mục 8",Đạt
+Đăng nhập và đăng xuất,TC_LOGIN_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Mở form đăng nhập; kiểm nút, các trường, che mật khẩu và hai liên kết","{""http"": 200, ""links"": 2, ""image"": ""1440x900-login.png"", ""width"": 1440}
+{""http"": 200, ""links"": 2, ""image"": ""390x844-login.png"", ""width"": 390}
+{""http"": 200, ""links"": 2, ""image"": ""320x568-login.png"", ""width"": 320}","evidence/accounts-retry.json mục 1 | evidence/1440x900-login.png
+evidence/accounts-retry.json mục 2 | evidence/390x844-login.png
+evidence/accounts-retry.json mục 5 | evidence/320x568-login.png",Đạt
+Đăng nhập và đăng xuất,TC_LOGIN_002,Playwright / Chromium,MySQL QA 3307 · 390x844,"Tạo phiên Chromium mới, đăng nhập khách có mật khẩu đúng, xem trạng thái header","{""url"": ""/"", ""loggedIn"": ""1"", ""navigation"": 4}",evidence/accounts-retry.json mục 15,Đạt
+Đăng nhập và đăng xuất,TC_LOGIN_003,Playwright / Chromium,MySQL QA 3307 · 390x844,"Mở /admin bằng phiên mới, đi qua form đăng nhập admin rồi xem sidebar","{""destination"": ""/admin"", ""sidebar"": true}",evidence/accounts-retry.json mục 16,Đạt
+Đăng nhập và đăng xuất,TC_LOGIN_004,Playwright / Chromium,MySQL QA 3307 · 390x844,"Thử email và mật khẩu trống, email sai định dạng rồi email hợp lệ với mật khẩu sai; quan sát lỗi và phiên","{""emptyError"": true, ""invalidEmail"": true, ""wrongPasswordError"": true, ""session"": ""guest"", ""clearedPassword"": true}",evidence/accounts-retry.json mục 8,Đạt
+Đăng nhập và đăng xuất,TC_LOGIN_005,Playwright / Chromium,MySQL QA 3307 · 390x844,"Thử email và mật khẩu trống, email sai định dạng rồi email hợp lệ với mật khẩu sai; quan sát lỗi và phiên","{""emptyError"": true, ""invalidEmail"": true, ""wrongPasswordError"": true, ""session"": ""guest"", ""clearedPassword"": true}",evidence/accounts-retry.json mục 8,Đạt
+Đăng nhập và đăng xuất,TC_LOGIN_006,"Playwright / Chromium
+Laravel/PHPUnit + MySQL","MySQL QA 3307 · 390x844
+sneakershop_qa_phpunit_20261121:3307 · transaction fixture
+MySQL QA 3307 · 1440x900","Mở tab mật khẩu, gửi sai mật khẩu cũ, gửi xác nhận lệch rồi gửi hợp lệ. Đăng xuất và thử hai mật khẩu ở phiên mới
+Đăng xuất Laravel rồi truy cập lại đường dẫn được bảo vệ và đăng nhập lại.
+Đăng nhập phiên B mới, bấm Đăng xuất và mở lại /thong-tin","Kết quả lượt kiểm chưa đủ để chốt. page.waitForURL: Timeout 7000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""http://127.0.0.1:8091/thong-tin""
+============================================================
+Session cũ mất quyền và người dùng có thể đăng nhập mới.
+Kết quả lượt kiểm chưa đủ để chốt. {""diagnostic"": ""Không tìm thấy nút đăng xuất ở menu"", ""route"": ""/""}","evidence/accounts-retry.json mục 14
+evidence/laravel-mysql.json · test_logout_invalidates_session_and_user_can_login_again
+evidence/last-checks.json mục 22",Đạt
+Đăng ký,TC_REG_001,Playwright / Chromium,"MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Mở form đăng ký; kiểm toàn bộ trường, xác nhận, nút và link đăng nhập tại viewport mobile","{""fields"": 5, ""width"": 390, ""image"": ""390x844-signup.png""}
+{""fields"": 5, ""width"": 320, ""image"": ""320x568-signup.png""}","evidence/accounts-retry.json mục 3 | evidence/390x844-signup.png
+evidence/accounts-retry.json mục 6 | evidence/320x568-signup.png",Đạt
+Đăng ký,TC_REG_002,Playwright / Chromium,"MySQL QA 3307 · 390x844
+MySQL QA 3307 · 1440x900","Thử mật khẩu 5 ký tự, xác nhận lệch, email fixture đã có; đăng ký mới qua form và kiểm phiên
+Đăng ký QA mới trên form, xác minh phiên và tên ở menu tài khoản","{""observations"": [{""length"": 5, ""matching"": true, ""duplicate"": false, ""accepted"": false}, {""length"": 6, ""matching"": false, ""duplicate"": false, ""accepted"": false}, {""length"": 18, ""matching"": true, ""duplicate"": true, ""accepted"": false}, {""length"": 18, ""matching"": true, ""duplicate"": false, ""accepted"": true}], ""autoLogin"": true}
+{""destination"": ""/"", ""session"": true, ""nameMatchesFixture"": true}","evidence/accounts-retry.json mục 9
+evidence/navigation.json mục 10",Đạt
+Đăng ký,TC_REG_003,Playwright / Chromium,MySQL QA 3307 · 390x844,"Thử mật khẩu 5 ký tự, xác nhận lệch, email fixture đã có; đăng ký mới qua form và kiểm phiên","{""observations"": [{""length"": 5, ""matching"": true, ""duplicate"": false, ""accepted"": false}, {""length"": 6, ""matching"": false, ""duplicate"": false, ""accepted"": false}, {""length"": 18, ""matching"": true, ""duplicate"": true, ""accepted"": false}, {""length"": 18, ""matching"": true, ""duplicate"": false, ""accepted"": true}], ""autoLogin"": true}",evidence/accounts-retry.json mục 9,Đạt
+Đăng ký,TC_REG_004,Playwright / Chromium,MySQL QA 3307 · 390x844,"Thử mật khẩu 5 ký tự, xác nhận lệch, email fixture đã có; đăng ký mới qua form và kiểm phiên","{""observations"": [{""length"": 5, ""matching"": true, ""duplicate"": false, ""accepted"": false}, {""length"": 6, ""matching"": false, ""duplicate"": false, ""accepted"": false}, {""length"": 18, ""matching"": true, ""duplicate"": true, ""accepted"": false}, {""length"": 18, ""matching"": true, ""duplicate"": false, ""accepted"": true}], ""autoLogin"": true}",evidence/accounts-retry.json mục 9,Đạt
+Quên và đặt lại mật khẩu,TC_RESET_001,Playwright / Chromium,"MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Mở form quên mật khẩu và kiểm nút/chiều rộng thật trên mobile,"{""http"": 200, ""width"": 390, ""image"": ""390x844-forgot.png""}
+{""http"": 200, ""width"": 320, ""image"": ""320x568-forgot.png""}","evidence/accounts-retry.json mục 4 | evidence/390x844-forgot.png
+evidence/accounts-retry.json mục 7 | evidence/320x568-forgot.png",Đạt
+Quên và đặt lại mật khẩu,TC_RESET_002,Playwright / Chromium,MySQL QA 3307 · 390x844,"Gửi form quên mật khẩu, lấy message QA trong Mailpit, mở link đúng host, đặt lại, thử mật khẩu cũ và mới
+Gửi form khôi phục, mở mail đúng người nhận, kiểm host, đổi mật khẩu và đối chiếu đăng nhập bằng từng mật khẩu","Kết quả lượt kiểm chưa đủ để chốt. page.waitForNavigation: Timeout 7000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+============================================================
+{""mailpitMessageId"": ""7D64ZqnLxPmSJ9uZ5MAHnA"", ""exactRecipient"": true, ""formOrigin"": ""http://127.0.0.1:8091"", ""formHttp"": 200, ""oldLoginAccepted"": false, ""newLoginAccepted"": true}","evidence/accounts-retry.json mục 18
+evidence/password-flow.json mục 2",Đạt
+Quên và đặt lại mật khẩu,TC_RESET_003,Playwright / Chromium,MySQL QA 3307 · 390x844,Thử địa chỉ email sai định dạng và email QA chưa tồn tại,"{""invalid"": 422, ""unknown"": 302, ""successReported"": false}",evidence/accounts-retry.json mục 17,Đạt
+Quên và đặt lại mật khẩu,TC_RESET_004,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Gửi token giả, token hợp lệ, sau đó dùng lại token đã dùng.",Token giả và token đã dùng bị từ chối; token hợp lệ đổi mật khẩu đúng một lần.,evidence/laravel-mysql.json · test_tc_reg_003_004_reset_003_004_and_password_change,Đạt
+Tìm kiếm và bộ lọc,TC_CAT_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Kiểm ảnh/giá thẻ, năm nhóm bộ lọc; mở và đóng drawer mobile
+Open/close mobile menu, search, and filter drawer using real clicks","{""px"": 800, ""price"": ""900,000₫"", ""name"": ""QA shoe 01"", ""groups"": [""Danh mục"", ""Thương hiệu"", ""Kích cỡ"", ""Màu sắc"", ""Khoảng giá""], ""width"": 1440}
+{""px"": 800, ""price"": ""900,000₫"", ""name"": ""QA shoe 01"", ""groups"": [""Danh mục"", ""Thương hiệu"", ""Kích cỡ"", ""Màu sắc"", ""Khoảng giá""], ""width"": 390}
+{""px"": 800, ""price"": ""900,000₫"", ""name"": ""QA shoe 01"", ""groups"": [""Danh mục"", ""Thương hiệu"", ""Kích cỡ"", ""Màu sắc"", ""Khoảng giá""], ""width"": 320}
+{""viewport"": 390, ""width"": 390}
+{""viewport"": 320, ""width"": 320}","evidence/catalog.json mục 5
+evidence/catalog.json mục 11
+evidence/catalog.json mục 16
+evidence/shop.json mục 5
+evidence/shop.json mục 9",Đạt
+Tìm kiếm và bộ lọc,TC_CAT_002,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng,"[{""term"": ""QA shoe"", ""count"": 12, ""destination"": ""/san-pham""}, {""term"": ""qa-unfindable-zzzt3"", ""count"": 0, ""destination"": ""/san-pham""}]","evidence/catalog.json mục 6
+evidence/catalog.json mục 12
+evidence/catalog.json mục 17",Đạt
+Tìm kiếm và bộ lọc,TC_CAT_003,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Dùng ô tìm kiếm trong header cho từ khóa có kết quả và từ khóa vô nghĩa; bấm đường về khi rỗng,"[{""term"": ""QA shoe"", ""count"": 12, ""destination"": ""/san-pham""}, {""term"": ""qa-unfindable-zzzt3"", ""count"": 0, ""destination"": ""/san-pham""}]","evidence/catalog.json mục 6
+evidence/catalog.json mục 12
+evidence/catalog.json mục 17",Đạt
+Tìm kiếm và bộ lọc,TC_CAT_004,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Bấm link danh mục rồi hãng; giữ cả hai lọc, tra JSON từng PDP hiển thị","{""query"": ""?category=qa-category-1&brand=qa-brand-1"", ""shown"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1""]}",evidence/catalog.json mục 8,Đạt
+Tìm kiếm và bộ lọc,TC_CAT_005,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Tạo fixture phân biệt 2 tổ hợp size/màu, thử SKU tắt và hết hàng.",Kết quả lọc loại trường hợp size/màu nằm ở hai SKU khác nhau. Size/màu từ SKU tắt và hết hàng không vào tập lựa chọn.,evidence/laravel-mysql.json · test_filter_options_and_combinations_use_sellable_product_variants,Đạt
+Tìm kiếm và bộ lọc,TC_CAT_006,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Tạo fixture phân biệt 2 tổ hợp size/màu, thử SKU tắt và hết hàng.",Kết quả lọc loại trường hợp size/màu nằm ở hai SKU khác nhau. Size/màu từ SKU tắt và hết hàng không vào tập lựa chọn.,evidence/laravel-mysql.json · test_filter_options_and_combinations_use_sellable_product_variants,Đạt
+Tìm kiếm và bộ lọc,TC_CAT_007,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,Chạy tìm kiếm kết hợp biên giá bán và kiểm các sản phẩm nằm/ngoài biên.,Sản phẩm sale hợp lệ xuất hiện với giá từ trường sale; sản phẩm ngoài khoảng bị loại.,evidence/laravel-mysql.json · test_search_price_sale_and_sort_keep_working_together,Đạt
+Tìm kiếm và bộ lọc,TC_CAT_008,"Playwright / Chromium
+Laravel/PHPUnit + MySQL","MySQL QA 3307 · 1440x900
+sneakershop_qa_phpunit_20261121:3307 · transaction fixture","Kiểm tập sale và featured theo fixture; kiểm sản phẩm status=0 vắng trong danh sách và PDP trả 404
+Web kết hợp giá, tìm kiếm, sale, thứ tự giá và lọc.","{""sale"": [""alpha"", ""zulu""], ""featured"": [""beta""], ""publicSlugs"": [""alpha"", ""beta"", ""zulu""], ""hiddenHttp"": 404}
+Các assertion về giá sale và thứ tự giá qua. Còn thiếu đối chiếu đầy đủ nổi bật/ẩn và các thứ tự ngoài giá.","evidence/catalog-matrix.json mục 1
+evidence/laravel-mysql.json · test_search_price_sale_and_sort_keep_working_together",Đạt
+Tìm kiếm và bộ lọc,TC_CAT_009,"Playwright / Chromium
+Laravel/PHPUnit + MySQL","MySQL QA 3307 · 1440x900
+sneakershop_qa_phpunit_20261121:3307 · transaction fixture","Chọn đủ năm cách sắp xếp trong select, so thứ tự với dữ liệu giá/bán/ngày fixture và kiểm giữ search
+Web kết hợp giá, tìm kiếm, sale, thứ tự giá và lọc.","{""latest"": [""alpha"", ""beta"", ""zulu""], ""price_asc"": [""zulu"", ""alpha"", ""beta""], ""price_desc"": [""beta"", ""alpha"", ""zulu""], ""name_asc"": [""alpha"", ""beta"", ""zulu""], ""best_selling"": [""beta"", ""alpha"", ""zulu""]}
+Các assertion về giá sale và thứ tự giá qua. Còn thiếu đối chiếu đầy đủ nổi bật/ẩn và các thứ tự ngoài giá.","evidence/catalog-matrix.json mục 2
+evidence/laravel-mysql.json · test_search_price_sale_and_sort_keep_working_together",Đạt
+Tìm kiếm và bộ lọc,TC_CAT_010,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc","{""query"": {""search"": ""QA shoe"", ""size"": ""42"", ""sort"": ""latest"", ""page"": ""2""}, ""pageOne"": [""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8"", ""/san-pham/qa-shoe-9"", ""/san-pham/qa-shoe-10"", ""/san-pham/qa-shoe-11"", ""/san-pham/qa-shoe-12""], ""pageTwo"": [""/san-pham/qa-shoe-13"", ""/san-pham/qa-shoe-14"", ""/san-pham/qa-shoe-15"", ""/san-pham/qa-shoe-16"", ""/san-pham/qa-shoe-17"", ""/san-pham/qa-shoe-18"", ""/san-pham/qa-shoe-19"", ""/san-pham/qa-shoe-20"", ""/san-pham/qa-shoe-21"", ""/san-pham/qa-shoe-22"", ""/san-pham/qa-shoe-23"", ""/san-pham/qa-shoe-24""], ""nextCleared"": true, ""image"": ""1440x900-catalog-page2.png""}
+{""query"": {""search"": ""QA shoe"", ""size"": ""42"", ""sort"": ""latest"", ""page"": ""2""}, ""pageOne"": [""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8"", ""/san-pham/qa-shoe-9"", ""/san-pham/qa-shoe-10"", ""/san-pham/qa-shoe-11"", ""/san-pham/qa-shoe-12""], ""pageTwo"": [""/san-pham/qa-shoe-13"", ""/san-pham/qa-shoe-14"", ""/san-pham/qa-shoe-15"", ""/san-pham/qa-shoe-16"", ""/san-pham/qa-shoe-17"", ""/san-pham/qa-shoe-18"", ""/san-pham/qa-shoe-19"", ""/san-pham/qa-shoe-20"", ""/san-pham/qa-shoe-21"", ""/san-pham/qa-shoe-22"", ""/san-pham/qa-shoe-23"", ""/san-pham/qa-shoe-24""], ""nextCleared"": true, ""image"": ""390x844-catalog-page2.png""}
+{""query"": {""search"": ""QA shoe"", ""size"": ""42"", ""sort"": ""latest"", ""page"": ""2""}, ""pageOne"": [""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8"", ""/san-pham/qa-shoe-9"", ""/san-pham/qa-shoe-10"", ""/san-pham/qa-shoe-11"", ""/san-pham/qa-shoe-12""], ""pageTwo"": [""/san-pham/qa-shoe-13"", ""/san-pham/qa-shoe-14"", ""/san-pham/qa-shoe-15"", ""/san-pham/qa-shoe-16"", ""/san-pham/qa-shoe-17"", ""/san-pham/qa-shoe-18"", ""/san-pham/qa-shoe-19"", ""/san-pham/qa-shoe-20"", ""/san-pham/qa-shoe-21"", ""/san-pham/qa-shoe-22"", ""/san-pham/qa-shoe-23"", ""/san-pham/qa-shoe-24""], ""nextCleared"": true, ""image"": ""320x568-catalog-page2.png""}","evidence/catalog.json mục 7 | evidence/1440x900-catalog-page2.png
+evidence/catalog.json mục 13 | evidence/390x844-catalog-page2.png
+evidence/catalog.json mục 18 | evidence/320x568-catalog-page2.png",Đạt
+Chi tiết sản phẩm,TC_PDP_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Mở PDP, bấm hai ảnh gallery, chờ ảnh decode; kiểm mô tả/sản phẩm liên quan, giảm số lượng hai lần tại biên 1","{""http"": 200, ""gallerySources"": [""/storage/qa-acceptance/5bcdca95/0.png"", ""/storage/qa-acceptance/5bcdca95/1.png""], ""thumbnailCount"": 3, ""quantity"": 1, ""width"": 1440, ""image"": ""1440x900-pdp-gallery.png""}
+{""http"": 200, ""gallerySources"": [""/storage/qa-acceptance/5bcdca95/0.png"", ""/storage/qa-acceptance/5bcdca95/1.png""], ""thumbnailCount"": 3, ""quantity"": 1, ""width"": 390, ""image"": ""390x844-pdp-gallery.png""}
+{""http"": 200, ""gallerySources"": [""/storage/qa-acceptance/5bcdca95/0.png"", ""/storage/qa-acceptance/5bcdca95/1.png""], ""thumbnailCount"": 3, ""quantity"": 1, ""width"": 320, ""image"": ""320x568-pdp-gallery.png""}","evidence/review-gallery.json mục 1 | evidence/1440x900-pdp-gallery.png
+evidence/review-gallery.json mục 2 | evidence/390x844-pdp-gallery.png
+evidence/review-gallery.json mục 3 | evidence/320x568-pdp-gallery.png",Đạt
+Chi tiết sản phẩm,TC_PDP_002,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order,"{""order_id"": 29, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}
+Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+false !== true
+
+{""order_id"": 30, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}","evidence/shop.json mục 2
+evidence/shop.json mục 6
+evidence/shop.json mục 10",Đạt
+Chi tiết sản phẩm,TC_PDP_003,Playwright / Chromium,MySQL QA 3307 · 390x844,Chọn size 42 rồi tìm màu White của size 43; kiểm không thể chọn tổ hợp và giỏ không đổi,"{""whiteDisabled"": true, ""rowsBefore"": 1, ""rowsAfter"": 1}",evidence/cart-flows.json mục 6,Đạt
+Chi tiết sản phẩm,TC_PDP_004,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order
+Mở PDP, bấm hai ảnh gallery, chờ ảnh decode; kiểm mô tả/sản phẩm liên quan, giảm số lượng hai lần tại biên 1","{""order_id"": 29, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}
+Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+false !== true
+
+{""order_id"": 30, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}
+{""http"": 200, ""gallerySources"": [""/storage/qa-acceptance/5bcdca95/0.png"", ""/storage/qa-acceptance/5bcdca95/1.png""], ""thumbnailCount"": 3, ""quantity"": 1, ""width"": 1440, ""image"": ""1440x900-pdp-gallery.png""}
+{""http"": 200, ""gallerySources"": [""/storage/qa-acceptance/5bcdca95/0.png"", ""/storage/qa-acceptance/5bcdca95/1.png""], ""thumbnailCount"": 3, ""quantity"": 1, ""width"": 390, ""image"": ""390x844-pdp-gallery.png""}
+{""http"": 200, ""gallerySources"": [""/storage/qa-acceptance/5bcdca95/0.png"", ""/storage/qa-acceptance/5bcdca95/1.png""], ""thumbnailCount"": 3, ""quantity"": 1, ""width"": 320, ""image"": ""320x568-pdp-gallery.png""}","evidence/shop.json mục 2
+evidence/shop.json mục 6
+evidence/shop.json mục 10
+evidence/review-gallery.json mục 1 | evidence/1440x900-pdp-gallery.png
+evidence/review-gallery.json mục 2 | evidence/390x844-pdp-gallery.png
+evidence/review-gallery.json mục 3 | evidence/320x568-pdp-gallery.png",Đạt
+Chi tiết sản phẩm,TC_PDP_005,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại
+GET PDP đã xóa mềm, slug giả và trang không tồn tại","Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+undefined !== 404
+
+{""softDeletedSku"": ""UI-SKU-1440-1795222802826"", ""softDeletedApi"": 404, ""missing"": [404, 404]}","evidence/catalog.json mục 9
+evidence/catalog.json mục 14
+evidence/catalog.json mục 19
+evidence/last-checks.json mục 21",Đạt
+Giỏ hàng,TC_CART_001,Playwright / Chromium,MySQL QA 3307 · 390x844,"Dùng tài khoản mới, mở ba trang rỗng và bấm đường dẫn; truy cập checkout khi không có giỏ","{""states"": [{""url"": ""/don-hang"", ""title"": ""Chưa có đơn hàng""}, {""url"": ""/yeu-thich"", ""title"": ""Bạn chưa có sản phẩm yêu thích.""}, {""url"": ""/gio-hang"", ""title"": ""Giỏ hàng của bạn đang trống""}], ""emptyCheckout"": {""http"": 302, ""to"": ""/gio-hang"", ""notice"": ""!\nGiỏ hàng trống!\n×""}}",evidence/accounts-retry.json mục 10,Đạt
+Giỏ hàng,TC_CART_002,Playwright / Chromium,MySQL QA 3307 · 390x844,"Thêm cùng SKU hai lần rồi thêm SKU size 43/White từ PDP; đọc tên, nhãn, tổng và API giỏ","{""firstVariant"": ""42/Black"", ""secondVariant"": ""43/White"", ""quantities"": [1, 2], ""displayed"": ""Tổng cộng\n1,499,998₫"", ""notice"": ""✓\nĐã thêm vào giỏ hàng!\n×""}",evidence/cart-flows.json mục 1,Đạt
+Giỏ hàng,TC_CART_003,Playwright / Chromium,MySQL QA 3307 · 390x844,"Thêm cùng SKU hai lần rồi thêm SKU size 43/White từ PDP; đọc tên, nhãn, tổng và API giỏ","{""firstVariant"": ""42/Black"", ""secondVariant"": ""43/White"", ""quantities"": [1, 2], ""displayed"": ""Tổng cộng\n1,499,998₫"", ""notice"": ""✓\nĐã thêm vào giỏ hàng!\n×""}",evidence/cart-flows.json mục 1,Đạt
+Giỏ hàng,TC_CART_004,Playwright / Chromium,MySQL QA 3307 · 390x844,"Chọn dòng 42/Black, cập nhật từ 2 lên 3 bằng form; đối chiếu dòng còn lại và tổng","{""q"": [1, 3], ""subtotal"": ""1,499,997₫"", ""total"": ""Tổng cộng\n1,999,997₫""}",evidence/cart-flows.json mục 2,Đạt
+Giỏ hàng,TC_CART_005,Playwright / Chromium,MySQL QA 3307 · 390x844,"Gửi web update số lượng 0 và 51, gửi add thiếu biến thể và ID SKU của sản phẩm khác với CSRF hợp lệ; đọc giỏ trước/sau","{""outcomes"": [{""endpoint"": ""/gio-hang/cap-nhat/6"", ""http"": 422, ""errors"": [""quantity""]}, {""endpoint"": ""/gio-hang/cap-nhat/6"", ""http"": 422, ""errors"": [""quantity""]}, {""endpoint"": ""/gio-hang/them"", ""http"": 422, ""errors"": [""product_variant_id""]}, {""endpoint"": ""/gio-hang/them"", ""http"": 422, ""errors"": [""product_variant_id""]}], ""rowsBefore"": 2, ""rowsAfter"": 2}",evidence/cart-flows.json mục 3,Đạt
+Giỏ hàng,TC_CART_006,Playwright / Chromium,MySQL QA 3307 · 390x844,"Gửi web update số lượng 0 và 51, gửi add thiếu biến thể và ID SKU của sản phẩm khác với CSRF hợp lệ; đọc giỏ trước/sau","{""outcomes"": [{""endpoint"": ""/gio-hang/cap-nhat/6"", ""http"": 422, ""errors"": [""quantity""]}, {""endpoint"": ""/gio-hang/cap-nhat/6"", ""http"": 422, ""errors"": [""quantity""]}, {""endpoint"": ""/gio-hang/them"", ""http"": 422, ""errors"": [""product_variant_id""]}, {""endpoint"": ""/gio-hang/them"", ""http"": 422, ""errors"": [""product_variant_id""]}], ""rowsBefore"": 2, ""rowsAfter"": 2}",evidence/cart-flows.json mục 3,Đạt
+Giỏ hàng,TC_CART_007,Playwright / Chromium,MySQL QA 3307 · 390x844,Bấm xóa rồi xác nhận hộp thoại; theo dõi dòng còn lại và tổng,"{""remaining"": ""43/White"", ""lines"": 1, ""total"": ""Tổng cộng\n500,000₫""}",evidence/cart-flows.json mục 5,Đạt
+Giỏ hàng,TC_CART_008,Playwright / Chromium,MySQL QA 3307 · 390x844,"B dùng token API và phiên web riêng thử cập nhật và xóa dòng A, khách GET giỏ; đọc lại dữ liệu A","{""http"": {""guest"": 302, ""webUpdate"": 404, ""webDelete"": 404, ""apiPut"": 422, ""apiDelete"": 404}, ""originalLines"": 2, ""ownerUnchanged"": true}",evidence/cart-flows.json mục 4,Đạt
+Giỏ hàng,TC_CART_009,"Playwright / Chromium
+Playwright + HTTP API + MySQL","MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568
+8091 · giá cha 500.000đ, SKU 650.000đ, SL 2 · 1440x900","Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order
+Chọn size 42/Black, số lượng 2, thêm từ PDP và đọc dòng giỏ, phí ship, tổng","{""order_id"": 29, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}
+Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+false !== true
+
+{""order_id"": 30, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}
+{""before"": {""parent"": 500000, ""sku_price"": 650000, ""stock"": 5, ""orders"": 0, ""items"": []}, ""price"": ""650,000₫"", ""subtotal"": ""1,300,000₫"", ""ship"": ""Phí vận chuyển\nMiễn phí"", ""total"": ""Tổng cộng\n1,300,000₫"", ""image"": ""price-cart.png"", ""slug"": ""qa-price-e87a1fd7cd""}","evidence/shop.json mục 2
+evidence/shop.json mục 6
+evidence/shop.json mục 10
+evidence/price.json mục 1 | evidence/price-cart.png",Đạt
+Đặt hàng COD,TC_CHK_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order,"{""order_id"": 29, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}
+Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+false !== true
+
+{""order_id"": 30, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}","evidence/shop.json mục 2
+evidence/shop.json mục 6
+evidence/shop.json mục 10",Đạt
+Đặt hàng COD,TC_CHK_002,Playwright / Chromium,MySQL QA 3307 · 390x844,"Tạo cart A bằng SKU QA, mở checkout, chọn tỉnh/phường rồi đổi tỉnh và quan sát phường được làm rỗng","{""initialProvince"": ""01"", ""changedTo"": ""04"", ""wardAfter"": """", ""oldOptions"": 126, ""newOptions"": 56, ""commonWardIds"": 0}",evidence/supplement.json mục 6,Đạt
+Đặt hàng COD,TC_CHK_003,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,Gửi cặp tỉnh/phường fixture không cùng địa bàn.,Validation từ chối ward_code; form trả luồng báo lỗi trên đúng trường.,evidence/laravel-mysql.json · test_checkout_rejects_ward_outside_selected_province,Đạt
+Đặt hàng COD,TC_CHK_004,"Playwright / Chromium
+Laravel/PHPUnit + MySQL","MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568
+sneakershop_qa_phpunit_20261121:3307 · transaction fixture","Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order
+Bỏ lần lượt các trường địa chỉ bắt buộc; kiểm lỗi server. Lượt Chromium có biểu hiện lỗi tên/email và focus.
+Bỏ trống lần lượt tên, điện thoại, địa chỉ và thử email lỗi. Đọc validation và số đơn trước sau.","{""order_id"": 29, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}
+Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+false !== true
+
+{""order_id"": 30, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}
+Form từ chối province_code, ward_code và address_detail khi trống. Chromium thấy thông báo tên và chuyển focus về tên.
+{""hits"": [{""field"": ""full_name"", ""http"": 422}, {""field"": ""phone"", ""http"": 422}, {""field"": ""address_detail"", ""http"": 422}, {""field"": ""email"", ""http"": 422}], ""keptValidFields"": true, ""ordersBefore"": 0, ""ordersAfter"": 0}","evidence/shop.json mục 2
+evidence/shop.json mục 6
+evidence/shop.json mục 10
+evidence/laravel-mysql.json · test_checkout_requires_each_structured_address_field
+evidence/last-targeted.json mục 8",Đạt
+Đặt hàng COD,TC_CHK_005,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,Checkout web và API tại 499.999đ và 500.000đ; đọc phí và tổng lưu.,499.999đ + 30.000đ = 529.999đ. 500.000đ + 0đ = 500.000đ. Cả hai kênh khớp.,evidence/laravel-mysql.json · test_tc_chk_005_both_shipping_boundaries_on_both_checkout_channels,Đạt
+Đặt hàng COD,TC_CHK_006,"Playwright / Chromium
+Laravel/MySQL + HTTP","MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568
+8091 · fixture riêng","Select sale SKU; quantity controls; cart; checkout field errors and focus; real COD submit; inspect API order
+Đọc đơn COD của fixture giá SKU từ MySQL, đối chiếu địa chỉ, giỏ và tồn.","{""order_id"": 29, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}
+Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+false !== true
+
+{""order_id"": 30, ""sku"": ""QA-SKU-1-42-BLACK"", ""unit_price"": 499999, ""shipping"": 30000, ""total"": 529999}
+{""sameRecipientAsFixture"": true, ""addressSaved"": true, ""cartRows"": 0, ""stock"": 3, ""quantity"": 2, ""payment"": ""cod"", ""status"": ""pending"", ""code"": ""DH20261121VQYG0RQZ""}","evidence/shop.json mục 2
+evidence/shop.json mục 6
+evidence/shop.json mục 10
+evidence/final-db-check.json mục 1",Đạt
+Đặt hàng COD,TC_CHK_007,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"SKU 0, SKU tắt, cha ẩn hoặc xóa mềm sau khi đã vào giỏ; POST qua web và API, đọc đơn và tồn cả hai dòng.","8 tổ hợp bị từ chối. Web trả lỗi giỏ, API 422, số đơn của khách giữ 0 và SKU kiểm soát giữ nguyên tồn.",evidence/laravel-mysql.json · test_tc_chk_007_008_rejects_unavailable_cart_without_partial_inventory,Đạt
+Đặt hàng COD,TC_CHK_008,Hai tiến trình Laravel HTTP + MySQL/InnoDB,8091 + 8093 · khóa fixture và kết nối độc lập,"Khóa SKU cuối rồi gửi đồng thời hai checkout API bằng A/B, kiểm MySQL sau khi nhả khóa.","{""before"": {""product_id"": 26, ""variant_id"": 50, ""stock_before"": 1}, ""after"": {""stock"": 0, ""orders"": 1, ""states"": [""pending""], ""order_ids"": [26]}, ""http"": [201, 422], ""mysql_session_ids"": [18, 68, 69, 70], ""requests"": [8091, 8093]}",evidence/concurrency.json mục 1,Đạt
+Đặt hàng COD,TC_CHK_009,Playwright / Chromium,MySQL QA 3307 · 390x844,"Dùng tài khoản mới, mở ba trang rỗng và bấm đường dẫn; truy cập checkout khi không có giỏ","{""states"": [{""url"": ""/don-hang"", ""title"": ""Chưa có đơn hàng""}, {""url"": ""/yeu-thich"", ""title"": ""Bạn chưa có sản phẩm yêu thích.""}, {""url"": ""/gio-hang"", ""title"": ""Giỏ hàng của bạn đang trống""}], ""emptyCheckout"": {""http"": 302, ""to"": ""/gio-hang"", ""notice"": ""!\nGiỏ hàng trống!\n×""}}",evidence/accounts-retry.json mục 10,Đạt
+Đặt hàng COD,TC_CHK_010,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Khách khác yêu cầu trang thành công, chi tiết web/API và ID không tồn tại.","Từng URL sở hữu sai trả 404, không trả dữ liệu đơn.",evidence/laravel-mysql.json · test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart,Đạt
+Đơn hàng khách,TC_ORD_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Mở lịch sử khách và chi tiết đơn có SKU đã đổi và sản phẩm đã xóa mềm. Đối chiếu snapshot MySQL và API,"{""sql"": {""code"": ""DH20261121F8SAOUME"", ""status"": ""pending"", ""total"": 529999, ""sku"": ""UI-SKU-1440-1795222802826"", ""size"": ""42"", ""color"": ""Black"", ""name"": ""UI Shoe 1440-1795222802826"", ""price"": 499999, ""quantity"": 1, ""productIsDeleted"": true}, ""apiHttp"": 200, ""uiItem"": ""UI Shoe 1440-1795222802826\nSize 42 - Black · SL 1\n499,999₫"", ""orderID"": 36, ""width"": 1440, ""fromList"": false}
+{""sql"": {""code"": ""DH20261121F8SAOUME"", ""status"": ""pending"", ""total"": 529999, ""sku"": ""UI-SKU-1440-1795222802826"", ""size"": ""42"", ""color"": ""Black"", ""name"": ""UI Shoe 1440-1795222802826"", ""price"": 499999, ""quantity"": 1, ""productIsDeleted"": true}, ""apiHttp"": 200, ""uiItem"": ""UI Shoe 1440-1795222802826\nSize 42 - Black · SL 1\n499,999₫"", ""orderID"": 36, ""width"": 395, ""fromList"": false}","evidence/dashboard-orders.json mục 5
+evidence/dashboard-orders.json mục 9
+evidence/dashboard-orders.json mục 12",Đạt
+Đơn hàng khách,TC_ORD_002,Playwright / Chromium,MySQL QA 3307 · 390x844,"Dùng tài khoản mới, mở ba trang rỗng và bấm đường dẫn; truy cập checkout khi không có giỏ","{""states"": [{""url"": ""/don-hang"", ""title"": ""Chưa có đơn hàng""}, {""url"": ""/yeu-thich"", ""title"": ""Bạn chưa có sản phẩm yêu thích.""}, {""url"": ""/gio-hang"", ""title"": ""Giỏ hàng của bạn đang trống""}], ""emptyCheckout"": {""http"": 302, ""to"": ""/gio-hang"", ""notice"": ""!\nGiỏ hàng trống!\n×""}}",evidence/accounts-retry.json mục 10,Đạt
+Đơn hàng khách,TC_ORD_003,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Bấm trang 2 lịch sử khách A, so mã hiển thị giữa 2 trang với truy vấn sở hữu DB","{""pageOne"": 10, ""pageTwo"": 10, ""owned"": 35, ""overlap"": 0}",evidence/dashboard-orders.json mục 6,Đạt
+Đơn hàng khách,TC_ORD_004,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Khách khác yêu cầu trang thành công, chi tiết web/API và ID không tồn tại.","Từng URL sở hữu sai trả 404, không trả dữ liệu đơn.",evidence/laravel-mysql.json · test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart,Đạt
+Yêu thích,TC_WISH_001,Playwright / Chromium,MySQL QA 3307 · 390x844,"Dùng tài khoản mới, mở ba trang rỗng và bấm đường dẫn; truy cập checkout khi không có giỏ","{""states"": [{""url"": ""/don-hang"", ""title"": ""Chưa có đơn hàng""}, {""url"": ""/yeu-thich"", ""title"": ""Bạn chưa có sản phẩm yêu thích.""}, {""url"": ""/gio-hang"", ""title"": ""Giỏ hàng của bạn đang trống""}], ""emptyCheckout"": {""http"": 302, ""to"": ""/gio-hang"", ""notice"": ""!\nGiỏ hàng trống!\n×""}}",evidence/accounts-retry.json mục 10,Đạt
+Yêu thích,TC_WISH_002,Playwright / Chromium,MySQL QA 3307 · 390x844,"Bấm tim của thẻ, tải lại danh sách A; đối chiếu B và khách; bỏ bằng nút tim trong danh sách","{""item"": ""/san-pham/qa-shoe-1"", ""afterReload"": 1, ""other"": 0, ""guest"": 302, ""afterRemove"": 0}",evidence/accounts-retry.json mục 13,Đạt
+Yêu thích,TC_WISH_003,Playwright / Chromium,MySQL QA 3307 · 390x844,"Bấm tim của thẻ, tải lại danh sách A; đối chiếu B và khách; bỏ bằng nút tim trong danh sách","{""item"": ""/san-pham/qa-shoe-1"", ""afterReload"": 1, ""other"": 0, ""guest"": 302, ""afterRemove"": 0}",evidence/accounts-retry.json mục 13,Đạt
+Yêu thích,TC_WISH_004,Playwright / Chromium,MySQL QA 3307 · 390x844,"Bấm tim của thẻ, tải lại danh sách A; đối chiếu B và khách; bỏ bằng nút tim trong danh sách","{""item"": ""/san-pham/qa-shoe-1"", ""afterReload"": 1, ""other"": 0, ""guest"": 302, ""afterRemove"": 0}",evidence/accounts-retry.json mục 13,Đạt
+Đánh giá sản phẩm,TC_REV_001,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Mở PDP fixture có review sau khi cache fixture đã cập nhật, đọc nội dung/sao và đối chiếu PDP chưa có review","{""score"": ""4"", ""stars"": ""4 trên 5 sao"", ""comment"": ""QA new review web"", ""empty"": ""Chưa có đánh giá""}",evidence/final-ui.json mục 3,Đạt
+Đánh giá sản phẩm,TC_REV_002,"Laravel/PHPUnit + MySQL
+Playwright / Chromium","sneakershop_qa_phpunit_20261121:3307 · transaction fixture
+MySQL QA 3307 · 1440x900","Gửi đánh giá API với fixture đã mua, rating 0/6, comment 501/500 và gửi lại.
+Làm nóng PDP khi 0 review; gửi review web với khách đã mua; đọc lại trình duyệt và MySQL","Sai biên trả 422, request hợp lệ 201, trùng 422, đúng một bản ghi. Chưa đủ thao tác form web theo Excel.
+{""slug"": ""qa-review-web-5bcdca95"", ""before"": 0, ""postStatus"": 302, ""uiCount"": 0, ""dbCount"": 1, ""dbRating"": 4, ""commentVisible"": false, ""defect"": true, ""image"": ""web-review-state.png""}","evidence/laravel-mysql.json · test_tc_ar_001_002_rev_004_rating_and_comment_boundaries
+evidence/review-gallery.json mục 5 | evidence/web-review-state.png",Không đạt
+Đánh giá sản phẩm,TC_REV_003,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Gửi khi chưa mua, sau khi có đơn cancelled, rồi gửi trùng. Đọc số review.","Chưa mua tạo 0. Đơn cancelled cho phép tạo 1. Lần trùng bị từ chối, số review vẫn 1.",evidence/laravel-mysql.json · test_tc_rev_002_003_cancelled_purchase_is_currently_eligible_and_duplicate_rejected,Đạt
+Đánh giá sản phẩm,TC_REV_004,"Laravel/PHPUnit + MySQL
+Playwright / Chromium","sneakershop_qa_phpunit_20261121:3307 · transaction fixture
+MySQL QA 3307 · 1440x900","Gửi đánh giá API với fixture đã mua, rating 0/6, comment 501/500 và gửi lại.
+POST web có CSRF hợp lệ với rating 0, 6 và comment 501; kiểm maxlength và số bản ghi","Sai biên trả 422, request hợp lệ 201, trùng 422, đúng một bản ghi. Chưa đủ thao tác form web theo Excel.
+{""statuses"": [422, 422, 422], ""uiMaxLength"": ""500"", ""reviewsAfter"": 0}","evidence/laravel-mysql.json · test_tc_ar_001_002_rev_004_rating_and_comment_boundaries
+evidence/review-gallery.json mục 4",Đạt
+Đánh giá sản phẩm,TC_REV_005,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Guest session, real CSRF token, POST review; reject 419 as success","{""http"": 302, ""redirect"": ""http://127.0.0.1:8091/dang-nhap"", ""csrf"": ""valid guest session""}","evidence/shop.json mục 1
+evidence/shop.json mục 4
+evidence/shop.json mục 8",Đạt
+Hồ sơ cá nhân,TC_PRO_001,Playwright / Chromium,MySQL QA 3307 · 390x844,"Mở hồ sơ; chọn tỉnh/phường, đổi tỉnh kiểm reset phường, lưu và tải lại","{""afterSwitch"": """", ""savedProvince"": ""04"", ""savedWard"": ""01273"", ""nameUpdated"": true, ""feedback"": ""✓\nThông tin cá nhân đã được cập nhật.\n×"", ""image"": ""390x844-profile.png""}",evidence/accounts-retry.json mục 11 | evidence/390x844-profile.png,Đạt
+Hồ sơ cá nhân,TC_PRO_002,Playwright / Chromium,MySQL QA 3307 · 390x844,"Mở hồ sơ; chọn tỉnh/phường, đổi tỉnh kiểm reset phường, lưu và tải lại","{""afterSwitch"": """", ""savedProvince"": ""04"", ""savedWard"": ""01273"", ""nameUpdated"": true, ""feedback"": ""✓\nThông tin cá nhân đã được cập nhật.\n×"", ""image"": ""390x844-profile.png""}",evidence/accounts-retry.json mục 11 | evidence/390x844-profile.png,Đạt
+Hồ sơ cá nhân,TC_PRO_003,"Laravel/PHPUnit + MySQL
+Playwright / Chromium","sneakershop_qa_phpunit_20261121:3307 · transaction fixture
+MySQL QA 3307 · 390x844","Gửi phường không thuộc tỉnh khi cập nhật hồ sơ.
+Bỏ trống tên trên hồ sơ B, sau đó gửi phường sai tỉnh bằng CSRF thật; GET API hồ sơ trước/sau","Server từ chối với lỗi ward_code. Chưa xác minh phần bỏ trống ở UI.
+{""missingNameVisible"": true, ""invalidWardHttp"": 422, ""invalidWardField"": ""ward_code"", ""profileUnchanged"": true}","evidence/laravel-mysql.json · test_profile_rejects_ward_outside_selected_province
+evidence/final-ui.json mục 7",Đạt
+Hồ sơ cá nhân,TC_PRO_004,Playwright / Chromium,MySQL QA 3307 · 390x844,"Mở hồ sơ; chọn tỉnh/phường, đổi tỉnh kiểm reset phường, lưu và tải lại","{""afterSwitch"": """", ""savedProvince"": ""04"", ""savedWard"": ""01273"", ""nameUpdated"": true, ""feedback"": ""✓\nThông tin cá nhân đã được cập nhật.\n×"", ""image"": ""390x844-profile.png""}",evidence/accounts-retry.json mục 11 | evidence/390x844-profile.png,Đạt
+Hồ sơ cá nhân,TC_PRO_005,Playwright / Chromium,MySQL QA 3307 · 390x844,"Gửi điện thoại chữ qua form rồi cập nhật số QA +84, tải lại và xác nhận giá trị lưu","{""invalidRejected"": ""Số điện thoại chưa đúng định dạng."", ""validPlus84Persisted"": true}",evidence/accounts-retry.json mục 12,Đạt
+Đổi mật khẩu,TC_PWD_001,Playwright / Chromium,MySQL QA 3307 · 390x844,"Mở tab mật khẩu, gửi sai mật khẩu cũ, gửi xác nhận lệch rồi gửi hợp lệ. Đăng xuất và thử hai mật khẩu ở phiên mới
+Đăng nhập fixture mới, kiểm trường che, gửi mật khẩu cũ sai/xác nhận lệch và hợp lệ; thử đăng nhập lại ở hai phiên mới","Kết quả lượt kiểm chưa đủ để chốt. page.waitForURL: Timeout 7000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""http://127.0.0.1:8091/thong-tin""
+============================================================
+{""passwordMasked"": 3, ""validationErrors"": [""Mật khẩu hiện tại không đúng."", ""Mật khẩu hiện tại không đúng.""], ""logout"": 302, ""oldLoginAccepted"": false, ""newLoginAccepted"": true}","evidence/accounts-retry.json mục 14
+evidence/password-flow.json mục 1",Đạt
+Đổi mật khẩu,TC_PWD_002,Playwright / Chromium,MySQL QA 3307 · 390x844,"Mở tab mật khẩu, gửi sai mật khẩu cũ, gửi xác nhận lệch rồi gửi hợp lệ. Đăng xuất và thử hai mật khẩu ở phiên mới
+Đăng nhập fixture mới, kiểm trường che, gửi mật khẩu cũ sai/xác nhận lệch và hợp lệ; thử đăng nhập lại ở hai phiên mới","Kết quả lượt kiểm chưa đủ để chốt. page.waitForURL: Timeout 7000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""http://127.0.0.1:8091/thong-tin""
+============================================================
+{""passwordMasked"": 3, ""validationErrors"": [""Mật khẩu hiện tại không đúng."", ""Mật khẩu hiện tại không đúng.""], ""logout"": 302, ""oldLoginAccepted"": false, ""newLoginAccepted"": true}","evidence/accounts-retry.json mục 14
+evidence/password-flow.json mục 1",Đạt
+Đổi mật khẩu,TC_PWD_003,"Playwright / Chromium
+Laravel/PHPUnit + MySQL","MySQL QA 3307 · 390x844
+sneakershop_qa_phpunit_20261121:3307 · transaction fixture","Mở tab mật khẩu, gửi sai mật khẩu cũ, gửi xác nhận lệch rồi gửi hợp lệ. Đăng xuất và thử hai mật khẩu ở phiên mới
+Gửi sai mật khẩu cũ, xác nhận lệch và một request hợp lệ.
+Đăng nhập fixture mới, kiểm trường che, gửi mật khẩu cũ sai/xác nhận lệch và hợp lệ; thử đăng nhập lại ở hai phiên mới","Kết quả lượt kiểm chưa đủ để chốt. page.waitForURL: Timeout 7000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""http://127.0.0.1:8091/thong-tin""
+============================================================
+Hai request sai bị từ chối. Request hợp lệ cập nhật được hash; hash cũ được giữ ở trường hợp sai.
+{""passwordMasked"": 3, ""validationErrors"": [""Mật khẩu hiện tại không đúng."", ""Mật khẩu hiện tại không đúng.""], ""logout"": 302, ""oldLoginAccepted"": false, ""newLoginAccepted"": true}","evidence/accounts-retry.json mục 14
+evidence/laravel-mysql.json · test_tc_reg_003_004_reset_003_004_and_password_change
+evidence/password-flow.json mục 1",Đạt
+Chatbot Sneaker AI,TC_BOT_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Mock HTML reply, HTTP 422/503/429; verify text-only DOM and re-enabled send button","{""mocked_http"": [200, 422, 503, 429], ""html_elements"": 0, ""send_enabled"": true}","evidence/shop.json mục 3
+evidence/shop.json mục 7
+evidence/shop.json mục 11",Đạt
+Chatbot Sneaker AI,TC_BOT_002,Gemini thật,Không có credential Gemini QA,,Lượt gọi nhà cung cấp chưa thực hiện. HTTP trực tiếp trả lỗi dịch vụ; phản hồi thành công đã có mock.,evidence/http-boundaries.json,Bị chặn
+Chatbot Sneaker AI,TC_BOT_003,"HTTP JSON + cookie/CSRF thật
+Playwright / Chromium","8091 · không có khóa Gemini QA
+MySQL QA 3307 · 1440x900 · Phản hồi nhà cung cấp được mô phỏng ở trình duyệt
+MySQL QA 3307 · 390x844 · Phản hồi nhà cung cấp được mô phỏng ở trình duyệt
+MySQL QA 3307 · 320x568 · Phản hồi nhà cung cấp được mô phỏng ở trình duyệt","POST message length 0
+POST message length 501
+Mở widget bằng Enter; gửi trống và khoảng trắng; đếm network request và đọc maxlength","{""length"": 0, ""http"": 422, ""json"": {""message"": ""The message field is required."", ""errors"": {""message"": [""The message field is required.""]}}}
+{""length"": 501, ""http"": 422, ""json"": {""message"": ""The message field must not be greater than 500 characters."", ""errors"": {""message"": [""The message field must not be greater than 500 characters.""]}}}
+{""emptyRequestCount"": 0, ""maxlength"": 500}","evidence/http-boundaries.json mục 1
+evidence/http-boundaries.json mục 2
+evidence/chatbot-ui.json mục 1
+evidence/chatbot-ui.json mục 3
+evidence/chatbot-ui.json mục 5",Đạt
+Chatbot Sneaker AI,TC_BOT_004,"Playwright / Chromium
+HTTP JSON + cookie/CSRF thật","MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568
+8091 · không có khóa Gemini QA
+MySQL QA 3307 · 1440x900 · Phản hồi nhà cung cấp được mô phỏng ở trình duyệt
+MySQL QA 3307 · 390x844 · Phản hồi nhà cung cấp được mô phỏng ở trình duyệt
+MySQL QA 3307 · 320x568 · Phản hồi nhà cung cấp được mô phỏng ở trình duyệt","Mock HTML reply, HTTP 422/503/429; verify text-only DOM and re-enabled send button
+POST message length 500
+Giữ phản hồi mock 503, quan sát nút chờ; trả lỗi và gửi lại để nhận 200","{""mocked_http"": [200, 422, 503, 429], ""html_elements"": 0, ""send_enabled"": true}
+{""length"": 500, ""http"": 503, ""json"": {""success"": false, ""reply"": ""Xin lỗi, Sneaker AI đang tạm thời không khả dụng. Bạn thử lại sau nhé!"", ""products"": []}}
+{""provider"": ""browser mock"", ""pendingDisabled"": true, ""serviceError"": true, ""requests"": 2, ""retryDisplayed"": true, ""keyboardClose"": true, ""image"": ""1440x900-bot-pending.png""}
+{""provider"": ""browser mock"", ""pendingDisabled"": true, ""serviceError"": true, ""requests"": 2, ""retryDisplayed"": true, ""keyboardClose"": true, ""image"": ""390x844-bot-pending.png""}
+{""provider"": ""browser mock"", ""pendingDisabled"": true, ""serviceError"": true, ""requests"": 2, ""retryDisplayed"": true, ""keyboardClose"": true, ""image"": ""320x568-bot-pending.png""}","evidence/shop.json mục 3
+evidence/shop.json mục 7
+evidence/shop.json mục 11
+evidence/http-boundaries.json mục 3
+evidence/chatbot-ui.json mục 2 | evidence/1440x900-bot-pending.png
+evidence/chatbot-ui.json mục 4 | evidence/390x844-bot-pending.png
+evidence/chatbot-ui.json mục 6 | evidence/320x568-bot-pending.png",Đạt
+Chatbot Sneaker AI,TC_BOT_005,"Playwright / Chromium
+Laravel/PHPUnit + MySQL","MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568
+sneakershop_qa_phpunit_20261121:3307 · transaction fixture","Mock HTML reply, HTTP 422/503/429; verify text-only DOM and re-enabled send button
+Mock dịch vụ lỗi trên Laravel. Gửi liên tiếp 21 request, đối chiếu UI mock.","{""mocked_http"": [200, 422, 503, 429], ""html_elements"": 0, ""send_enabled"": true}
+20 lần đầu JSON 503; lần 21 HTTP 429. Sau lỗi mock, Playwright thấy nút gửi khả dụng lại.","evidence/shop.json mục 3
+evidence/shop.json mục 7
+evidence/shop.json mục 11
+evidence/laravel-mysql.json · test_tc_bot_004_005_mocked_unavailable_and_throttle_contract",Đạt
+Chatbot Sneaker AI,TC_BOT_006,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Mock HTML reply, HTTP 422/503/429; verify text-only DOM and re-enabled send button","{""mocked_http"": [200, 422, 503, 429], ""html_elements"": 0, ""send_enabled"": true}","evidence/shop.json mục 3
+evidence/shop.json mục 7
+evidence/shop.json mục 11",Đạt
+Chatbot Sneaker AI,TC_BOT_007,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,GET /chatbot-test và đối chiếu route hiện hành.,HTTP 404 và route không xuất hiện trong route:list. Widget vẫn chạy ở trang chủ.,evidence/laravel-mysql.json · test_tc_bot_007_dev_route_is_not_public,Đạt
+Quyền và giao diện admin,TC_ACL_001,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,GET /admin khách; khách thường GET nhiều trang admin bằng phiên xác thực.,"Khách chuyển 302 đến đăng nhập. Khách thường nhận 404 cho dashboard, sản phẩm, đơn, người dùng.","evidence/laravel-mysql.json · test_tc_ao_003_005_007_and_admin_acl, test_guest_cannot_access_admin_dashboard",Đạt
+Quyền và giao diện admin,TC_ACL_002,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,GET /admin khách; khách thường GET nhiều trang admin bằng phiên xác thực.,"Khách chuyển 302 đến đăng nhập. Khách thường nhận 404 cho dashboard, sản phẩm, đơn, người dùng.","evidence/laravel-mysql.json · test_tc_ao_003_005_007_and_admin_acl, test_guest_cannot_access_admin_dashboard",Đạt
+Quyền và giao diện admin,TC_ACL_003,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Bấm sáu liên kết sidebar và kiểm active cùng trang đích, bấm Về cửa hàng","{""paths"": [""/admin"", ""/admin/san-pham"", ""/admin/danh-muc"", ""/admin/thuong-hieu"", ""/admin/don-hang"", ""/admin/nguoi-dung""], ""active"": 6, ""storefront"": ""/""}",evidence/catalog-matrix.json mục 5,Đạt
+Dashboard admin,TC_DASH_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Verify Chart instance and drawn canvas pixels
+Mở dashboard, đo bốn KPI, raster canvas, giao nhau với bảng và độ rộng tài liệu","Kết quả lượt kiểm chưa đủ để chốt. page.waitForFunction: Timeout 8000ms exceeded.
+{""width"": 248, ""height"": 200, ""nonblank"": true, ""points"": 7}
+{""width"": 178, ""height"": 201, ""nonblank"": true, ""points"": 7}
+{""document"": 1440, ""width"": 1440, ""kpis"": 4, ""nonblank"": true, ""overlap"": false, ""image"": ""1440-dashboard-chart.png""}
+{""document"": 390, ""width"": 390, ""kpis"": 4, ""nonblank"": true, ""overlap"": false, ""image"": ""390-dashboard-chart.png""}
+{""document"": 320, ""width"": 320, ""kpis"": 4, ""nonblank"": true, ""overlap"": false, ""image"": ""320-dashboard-chart.png""}","evidence/browser.json mục 10
+evidence/browser.json mục 24
+evidence/browser.json mục 38
+evidence/last-checks.json mục 1 | evidence/1440-dashboard-chart.png
+evidence/last-checks.json mục 8 | evidence/390-dashboard-chart.png
+evidence/last-checks.json mục 14 | evidence/320-dashboard-chart.png",Đạt
+Dashboard admin,TC_DASH_002,Playwright / Chromium,"MySQL QA 3307
+MySQL QA 3307 · 1440x900","Đối chiếu KPI/biểu đồ 7 ngày và 5 đơn mới với truy vấn MySQL, bấm mở đơn gần đây
+So bốn KPI và dataset canvas 7 ngày với truy vấn QA MySQL cùng lúc","Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly deep-equal:
+{""kpi"": [14899976, 38, 34, 31], ""expected"": [14899976, 38, 34, 31], ""completedByDay"": [0, 0, 0, 0, 0, 0, 14899976], ""ordersIncludingPending"": 38, ""pending"": 8}","evidence/dashboard-orders.json mục 1
+evidence/supplement.json mục 1",Đạt
+Dashboard admin,TC_DASH_003,Playwright / Chromium,"MySQL QA 3307
+MySQL QA 3307 · 1440x900","Đối chiếu KPI/biểu đồ 7 ngày và 5 đơn mới với truy vấn MySQL, bấm mở đơn gần đây
+Đếm và đối chiếu 5 mã đơn gần đây; bấm Xem và kiểm đúng mã tiêu đề","Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly deep-equal:
+{""codes"": [""DH20261121FSOJZI6Q"", ""DH202611218JTPG8L3"", ""DH20261121F8SAOUME"", ""QAREV-web-5bcdca95"", ""QAREV-api-5bcdca95""], ""target"": ""/admin/don-hang/38"", ""expected"": [""DH20261121FSOJZI6Q"", ""DH202611218JTPG8L3"", ""DH20261121F8SAOUME"", ""QAREV-web-5bcdca95"", ""QAREV-api-5bcdca95""]}","evidence/dashboard-orders.json mục 1
+evidence/supplement.json mục 2",Đạt
+Sản phẩm admin,TC_AP_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form
+Enter search into real form; click Search; select category with onchange submit; inspect query and every result row
+Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang","Kết quả lượt kiểm chưa đủ để chốt. locator.innerText: Timeout 8000ms exceeded.
+
+{""before"": ""1\t\n\tQA shoe 01\tQA category 1\tQA brand 1\t900,000₫\t—\tHiện\t⭐\tSửa Xóa"", ""after"": ""11\t\n\tQA shoe 11\tQA category 11\tQA brand 11\t900,000₫\t—\tHiện\t⭐\tSửa Xóa"", ""page"": 2}
+{""query"": ""?search=QA+shoe&category_id=1"", ""category"": ""QA category 1"", ""rows"": 1, ""all_rows_match"": true}
+{""first"": 10, ""second"": 10, ""overlap"": 0, ""query"": ""?page=2"", ""width"": 1440, ""page"": 2}
+{""first"": 10, ""second"": 10, ""overlap"": 0, ""query"": ""?page=2"", ""width"": 390, ""page"": 2}
+{""first"": 10, ""second"": 10, ""overlap"": 0, ""query"": ""?page=2"", ""width"": 320, ""page"": 2}","evidence/browser.json mục 11
+evidence/browser.json mục 25
+evidence/browser.json mục 39
+evidence/admin-filter.json mục 1
+evidence/admin-filter.json mục 2
+evidence/admin-filter.json mục 3
+evidence/last-checks.json mục 5
+evidence/last-checks.json mục 12
+evidence/last-checks.json mục 18",Đạt
+Sản phẩm admin,TC_AP_002,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive","{""product_id"": 35, ""order_id"": 36, ""original_sku"": ""UI-SKU-1440-1795222802826"", ""snapshot_sku"": ""UI-SKU-1440-1795222802826"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-1440-1795222802826-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}
+Kết quả lượt kiểm chưa đủ để chốt. locator.fill: Timeout 10000ms exceeded.
+
+{""product_id"": 36, ""order_id"": 37, ""original_sku"": ""UI-SKU-320-1795222844864"", ""snapshot_sku"": ""UI-SKU-320-1795222844864"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-320-1795222844864-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}","evidence/admin-crud.json mục 3
+evidence/admin-crud.json mục 6
+evidence/admin-crud.json mục 9",Đạt
+Sản phẩm admin,TC_AP_003,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive","{""product_id"": 35, ""order_id"": 36, ""original_sku"": ""UI-SKU-1440-1795222802826"", ""snapshot_sku"": ""UI-SKU-1440-1795222802826"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-1440-1795222802826-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}
+Kết quả lượt kiểm chưa đủ để chốt. locator.fill: Timeout 10000ms exceeded.
+
+{""product_id"": 36, ""order_id"": 37, ""original_sku"": ""UI-SKU-320-1795222844864"", ""snapshot_sku"": ""UI-SKU-320-1795222844864"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-320-1795222844864-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}","evidence/admin-crud.json mục 3
+evidence/admin-crud.json mục 6
+evidence/admin-crud.json mục 9",Đạt
+Sản phẩm admin,TC_AP_004,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive","{""product_id"": 35, ""order_id"": 36, ""original_sku"": ""UI-SKU-1440-1795222802826"", ""snapshot_sku"": ""UI-SKU-1440-1795222802826"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-1440-1795222802826-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}
+Kết quả lượt kiểm chưa đủ để chốt. locator.fill: Timeout 10000ms exceeded.
+
+{""product_id"": 36, ""order_id"": 37, ""original_sku"": ""UI-SKU-320-1795222844864"", ""snapshot_sku"": ""UI-SKU-320-1795222844864"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-320-1795222844864-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}","evidence/admin-crud.json mục 3
+evidence/admin-crud.json mục 6
+evidence/admin-crud.json mục 9",Đạt
+Sản phẩm admin,TC_AP_005,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Gửi SKU lặp trong form và SKU sẵn có; gửi tồn -1 và 1,5.","Bốn request lỗi được từ chối; tên sản phẩm, tồn 5 và giá 700.000đ không đổi.",evidence/laravel-mysql.json · test_tc_ap_005_duplicate_sku_and_negative_fractional_stock_are_atomic,Đạt
+Sản phẩm admin,TC_AP_006,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive","{""product_id"": 35, ""order_id"": 36, ""original_sku"": ""UI-SKU-1440-1795222802826"", ""snapshot_sku"": ""UI-SKU-1440-1795222802826"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-1440-1795222802826-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}
+Kết quả lượt kiểm chưa đủ để chốt. locator.fill: Timeout 10000ms exceeded.
+
+{""product_id"": 36, ""order_id"": 37, ""original_sku"": ""UI-SKU-320-1795222844864"", ""snapshot_sku"": ""UI-SKU-320-1795222844864"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-320-1795222844864-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}","evidence/admin-crud.json mục 3
+evidence/admin-crud.json mục 6
+evidence/admin-crud.json mục 9",Đạt
+Sản phẩm admin,TC_AP_007,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive","{""product_id"": 35, ""order_id"": 36, ""original_sku"": ""UI-SKU-1440-1795222802826"", ""snapshot_sku"": ""UI-SKU-1440-1795222802826"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-1440-1795222802826-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}
+Kết quả lượt kiểm chưa đủ để chốt. locator.fill: Timeout 10000ms exceeded.
+
+{""product_id"": 36, ""order_id"": 37, ""original_sku"": ""UI-SKU-320-1795222844864"", ""snapshot_sku"": ""UI-SKU-320-1795222844864"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-320-1795222844864-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}","evidence/admin-crud.json mục 3
+evidence/admin-crud.json mục 6
+evidence/admin-crud.json mục 9",Đạt
+Sản phẩm admin,TC_AP_008,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive","{""product_id"": 35, ""order_id"": 36, ""original_sku"": ""UI-SKU-1440-1795222802826"", ""snapshot_sku"": ""UI-SKU-1440-1795222802826"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-1440-1795222802826-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}
+Kết quả lượt kiểm chưa đủ để chốt. locator.fill: Timeout 10000ms exceeded.
+
+{""product_id"": 36, ""order_id"": 37, ""original_sku"": ""UI-SKU-320-1795222844864"", ""snapshot_sku"": ""UI-SKU-320-1795222844864"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-320-1795222844864-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}","evidence/admin-crud.json mục 3
+evidence/admin-crud.json mục 6
+evidence/admin-crud.json mục 9",Đạt
+Sản phẩm admin,TC_AP_009,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,Sửa SP A với thumbnail mới và biến thể A hợp lệ trước ID từ SP B; so dữ liệu và tập ảnh sau lỗi.,Lỗi variants.1.id. Tên A và tồn không thay đổi. Ảnh cũ còn; không còn ảnh tải mới sau rollback.,evidence/laravel-mysql.json · test_tc_ap_009_foreign_variant_after_valid_row_is_atomic_including_files,Đạt
+Sản phẩm admin,TC_AP_010,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Mở form sửa QA, ẩn fixture và xác minh 404; bật lại và tick Nổi bật, kiểm cả PDP lẫn kết quả lọc","{""product"": ""qa-sort-ce0e3d39-alpha"", ""hiddenPdp"": 404, ""restoredPdp"": 200, ""featuredVisible"": true}",evidence/catalog-matrix.json mục 4,Đạt
+Sản phẩm admin,TC_AP_011,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive","{""product_id"": 35, ""order_id"": 36, ""original_sku"": ""UI-SKU-1440-1795222802826"", ""snapshot_sku"": ""UI-SKU-1440-1795222802826"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-1440-1795222802826-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}
+Kết quả lượt kiểm chưa đủ để chốt. locator.fill: Timeout 10000ms exceeded.
+
+{""product_id"": 36, ""order_id"": 37, ""original_sku"": ""UI-SKU-320-1795222844864"", ""snapshot_sku"": ""UI-SKU-320-1795222844864"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-320-1795222844864-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}","evidence/admin-crud.json mục 3
+evidence/admin-crud.json mục 6
+evidence/admin-crud.json mục 9",Đạt
+Sản phẩm admin,TC_AP_012,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates,"Input preserved on Escape, modal focus contained, confirmed discard returned to list","evidence/admin-actions.json mục 1
+evidence/admin-actions.json mục 4
+evidence/admin-actions.json mục 5
+evidence/admin-actions.json mục 8
+evidence/admin-actions.json mục 9
+evidence/admin-actions.json mục 12",Đạt
+Danh mục admin,TC_AC_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form
+Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang","Kết quả lượt kiểm chưa đủ để chốt. locator.innerText: Timeout 8000ms exceeded.
+
+{""before"": ""1\tQA category 1\tqa-category-1\t11\tHiện\tSửa Xóa"", ""after"": ""11\tQA category 11\tqa-category-11\t1\tHiện\tSửa Xóa"", ""page"": 2}
+{""first"": 10, ""second"": 10, ""overlap"": 0, ""query"": ""?page=2"", ""width"": 1440, ""page"": 2}
+{""first"": 10, ""second"": 10, ""overlap"": 0, ""query"": ""?page=2"", ""width"": 390, ""page"": 2}
+{""first"": 10, ""second"": 10, ""overlap"": 0, ""query"": ""?page=2"", ""width"": 320, ""page"": 2}","evidence/browser.json mục 14
+evidence/browser.json mục 28
+evidence/browser.json mục 42
+evidence/last-checks.json mục 3
+evidence/last-checks.json mục 10
+evidence/last-checks.json mục 16",Đạt
+Danh mục admin,TC_AC_002,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent
+Tạo danh mục bằng form, tìm mục vừa tạo và mở đường dẫn storefront hoạt động.","{""created"": ""UI parent category 1440-1795222802826"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+419 !== 422
+
+{""created"": ""UI parent category 320-1795222844864"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+{""created"": true, ""rowCount"": 1, ""publicHttp"": 200, ""path"": ""/danh-muc/qa-category-5223664999""}","evidence/admin-crud.json mục 1
+evidence/admin-crud.json mục 4
+evidence/admin-crud.json mục 7
+evidence/last-targeted.json mục 4",Đạt
+Danh mục admin,TC_AC_003,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent
+Kiểm mục hoạt động có sản phẩm trong bộ lọc, sửa tên, đối chiếu sau tải lại, ẩn rồi kiểm shop.","{""created"": ""UI parent category 1440-1795222802826"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+419 !== 422
+
+{""created"": ""UI parent category 320-1795222844864"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+{""visibleBefore"": true, ""updatedLabel"": true, ""visibleAfterHide"": false}","evidence/admin-crud.json mục 1
+evidence/admin-crud.json mục 4
+evidence/admin-crud.json mục 7
+evidence/last-targeted.json mục 6",Đạt
+Danh mục admin,TC_AC_004,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent,"{""created"": ""UI parent category 1440-1795222802826"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+419 !== 422
+
+{""created"": ""UI parent category 320-1795222844864"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}","evidence/admin-crud.json mục 1
+evidence/admin-crud.json mục 4
+evidence/admin-crud.json mục 7",Đạt
+Danh mục admin,TC_AC_005,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,Xóa danh mục/hãng khi SP liên kết đã xóa mềm và có đơn.,"Cả hai thao tác bị chặn; quan hệ với đơn, sản phẩm đã xóa mềm và ảnh giữ nguyên.",evidence/laravel-mysql.json · test_tc_ac_005_ab_005_soft_deleted_products_preserve_orders_and_images,Đạt
+Danh mục admin,TC_AC_006,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent,"{""created"": ""UI parent category 1440-1795222802826"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+419 !== 422
+
+{""created"": ""UI parent category 320-1795222844864"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}","evidence/admin-crud.json mục 1
+evidence/admin-crud.json mục 4
+evidence/admin-crud.json mục 7",Đạt
+Danh mục admin,TC_AC_007,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates,"Input preserved on Escape, modal focus contained, confirmed discard returned to list","evidence/admin-actions.json mục 2
+evidence/admin-actions.json mục 6
+evidence/admin-actions.json mục 10",Đạt
+Thương hiệu admin,TC_AB_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form
+Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang","Kết quả lượt kiểm chưa đủ để chốt. locator.innerText: Timeout 8000ms exceeded.
+
+{""before"": ""1\tQA brand 1\tqa-brand-1\t11\tHiện\tSửa Xóa"", ""after"": ""11\tQA brand 11\tqa-brand-11\t1\tHiện\tSửa Xóa"", ""page"": 2}
+{""first"": 10, ""second"": 10, ""overlap"": 0, ""query"": ""?page=2"", ""width"": 1440, ""page"": 2}
+{""first"": 10, ""second"": 10, ""overlap"": 0, ""query"": ""?page=2"", ""width"": 390, ""page"": 2}
+{""first"": 10, ""second"": 10, ""overlap"": 0, ""query"": ""?page=2"", ""width"": 320, ""page"": 2}","evidence/browser.json mục 13
+evidence/browser.json mục 27
+evidence/browser.json mục 41
+evidence/last-checks.json mục 4
+evidence/last-checks.json mục 11
+evidence/last-checks.json mục 17",Đạt
+Thương hiệu admin,TC_AB_002,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent
+Tạo thương hiệu bằng form, tìm mục vừa tạo và mở đường dẫn storefront hoạt động.","{""created"": ""UI parent brand 1440-1795222802826"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+Kết quả lượt kiểm chưa đủ để chốt. locator.click: Timeout 10000ms exceeded.
+
+{""created"": ""UI parent brand 320-1795222844864"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+{""created"": true, ""rowCount"": 1, ""publicHttp"": 200, ""path"": ""/thuong-hieu/qa-brand-5223664999""}","evidence/admin-crud.json mục 2
+evidence/admin-crud.json mục 5
+evidence/admin-crud.json mục 8
+evidence/last-targeted.json mục 5",Đạt
+Thương hiệu admin,TC_AB_003,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent
+Kiểm mục hoạt động có sản phẩm trong bộ lọc, sửa tên, đối chiếu sau tải lại, ẩn rồi kiểm shop.","{""created"": ""UI parent brand 1440-1795222802826"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+Kết quả lượt kiểm chưa đủ để chốt. locator.click: Timeout 10000ms exceeded.
+
+{""created"": ""UI parent brand 320-1795222844864"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+{""visibleBefore"": true, ""updatedLabel"": true, ""visibleAfterHide"": false}","evidence/admin-crud.json mục 2
+evidence/admin-crud.json mục 5
+evidence/admin-crud.json mục 8
+evidence/last-targeted.json mục 7",Đạt
+Thương hiệu admin,TC_AB_004,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent,"{""created"": ""UI parent brand 1440-1795222802826"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+Kết quả lượt kiểm chưa đủ để chốt. locator.click: Timeout 10000ms exceeded.
+
+{""created"": ""UI parent brand 320-1795222844864"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}","evidence/admin-crud.json mục 2
+evidence/admin-crud.json mục 5
+evidence/admin-crud.json mục 8",Đạt
+Thương hiệu admin,TC_AB_005,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,Xóa danh mục/hãng khi SP liên kết đã xóa mềm và có đơn.,"Cả hai thao tác bị chặn; quan hệ với đơn, sản phẩm đã xóa mềm và ảnh giữ nguyên.",evidence/laravel-mysql.json · test_tc_ac_005_ab_005_soft_deleted_products_preserve_orders_and_images,Đạt
+Thương hiệu admin,TC_AB_006,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Create through form; native required field; edit name and uncheck status; cancel deletion; confirm deletion of empty parent,"{""created"": ""UI parent brand 1440-1795222802826"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}
+Kết quả lượt kiểm chưa đủ để chốt. locator.click: Timeout 10000ms exceeded.
+
+{""created"": ""UI parent brand 320-1795222844864"", ""edited_status"": ""Ẩn"", ""empty_field_rejected"": true, ""name_256_http"": 422, ""cancel_preserved"": true, ""confirmed_deleted"": true}","evidence/admin-crud.json mục 2
+evidence/admin-crud.json mục 5
+evidence/admin-crud.json mục 8",Đạt
+Thương hiệu admin,TC_AB_007,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Change name; Cancel opens modal; keyboard Tab stays inside; Escape preserves input and restores focus; confirm discard navigates,"Input preserved on Escape, modal focus contained, confirmed discard returned to list","evidence/admin-actions.json mục 3
+evidence/admin-actions.json mục 7
+evidence/admin-actions.json mục 11",Đạt
+Đơn hàng admin,TC_AO_001,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form
+Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang","Kết quả lượt kiểm chưa đủ để chốt. locator.innerText: Timeout 8000ms exceeded.
+
+{""before"": ""QAREV-web-5bcdca95\tQA Review\[email QA]\t0900000001\t600,000₫\tHoàn thành\t21/11/2026 00:58\tChi tiết"", ""after"": ""QA-SEED-11\tQA <b>Customer A</b>\[email QA]\t0912345678\t499,999₫\tHoàn thành\t21/11/2026 00:53\tChi tiết"", ""page"": 2}
+{""first"": 15, ""second"": 14, ""overlap"": 0, ""query"": ""?status=completed&page=2"", ""width"": 1440, ""page"": 2}
+{""first"": 15, ""second"": 14, ""overlap"": 0, ""query"": ""?status=completed&page=2"", ""width"": 390, ""page"": 2}
+{""first"": 15, ""second"": 14, ""overlap"": 0, ""query"": ""?status=completed&page=2"", ""width"": 320, ""page"": 2}","evidence/browser.json mục 12
+evidence/browser.json mục 26
+evidence/browser.json mục 40
+evidence/last-checks.json mục 6
+evidence/last-checks.json mục 13
+evidence/last-checks.json mục 19",Đạt
+Đơn hàng admin,TC_AO_002,Playwright / Chromium,"MySQL QA 3307
+MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Đọc chi tiết đơn pending và bấm mở form đổi trạng thái, rồi đóng không lưu
+Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy
+Mở đúng đơn chứa sản phẩm đã xóa mềm và so người nhận, snapshot và lựa chọn trạng thái với MySQL.","Kết quả lượt kiểm chưa đủ để chốt. locator.innerText: Timeout 7000ms exceeded.
+Kết quả lượt kiểm chưa đủ để chốt. locator.click: Timeout 7000ms exceeded.
+Kết quả lượt kiểm chưa đủ để chốt. {""choices"": [""processing"", ""cancelled""], ""visibleBeforeEscape"": true, ""ariaHidden"": ""true"", ""accessibleDialogCount"": 0, ""stillOpenAfterEscape"": true, ""closedByClick"": true, ""defect"": true, ""image"": ""1440x900-order-modal-a11y.png""}
+Kết quả lượt kiểm chưa đủ để chốt. {""choices"": [""processing"", ""cancelled""], ""visibleBeforeEscape"": true, ""ariaHidden"": ""true"", ""accessibleDialogCount"": 0, ""stillOpenAfterEscape"": true, ""closedByClick"": true, ""defect"": true, ""image"": ""390x844-order-modal-a11y.png""}
+Kết quả lượt kiểm chưa đủ để chốt. {""choices"": [""processing"", ""cancelled""], ""visibleBeforeEscape"": true, ""ariaHidden"": ""true"", ""accessibleDialogCount"": 0, ""stillOpenAfterEscape"": true, ""closedByClick"": true, ""defect"": true, ""image"": ""320x568-order-modal-a11y.png""}
+{""orderId"": 36, ""recipientMatched"": true, ""originalSku"": ""UI-SKU-1440-1795222802826"", ""size"": ""42"", ""color"": ""Black"", ""total"": 529999, ""current"": ""pending"", ""statuses"": [""cancelled"", ""completed"", ""pending"", ""processing""], ""choices"": [""processing"", ""cancelled""], ""deletedProduct"": true}","evidence/dashboard-orders.json mục 2
+evidence/dashboard-orders.json mục 7
+evidence/dashboard-orders.json mục 10
+evidence/supplement.json mục 3
+evidence/supplement.json mục 4
+evidence/supplement.json mục 5
+evidence/last-targeted.json mục 3",Đạt
+Đơn hàng admin,TC_AO_003,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"POST các trạng thái hợp lệ, trạng thái lạ và ID mất; đọc tồn sau mỗi lần.","Đang xử lý và hoàn thành đều còn tồn 3. Hủy tăng lên 5; khôi phục về 3. Trạng thái lạ bị từ chối, ID không tồn tại trả 404.",evidence/laravel-mysql.json · test_tc_ao_003_005_007_and_admin_acl,Đạt
+Đơn hàng admin,TC_AO_004,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Hủy hai lần đơn SL 2, sau đó thử khôi phục đơn hai dòng khi SKU thứ hai thiếu tồn.","Hủy lặp giữ tồn 5. Lần khôi phục hụt giữ trạng thái cancelled và tồn hai SKU 5, 1.",evidence/laravel-mysql.json · test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent,Đạt
+Đơn hàng admin,TC_AO_005,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"POST các trạng thái hợp lệ, trạng thái lạ và ID mất; đọc tồn sau mỗi lần.","Đang xử lý và hoàn thành đều còn tồn 3. Hủy tăng lên 5; khôi phục về 3. Trạng thái lạ bị từ chối, ID không tồn tại trả 404.",evidence/laravel-mysql.json · test_tc_ao_003_005_007_and_admin_acl,Đạt
+Đơn hàng admin,TC_AO_006,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Hủy hai lần đơn SL 2, sau đó thử khôi phục đơn hai dòng khi SKU thứ hai thiếu tồn.","Hủy lặp giữ tồn 5. Lần khôi phục hụt giữ trạng thái cancelled và tồn hai SKU 5, 1.",evidence/laravel-mysql.json · test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent,Đạt
+Đơn hàng admin,TC_AO_007,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"POST các trạng thái hợp lệ, trạng thái lạ và ID mất; đọc tồn sau mỗi lần.","Đang xử lý và hoàn thành đều còn tồn 3. Hủy tăng lên 5; khôi phục về 3. Trạng thái lạ bị từ chối, ID không tồn tại trả 404.",evidence/laravel-mysql.json · test_tc_ao_003_005_007_and_admin_acl,Đạt
+Người dùng admin,TC_AU_001,Playwright / Chromium,"MySQL QA 3307
+MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 320x568","Kiểm cột và vai trò của bảng người dùng, bấm trang 2, so ID và đối chiếu user mới nhất với DB
+Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang
+Đọc ID và vai trò ở trang 1 và 2, đối chiếu giá trị và cột với MySQL.","Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+Kết quả lượt kiểm chưa đủ để chốt. {""diagnostic"": ""The expression evaluated to a falsy value:"", ""route"": ""/admin/nguoi-dung""}
+{""columns"": [""ID"", ""TÊN"", ""EMAIL"", ""SĐT"", ""ĐỊA CHỈ"", ""ADMIN"", ""NGÀY TẠO""], ""pageOne"": 15, ""pageTwo"": 15, ""rolesMatched"": 30, ""defect"": false}","evidence/dashboard-orders.json mục 4
+evidence/last-checks.json mục 7
+evidence/last-checks.json mục 20
+evidence/last-targeted.json mục 1",Đạt
+Người dùng admin,TC_AU_002,Playwright / Chromium,"MySQL QA 3307
+MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 320x568","Kiểm cột và vai trò của bảng người dùng, bấm trang 2, so ID và đối chiếu user mới nhất với DB
+Mở bảng quản trị, bấm trang 2, đọc hàng và bộ lọc; mở hành động và đo cuộn ngang
+Bấm link trang 2 trên UI rồi đối chiếu kích thước, ID trùng và thứ tự ngày tạo của hai trang.","Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+Kết quả lượt kiểm chưa đủ để chốt. {""diagnostic"": ""The expression evaluated to a falsy value:"", ""route"": ""/admin/nguoi-dung""}
+{""pageOne"": 15, ""pageTwo"": 15, ""overlap"": [], ""descending"": true, ""latestFirst"": true, ""sameTimestamp"": false, ""defect"": false}","evidence/dashboard-orders.json mục 4
+evidence/last-checks.json mục 7
+evidence/last-checks.json mục 20
+evidence/last-targeted.json mục 2",Đạt
+Thông báo realtime,TC_RT_001,Playwright / Chromium,"MySQL QA 3307
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568
+MySQL QA 3307 · 1440x900","Mở và đóng chuông thông báo, đo hộp hiển thị trong viewport
+Bấm chuông, kiểm panel nằm trong viewport và đóng lại","Kết quả lượt kiểm chưa đủ để chốt. locator.click: Timeout 7000ms exceeded.
+{""panelWidth"": 350, ""viewport"": 390, ""closed"": true}
+{""panelWidth"": 280, ""viewport"": 320, ""closed"": true}
+{""panelWidth"": 390, ""empty"": true, ""closed"": true}
+{""panelWidth"": 350, ""empty"": true, ""closed"": true}
+{""panelWidth"": 280, ""empty"": true, ""closed"": true}","evidence/dashboard-orders.json mục 3
+evidence/dashboard-orders.json mục 8
+evidence/dashboard-orders.json mục 11
+evidence/last-checks.json mục 2
+evidence/last-checks.json mục 9
+evidence/last-checks.json mục 15",Đạt
+Thông báo realtime,TC_RT_002,"Playwright + Laravel worker + Reverb + Mailpit
+Playwright","Bundle QA build riêng, 1440×900, A/B/admin
+1440×900","Worker processes queued jobs; admin receives event without reload; harmless markup remains text; open exact order; email appears in Mailpit
+Chụp thông báo nhận được từ Reverb trước thao tác mở đơn.","{""order_id"": 39, ""admin_opened"": ""http://127.0.0.1:8091/admin/don-hang/39"", ""html_elements_from_name"": 0, ""mailpit_message_id"": ""WU6gTMt9ETdYhTFERzaf2R"", ""subject"": ""Xác nhận đơn hàng #DH20261121L5KASRKB"", ""queued_then_processed"": true}
+Có mục của đơn fixture.","evidence/realtime-final.json mục 4 | evidence/realtime-bundle-identity.json
+evidence/realtime-final-admin-notification.png",Đạt
+Thông báo realtime,TC_RT_003,"Playwright + Laravel worker + Reverb + Mailpit
+Playwright","Bundle QA build riêng, 1440×900, A/B/admin
+1440×900","A subscribes to order; B fails subscription; admin changes status; A badge updates without F5 and B receives no status payload; status email arrives
+Đọc badge trên tài liệu ban đầu sau khi worker phát sự kiện.","{""order_id"": 39, ""a_badge"": ""Đang xử lý"", ""b_events"": 0, ""received"": [], ""refreshed"": false, ""badges"": [""Đang xử lý""], ""persisted"": 200, ""queued_jobs_before_worker"": 2, ""failed_jobs_before"": 0, ""failed_jobs_after"": 0, ""mailpit_order_messages"": [""Cập nhật đơn hàng #DH20261121L5KASRKB - Đang xử lý"", ""Xác nhận đơn hàng #DH20261121L5KASRKB""]}
+Badge chuyển sang Đang xử lý.","evidence/realtime-final.json mục 5 | evidence/realtime-bundle-identity.json
+evidence/realtime-final-customer-status.png",Đạt
+Thông báo realtime,TC_RT_004,"HTTP auth kênh
+Playwright + Laravel worker + Reverb + Mailpit","Ba phiên A/B/admin
+Bundle QA build riêng, 1440×900, A/B/admin","Gửi POST /broadcasting/auth với CSRF hợp lệ cho kênh đơn của A và kênh admin.
+Authorize broadcasting separately from the actual WebSocket; A/admin 200 and B 403 for A order","{""a"": {""customer"": 200, ""admin"": 403}, ""b"": {""customer"": 403, ""admin"": 403}, ""admin"": {""customer"": 200, ""admin"": 200}}
+{""a"": 200, ""b"": 403, ""admin"": 200}","evidence/integrations.json mục 1
+evidence/realtime-final.json mục 3 | evidence/realtime-bundle-identity.json",Đạt
+Email và hàng đợi,TC_MAIL_001,"Queue worker Laravel + Mailpit + MySQL
+Playwright + Laravel worker + Reverb + Mailpit","8091/3307/8026 · 2 × 650.000đ
+Bundle QA build riêng, 1440×900, A/B/admin","Đọc job/QA inbox trước; chạy worker thật đến hết; đối chiếu số job và tìm email của đơn 2 × 650.000đ
+Worker processes queued jobs; admin receives event without reload; harmless markup remains text; open exact order; email appears in Mailpit","{""before"": {""jobs"": 14, ""failed_jobs"": 0, ""orders"": 33, ""reviews"": 0}, ""after"": {""jobs"": 0, ""failed_jobs"": 0, ""orders"": 35, ""reviews"": 2}, ""workerDone"": 14, ""workerFailed"": 0, ""mailpitBefore"": 0, ""mailpitAfter"": 7, ""priceMail"": {""id"": ""6QR8ohnocugKmAwSyk5N3E"", ""codeMatches"": true, ""toFixture"": true, ""skuMatches"": true, ""unitMatches"": true, ""totalMatches"": true, ""recipientMatchesSyntheticPrice"": true}}
+{""order_id"": 39, ""admin_opened"": ""http://127.0.0.1:8091/admin/don-hang/39"", ""html_elements_from_name"": 0, ""mailpit_message_id"": ""WU6gTMt9ETdYhTFERzaf2R"", ""subject"": ""Xác nhận đơn hàng #DH20261121L5KASRKB"", ""queued_then_processed"": true}","evidence/integrations.json mục 2 | evidence/queue-worker.log
+evidence/realtime-final.json mục 4 | evidence/realtime-bundle-identity.json",Đạt
+Email và hàng đợi,TC_MAIL_002,"HTTP Mailpit + MySQL
+Playwright + Laravel worker + Reverb + Mailpit","8026, địa chỉ nhận QA
+Bundle QA build riêng, 1440×900, A/B/admin","Mở hai email của đúng mã đơn trên Mailpit; đối chiếu chủ đề, trạng thái trên UI và cùng người nhận tổng hợp.
+A subscribes to order; B fails subscription; admin changes status; A badge updates without F5 and B receives no status payload; status email arrives","{""messageId"": ""mFnbFFjANp22SGi45D5m5P"", ""matchingCode"": true, ""status"": ""Đang xử lý"", ""recipientSame"": true, ""oneRecipient"": true}
+{""order_id"": 39, ""a_badge"": ""Đang xử lý"", ""b_events"": 0, ""received"": [], ""refreshed"": false, ""badges"": [""Đang xử lý""], ""persisted"": 200, ""queued_jobs_before_worker"": 2, ""failed_jobs_before"": 0, ""failed_jobs_after"": 0, ""mailpit_order_messages"": [""Cập nhật đơn hàng #DH20261121L5KASRKB - Đang xử lý"", ""Xác nhận đơn hàng #DH20261121L5KASRKB""]}","evidence/mail-content.json mục 1
+evidence/realtime-final.json mục 5 | evidence/realtime-bundle-identity.json",Đạt
+Email và hàng đợi,TC_MAIL_003,Playwright / Chromium,MySQL QA 3307 · 390x844,"Gửi form quên mật khẩu, lấy message QA trong Mailpit, mở link đúng host, đặt lại, thử mật khẩu cũ và mới
+Gửi form khôi phục, mở mail đúng người nhận, kiểm host, đổi mật khẩu và đối chiếu đăng nhập bằng từng mật khẩu","Kết quả lượt kiểm chưa đủ để chốt. page.waitForNavigation: Timeout 7000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+============================================================
+{""mailpitMessageId"": ""7D64ZqnLxPmSJ9uZ5MAHnA"", ""exactRecipient"": true, ""formOrigin"": ""http://127.0.0.1:8091"", ""formHttp"": 200, ""oldLoginAccepted"": false, ""newLoginAccepted"": true}","evidence/accounts-retry.json mục 18
+evidence/password-flow.json mục 2",Đạt
+Email và hàng đợi,TC_MAIL_004,"Queue worker Laravel + Mailpit + MySQL
+Playwright + Laravel worker + Reverb + Mailpit","8091/3307/8026 · 2 × 650.000đ
+Bundle QA build riêng, 1440×900, A/B/admin","Đọc job/QA inbox trước; chạy worker thật đến hết; đối chiếu số job và tìm email của đơn 2 × 650.000đ
+Stop worker; A places order through API; inspect queued jobs and Mailpit before starting worker","{""before"": {""jobs"": 14, ""failed_jobs"": 0, ""orders"": 33, ""reviews"": 0}, ""after"": {""jobs"": 0, ""failed_jobs"": 0, ""orders"": 35, ""reviews"": 2}, ""workerDone"": 14, ""workerFailed"": 0, ""mailpitBefore"": 0, ""mailpitAfter"": 7, ""priceMail"": {""id"": ""6QR8ohnocugKmAwSyk5N3E"", ""codeMatches"": true, ""toFixture"": true, ""skuMatches"": true, ""unitMatches"": true, ""totalMatches"": true, ""recipientMatchesSyntheticPrice"": true}}
+{""order_id"": 39, ""order_code"": ""DH20261121L5KASRKB"", ""http"": 201, ""jobs_before"": 0, ""jobs_after"": 2, ""mailpit_before"": 12, ""mailpit_after"": 12}","evidence/integrations.json mục 2 | evidence/queue-worker.log
+evidence/realtime-final.json mục 2 | evidence/realtime-bundle-identity.json",Đạt
+API xác thực và hồ sơ,TC_AA_001,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Đăng ký, đăng nhập, đọc/sửa hồ sơ, đổi mật khẩu và thu hồi token; kiểm JSON/DB.","201 đăng ký, 200 đăng nhập, sai mật khẩu 422. Cập nhật hợp lệ lưu; request thiếu tên bị từ chối. Token thiếu, sai và thu hồi trả 401.",evidence/laravel-mysql.json · test_tc_aa_001_002_003_004_005_real_token_lifecycle_and_profile,Đạt
+API xác thực và hồ sơ,TC_AA_002,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Đăng ký, đăng nhập, đọc/sửa hồ sơ, đổi mật khẩu và thu hồi token; kiểm JSON/DB.","201 đăng ký, 200 đăng nhập, sai mật khẩu 422. Cập nhật hợp lệ lưu; request thiếu tên bị từ chối. Token thiếu, sai và thu hồi trả 401.",evidence/laravel-mysql.json · test_tc_aa_001_002_003_004_005_real_token_lifecycle_and_profile,Đạt
+API xác thực và hồ sơ,TC_AA_003,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Đăng ký, đăng nhập, đọc/sửa hồ sơ, đổi mật khẩu và thu hồi token; kiểm JSON/DB.","201 đăng ký, 200 đăng nhập, sai mật khẩu 422. Cập nhật hợp lệ lưu; request thiếu tên bị từ chối. Token thiếu, sai và thu hồi trả 401.",evidence/laravel-mysql.json · test_tc_aa_001_002_003_004_005_real_token_lifecycle_and_profile,Đạt
+API xác thực và hồ sơ,TC_AA_004,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Đăng ký, đăng nhập, đọc/sửa hồ sơ, đổi mật khẩu và thu hồi token; kiểm JSON/DB.","201 đăng ký, 200 đăng nhập, sai mật khẩu 422. Cập nhật hợp lệ lưu; request thiếu tên bị từ chối. Token thiếu, sai và thu hồi trả 401.",evidence/laravel-mysql.json · test_tc_aa_001_002_003_004_005_real_token_lifecycle_and_profile,Đạt
+API xác thực và hồ sơ,TC_AA_005,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Đăng ký, đăng nhập, đọc/sửa hồ sơ, đổi mật khẩu và thu hồi token; kiểm JSON/DB.","201 đăng ký, 200 đăng nhập, sai mật khẩu 422. Cập nhật hợp lệ lưu; request thiếu tên bị từ chối. Token thiếu, sai và thu hồi trả 401.",evidence/laravel-mysql.json · test_tc_aa_001_002_003_004_005_real_token_lifecycle_and_profile,Đạt
+API danh mục sản phẩm,TC_ACAT_001,"Playwright / Chromium
+Laravel/PHPUnit + MySQL","MySQL QA 3307 · 1440x900
+sneakershop_qa_phpunit_20261121:3307 · transaction fixture","GET /api/products dùng search + size + màu; đọc links/meta; theo links.next và so slug/tập khả dụng, thử SKU ẩn riêng
+GET /api/products kết hợp filter cùng biến thể và xem payload phân trang.","{""http"": [200, 200, 404], ""pageOne"": 12, ""pageTwo"": 12, ""variantsMatched"": 24, ""perPage"": 12}
+Tập kết quả lọc theo SKU khả dụng và giấu SKU ẩn. Còn thiếu đối chiếu toàn bộ page API với fixture >12.","evidence/catalog-matrix.json mục 3
+evidence/laravel-mysql.json · test_tc_acat_001_004_public_catalog_and_hidden_slug, test_api_uses_variants_and_image_hierarchy_is_safe",Đạt
+API danh mục sản phẩm,TC_ACAT_002,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"GET API danh mục/hãng/danh sách và chi tiết sản phẩm, slug sai hoặc không hoạt động.",API công khai trả JSON với sản phẩm và biến thể; chi tiết ẩn hoặc không tồn tại trả 404; filter dữ liệu loại mục không hoạt động.,evidence/laravel-mysql.json · test_tc_acat_001_004_public_catalog_and_hidden_slug,Đạt
+API danh mục sản phẩm,TC_ACAT_003,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"GET API danh mục/hãng/danh sách và chi tiết sản phẩm, slug sai hoặc không hoạt động.",API công khai trả JSON với sản phẩm và biến thể; chi tiết ẩn hoặc không tồn tại trả 404; filter dữ liệu loại mục không hoạt động.,evidence/laravel-mysql.json · test_tc_acat_001_004_public_catalog_and_hidden_slug,Đạt
+API danh mục sản phẩm,TC_ACAT_004,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"GET API danh mục/hãng/danh sách và chi tiết sản phẩm, slug sai hoặc không hoạt động.",API công khai trả JSON với sản phẩm và biến thể; chi tiết ẩn hoặc không tồn tại trả 404; filter dữ liệu loại mục không hoạt động.,evidence/laravel-mysql.json · test_tc_acat_001_004_public_catalog_and_hidden_slug,Đạt
+API giỏ hàng,TC_ACART_001,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,POST/GET/PUT/DELETE giỏ chủ sở hữu và POST sai biến thể hoặc số lượng vượt tồn.,"201 thêm, GET có subtotal 500.000đ, PUT tăng thành 2, DELETE bỏ dòng. SKU sai và SL 6 với tồn 5 đều 422.",evidence/laravel-mysql.json · test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart,Đạt
+API giỏ hàng,TC_ACART_002,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,POST/GET/PUT/DELETE giỏ chủ sở hữu và POST sai biến thể hoặc số lượng vượt tồn.,"201 thêm, GET có subtotal 500.000đ, PUT tăng thành 2, DELETE bỏ dòng. SKU sai và SL 6 với tồn 5 đều 422.",evidence/laravel-mysql.json · test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart,Đạt
+API giỏ hàng,TC_ACART_003,"Playwright / Chromium
+HTTP thực + Playwright
+Laravel/PHPUnit + MySQL","MySQL QA 3307 · 390x844
+A và B fixture riêng
+sneakershop_qa_phpunit_20261121:3307 · transaction fixture","B dùng token API và phiên web riêng thử cập nhật và xóa dòng A, khách GET giỏ; đọc lại dữ liệu A
+B gửi PUT rồi DELETE vào dòng giỏ của A. A đọc lại dòng bằng token của mình.
+Token khách B gọi PUT và DELETE dòng giỏ của A; xác nhận quantity A.","{""http"": {""guest"": 302, ""webUpdate"": 404, ""webDelete"": 404, ""apiPut"": 422, ""apiDelete"": 404}, ""originalLines"": 2, ""ownerUnchanged"": true}
+PUT 422, DELETE 404. Dòng A vẫn tồn tại với quantity 1. Excel nêu mã 404 cho quyền sở hữu.","evidence/cart-flows.json mục 4
+evidence/laravel-mysql.json · test_tc_acart_003_put_is_422_delete_is_404_for_another_customer",Không đạt
+API yêu thích,TC_AW_001,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"A bật/tắt sản phẩm bằng API, B đọc danh sách riêng; kiểm bảo vệ token.","A nhận wished=true rồi false, B không có sản phẩm A. Các route API yêu cầu Sanctum.",evidence/laravel-mysql.json · test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart,Đạt
+API yêu thích,TC_AW_002,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"A bật/tắt sản phẩm bằng API, B đọc danh sách riêng; kiểm bảo vệ token.","A nhận wished=true rồi false, B không có sản phẩm A. Các route API yêu cầu Sanctum.",evidence/laravel-mysql.json · test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart,Đạt
+API đơn hàng,TC_AORD_001,"Playwright / Chromium
+Laravel/PHPUnit + MySQL","MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568
+sneakershop_qa_phpunit_20261121:3307 · transaction fixture
+MySQL QA 3307 · QA HTTP / MySQL","Reject missing fields, invalid prices, text/oversized images; create product with local images and SKUs; buy as A; edit/remove/add SKU and images; immutable order JSON; cancel then confirm soft deletion; image and order survive
+Checkout có SKU trên API, đọc lại chi tiết sau đổi size, color và SKU.
+Đối chiếu danh sách API đơn của A đúng order QA tạo qua API và kiểm server/API còn lưu snapshot","{""product_id"": 35, ""order_id"": 36, ""original_sku"": ""UI-SKU-1440-1795222802826"", ""snapshot_sku"": ""UI-SKU-1440-1795222802826"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-1440-1795222802826-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}
+Kết quả lượt kiểm chưa đủ để chốt. locator.fill: Timeout 10000ms exceeded.
+
+{""product_id"": 36, ""order_id"": 37, ""original_sku"": ""UI-SKU-320-1795222844864"", ""snapshot_sku"": ""UI-SKU-320-1795222844864"", ""unit_price"": 499999, ""stock_after_edit"": 4, ""invalid_fields_prices_images_http"": 422, ""removed_sku_cart_http"": 422, ""new_sku"": ""UI-SKU-320-1795222844864-NEW"", ""gallery_count"": 1, ""old_thumbnail_http"": 403, ""old_file_exists"": false, ""new_thumbnail_after_delete_http"": 200, ""public_product_after_delete_http"": 404}
+POST trả 201. Chi tiết đọc lại giữ SKU, size, màu và giá tại thời điểm mua. Lượt giá 650.000đ có đối chiếu tồn thực.
+{""id"": 38, ""listed"": true, ""detailHttp"": 200, ""sku"": ""QA-SKU-2-42-BLACK"", ""cartRows"": 0}","evidence/admin-crud.json mục 3
+evidence/admin-crud.json mục 6
+evidence/admin-crud.json mục 9
+evidence/laravel-mysql.json · test_tc_chk_006_api_500000_free_shipping_and_immutable_snapshot
+evidence/supplement.json mục 7",Đạt
+API đơn hàng,TC_AORD_002,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"POST đặt hàng API thiếu trường, rồi với trường hợp giỏ rỗng.","Cả hai trả 422, số đơn khách không tăng.",evidence/laravel-mysql.json · test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart,Đạt
+API đơn hàng,TC_AORD_003,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Khách khác yêu cầu trang thành công, chi tiết web/API và ID không tồn tại.","Từng URL sở hữu sai trả 404, không trả dữ liệu đơn.",evidence/laravel-mysql.json · test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart,Đạt
+API đánh giá,TC_AR_001,Playwright / Chromium,MySQL QA 3307 · 1440x900,Làm nóng PDP khi 0 review; gửi review api với khách đã mua; đọc lại trình duyệt và MySQL,"{""slug"": ""qa-review-api-5bcdca95"", ""before"": 0, ""postStatus"": 201, ""uiCount"": 0, ""dbCount"": 1, ""dbRating"": 4, ""commentVisible"": false, ""defect"": true, ""image"": ""api-review-state.png""}",evidence/review-gallery.json mục 6 | evidence/api-review-state.png,Không đạt
+API đánh giá,TC_AR_002,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"POST JSON không mua, sai rating, comment dài, hợp lệ, sau đó lặp.",Chưa mua 403. Sai dữ liệu và trùng 422. Tổng review hợp lệ tăng 1.,evidence/laravel-mysql.json · test_tc_ar_001_002_rev_004_rating_and_comment_boundaries,Đạt
+Tiện ích dòng lệnh,TC_CLI_001,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Chạy lệnh cho fixture 2 size × 2 màu, chạy lại rồi thử fixture không có legacy.","Bốn SKU duy nhất, tồn 3=min(3,4), giá 800.000đ. Lần lặp không đổi snapshot, fixture không legacy giữ 0 SKU.",evidence/laravel-mysql.json · test_tc_cli_001_002_generation_and_skip_preserve_the_full_variant_state,Đạt
+Tiện ích dòng lệnh,TC_CLI_002,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Chạy lệnh cho fixture 2 size × 2 màu, chạy lại rồi thử fixture không có legacy.","Bốn SKU duy nhất, tồn 3=min(3,4), giá 800.000đ. Lần lặp không đổi snapshot, fixture không legacy giữ 0 SKU.",evidence/laravel-mysql.json · test_tc_cli_001_002_generation_and_skip_preserve_the_full_variant_state,Đạt
+Tiện ích dòng lệnh,TC_CLI_003,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Chạy --force hai lần riêng cho một ID, so JSON toàn bộ variants, SKU xóa mềm và FK của cart/order.","Cả hai exit 0 và bộ rows trước/sau bằng nhau. Giữ giá, tồn, ID, SKU xóa mềm và tham chiếu; kỳ vọng Excel mô tả sinh lại SKU hiện hành.",evidence/laravel-mysql.json · test_tc_cli_003_repeated_force_preserves_ids_prices_stock_retired_rows_and_references,Không đạt
+Ca bổ sung,AUDIT_TS_SMOKE,TestSprite MCP và CLI,"8000, khách, yêu cầu 1440×900",Gọi generate_code_and_execute cho đúng AUDIT_TS_SMOKE rồi chạy lệnh CLI do MCP trả về một lần.,"CLI exit 1, Access denied. Không có raw report, mã lượt chạy hay bằng chứng trình duyệt.",evidence/testsprite.json,Bị chặn
+Ca bổ sung,AUDIT_HTTP_SMOKE,HTTP curl,"8000 và 8091, GET công khai","Yêu cầu /, /dang-nhap, /login, /san-pham và asset ảnh.","Cổng 8000 trả 200 cho trang chủ, đăng nhập /dang-nhap, danh sách và SVG. /login trả 404. Trên QA 8091, sản phẩm fixture trả 200.",evidence/http-smoke.json,Đạt
+Ca bổ sung,AUDIT_HOME_IMAGE_CLICK_QA,Playwright / Chromium,"8091 · 1440x900
+8091 · 390x844
+8091 · 320x568",Cuộn tới ảnh sản phẩm; chờ ảnh decode; bấm mở chi tiết; mở trang đăng nhập,"Ảnh giải mã được. Khi click giữa link ảnh, nút yêu thích chiếm vùng click và Playwright hết thời gian chờ.
+{""decoded"": {""width"": 800, ""height"": 800, ""src"": ""/images/product-placeholder.svg""}, ""product"": ""/san-pham/qa-shoe-1"", ""login"": 200, ""image"": ""390x844-product-image.png"", ""viewport"": [390, 844]}
+{""decoded"": {""width"": 800, ""height"": 800, ""src"": ""/images/product-placeholder.svg""}, ""product"": ""/san-pham/qa-shoe-1"", ""login"": 200, ""image"": ""320x568-product-image.png"", ""viewport"": [320, 568]}","evidence/smoke.json mục 2 | evidence/1440x900-product-image.png
+evidence/smoke.json mục 4 | evidence/390x844-product-image.png
+evidence/smoke.json mục 6 | evidence/320x568-product-image.png",Không đạt
+Ca bổ sung,AUDIT_SMOKE_BROWSER,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Cuộn đến từng cụm có sản phẩm trên 8000, decode ảnh mỗi cụm, kiểm tên/giá rồi bấm tiêu đề thẻ","{""examined"": [{""heading"": ""Sản phẩm nổi bật"", ""product"": ""Skechers Uno Stand on Air"", ""width"": 500, ""price"": ""1,950,000₫""}, {""heading"": ""Mới nhất"", ""product"": ""Skechers Go Walk Arch Fit"", ""width"": 554, ""price"": ""2,590,000₫""}, {""heading"": ""Sản phẩm đang sale"", ""product"": ""Skechers Uno Stand on Air"", ""width"": 500, ""price"": ""1,950,000₫""}, {""heading"": ""Đang được săn đón"", ""product"": ""Puma Velocity Nitro 3"", ""width"": 840, ""price"": ""2,610,000₫""}, {""heading"": ""Bán chạy nhất"", ""product"": ""Puma Velocity Nitro 3"", ""width"": 840, ""price"": ""2,610,000₫""}], ""detail"": ""/san-pham/skechers-uno-stand-on-air""}","evidence/catalog.json mục 1
+evidence/catalog.json mục 10
+evidence/catalog.json mục 15",Đạt
+Ca bổ sung,AUDIT_CLEAR_FILTERS,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Mở danh mục >= 24 fixture QA, bấm trang 2 thật, so cả hai tập slug và xóa lọc","{""query"": {""search"": ""QA shoe"", ""size"": ""42"", ""sort"": ""latest"", ""page"": ""2""}, ""pageOne"": [""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8"", ""/san-pham/qa-shoe-9"", ""/san-pham/qa-shoe-10"", ""/san-pham/qa-shoe-11"", ""/san-pham/qa-shoe-12""], ""pageTwo"": [""/san-pham/qa-shoe-13"", ""/san-pham/qa-shoe-14"", ""/san-pham/qa-shoe-15"", ""/san-pham/qa-shoe-16"", ""/san-pham/qa-shoe-17"", ""/san-pham/qa-shoe-18"", ""/san-pham/qa-shoe-19"", ""/san-pham/qa-shoe-20"", ""/san-pham/qa-shoe-21"", ""/san-pham/qa-shoe-22"", ""/san-pham/qa-shoe-23"", ""/san-pham/qa-shoe-24""], ""nextCleared"": true, ""image"": ""1440x900-catalog-page2.png""}
+{""query"": {""search"": ""QA shoe"", ""size"": ""42"", ""sort"": ""latest"", ""page"": ""2""}, ""pageOne"": [""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8"", ""/san-pham/qa-shoe-9"", ""/san-pham/qa-shoe-10"", ""/san-pham/qa-shoe-11"", ""/san-pham/qa-shoe-12""], ""pageTwo"": [""/san-pham/qa-shoe-13"", ""/san-pham/qa-shoe-14"", ""/san-pham/qa-shoe-15"", ""/san-pham/qa-shoe-16"", ""/san-pham/qa-shoe-17"", ""/san-pham/qa-shoe-18"", ""/san-pham/qa-shoe-19"", ""/san-pham/qa-shoe-20"", ""/san-pham/qa-shoe-21"", ""/san-pham/qa-shoe-22"", ""/san-pham/qa-shoe-23"", ""/san-pham/qa-shoe-24""], ""nextCleared"": true, ""image"": ""390x844-catalog-page2.png""}
+{""query"": {""search"": ""QA shoe"", ""size"": ""42"", ""sort"": ""latest"", ""page"": ""2""}, ""pageOne"": [""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8"", ""/san-pham/qa-shoe-9"", ""/san-pham/qa-shoe-10"", ""/san-pham/qa-shoe-11"", ""/san-pham/qa-shoe-12""], ""pageTwo"": [""/san-pham/qa-shoe-13"", ""/san-pham/qa-shoe-14"", ""/san-pham/qa-shoe-15"", ""/san-pham/qa-shoe-16"", ""/san-pham/qa-shoe-17"", ""/san-pham/qa-shoe-18"", ""/san-pham/qa-shoe-19"", ""/san-pham/qa-shoe-20"", ""/san-pham/qa-shoe-21"", ""/san-pham/qa-shoe-22"", ""/san-pham/qa-shoe-23"", ""/san-pham/qa-shoe-24""], ""nextCleared"": true, ""image"": ""320x568-catalog-page2.png""}","evidence/catalog.json mục 7 | evidence/1440x900-catalog-page2.png
+evidence/catalog.json mục 13 | evidence/390x844-catalog-page2.png
+evidence/catalog.json mục 18 | evidence/320x568-catalog-page2.png",Đạt
+Ca bổ sung,AUDIT_HTTP_NOT_FOUND,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Mở URL sản phẩm bất kỳ không tồn tại, URL đã xóa mềm ở lượt QA nếu có và URL trang không tồn tại
+GET PDP đã xóa mềm, slug giả và trang không tồn tại","Kết quả lượt kiểm chưa đủ để chốt. Expected values to be strictly equal:
+
+undefined !== 404
+
+{""softDeletedSku"": ""UI-SKU-1440-1795222802826"", ""softDeletedApi"": 404, ""missing"": [404, 404]}","evidence/catalog.json mục 9
+evidence/catalog.json mục 14
+evidence/catalog.json mục 19
+evidence/last-checks.json mục 21",Đạt
+Ca bổ sung,AUDIT_CATALOG_PATH_CACHE,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Bấm liên kết category trên homepage QA; so tập slug với API; mở danh sách trước rồi mở landing theo slug với cùng query
+Bấm liên kết brand trên homepage QA; so tập slug với API; mở danh sách trước rồi mở landing theo slug với cùng query","{""homepageHttp"": 200, ""landing"": ""/danh-muc/qa-category-12"", ""expected"": [""/san-pham/qa-shoe-12""], ""onClick"": [""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8"", ""/san-pham/qa-shoe-9"", ""/san-pham/qa-shoe-10"", ""/san-pham/qa-shoe-11"", ""/san-pham/qa-shoe-12""], ""unfiltered"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""afterWarm"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""mismatches"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""selected"": [""QA category 12"", ""Tất cả""], ""directQueryHttp"": 200, ""explicitlyFiltered"": [""/san-pham/qa-shoe-12""]}
+{""homepageHttp"": 200, ""landing"": ""/thuong-hieu/qa-brand-18"", ""expected"": [""/san-pham/qa-shoe-18""], ""onClick"": [""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8"", ""/san-pham/qa-shoe-9"", ""/san-pham/qa-shoe-10"", ""/san-pham/qa-shoe-11"", ""/san-pham/qa-shoe-12""], ""unfiltered"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""afterWarm"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""mismatches"": [""/san-pham/race-6b00ec4d041dd"", ""/san-pham/race-6b00ec470971a"", ""/san-pham/race-6b00ec4109136"", ""/san-pham/qa-price-e87a1fd7cd"", ""/san-pham/qa-shoe-1"", ""/san-pham/qa-shoe-2"", ""/san-pham/qa-shoe-3"", ""/san-pham/qa-shoe-4"", ""/san-pham/qa-shoe-5"", ""/san-pham/qa-shoe-6"", ""/san-pham/qa-shoe-7"", ""/san-pham/qa-shoe-8""], ""selected"": [""Tất cả"", ""QA brand 18""], ""directQueryHttp"": 200, ""explicitlyFiltered"": [""/san-pham/qa-shoe-18""]}","evidence/catalog-followup.json mục 1
+evidence/catalog-followup.json mục 2",Không đạt
+Ca bổ sung,AUDIT_SKU_PRICE_CART,Playwright + HTTP API + MySQL,"8091 · giá cha 500.000đ, SKU 650.000đ, SL 2 · 1440x900","Chọn size 42/Black, số lượng 2, thêm từ PDP và đọc dòng giỏ, phí ship, tổng","{""before"": {""parent"": 500000, ""sku_price"": 650000, ""stock"": 5, ""orders"": 0, ""items"": []}, ""price"": ""650,000₫"", ""subtotal"": ""1,300,000₫"", ""ship"": ""Phí vận chuyển\nMiễn phí"", ""total"": ""Tổng cộng\n1,300,000₫"", ""image"": ""price-cart.png"", ""slug"": ""qa-price-e87a1fd7cd""}",evidence/price.json mục 1 | evidence/price-cart.png,Đạt
+Ca bổ sung,AUDIT_SKU_PRICE_ORDER,Playwright + HTTP API + MySQL,"8091 · giá cha 500.000đ, SKU 650.000đ, SL 2 · 1440x900","Mở checkout từ giỏ, kiểm tổng; đặt COD; kiểm dòng SQL và API đơn bằng token tạm","{""orderId"": 25, ""summary"": [""Tạm tính\n1,300,000₫"", ""Phí vận chuyển\nMiễn phí""], ""total"": ""Tổng cộng\n1,300,000₫"", ""image"": ""price-checkout.png"", ""before"": {""parent"": 500000, ""sku_price"": 650000, ""stock"": 5, ""orders"": 0, ""items"": []}, ""after"": {""parent"": 500000, ""sku_price"": 650000, ""stock"": 3, ""orders"": 1, ""items"": [{""order_id"": 25, ""code"": ""DH20261121VQYG0RQZ"", ""status"": ""pending"", ""name"": ""QA SKU price e87a1fd7cd"", ""sku"": ""PRICE-e87a1fd7cd"", ""size"": ""42"", ""color"": ""Black"", ""quantity"": 2, ""price"": 650000, ""ship"": 0, ""total"": 1300000}]}, ""api"": {""http"": 200, ""unit"": 650000, ""quantity"": 2, ""total"": 1300000, ""ship"": 0}}",evidence/price.json mục 2 | evidence/price-checkout.png,Đạt
+Ca bổ sung,AUDIT_REPLAY_CHECKOUT,Playwright + HTTP API + MySQL,"8091 · giá cha 500.000đ, SKU 650.000đ, SL 2 · 1440x900","Gửi lại POST checkout với CSRF hợp lệ, đọc tồn và số đơn sau lặp","{""http"": 302, ""location"": ""/dat-hang/thanh-cong/25"", ""stockBefore"": 3, ""stockAfter"": 3, ""ordersBefore"": 1, ""ordersAfter"": 1}",evidence/price.json mục 3,Đạt
+Ca bổ sung,AUDIT_ORDER_HISTORY,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568",Mở lịch sử khách và chi tiết đơn có SKU đã đổi và sản phẩm đã xóa mềm. Đối chiếu snapshot MySQL và API,"{""sql"": {""code"": ""DH20261121F8SAOUME"", ""status"": ""pending"", ""total"": 529999, ""sku"": ""UI-SKU-1440-1795222802826"", ""size"": ""42"", ""color"": ""Black"", ""name"": ""UI Shoe 1440-1795222802826"", ""price"": 499999, ""quantity"": 1, ""productIsDeleted"": true}, ""apiHttp"": 200, ""uiItem"": ""UI Shoe 1440-1795222802826\nSize 42 - Black · SL 1\n499,999₫"", ""orderID"": 36, ""width"": 1440, ""fromList"": false}
+{""sql"": {""code"": ""DH20261121F8SAOUME"", ""status"": ""pending"", ""total"": 529999, ""sku"": ""UI-SKU-1440-1795222802826"", ""size"": ""42"", ""color"": ""Black"", ""name"": ""UI Shoe 1440-1795222802826"", ""price"": 499999, ""quantity"": 1, ""productIsDeleted"": true}, ""apiHttp"": 200, ""uiItem"": ""UI Shoe 1440-1795222802826\nSize 42 - Black · SL 1\n499,999₫"", ""orderID"": 36, ""width"": 395, ""fromList"": false}","evidence/dashboard-orders.json mục 5
+evidence/dashboard-orders.json mục 9
+evidence/dashboard-orders.json mục 12",Đạt
+Ca bổ sung,AUDIT_CONCURRENT_LAST,Hai tiến trình Laravel HTTP + MySQL/InnoDB,8091 + 8093 · khóa fixture và kết nối độc lập,"Khóa SKU cuối rồi gửi đồng thời hai checkout API bằng A/B, kiểm MySQL sau khi nhả khóa.","{""before"": {""product_id"": 26, ""variant_id"": 50, ""stock_before"": 1}, ""after"": {""stock"": 0, ""orders"": 1, ""states"": [""pending""], ""order_ids"": [26]}, ""http"": [201, 422], ""mysql_session_ids"": [18, 68, 69, 70], ""requests"": [8091, 8093]}",evidence/concurrency.json mục 1,Đạt
+Ca bổ sung,AUDIT_CONCURRENT_DUPLICATE,Hai tiến trình Laravel HTTP + MySQL/InnoDB,8091 + 8093 · khóa fixture và kết nối độc lập,"Khóa SKU rồi gửi đồng thời hai checkout API cùng A qua hai cổng, kiểm đơn và tồn.","{""before"": {""product_id"": 27, ""variant_id"": 51, ""stock_before"": 5}, ""after"": {""stock"": 4, ""orders"": 1, ""states"": [""pending""], ""order_ids"": [27]}, ""http"": [201, 422], ""mysql_session_ids"": [18, 74, 75, 76], ""requests"": [8091, 8093]}",evidence/concurrency.json mục 2,Đạt
+Ca bổ sung,AUDIT_CONCURRENT_CANCEL,Hai tiến trình Laravel HTTP + MySQL/InnoDB,8091 + 8093 · khóa fixture và kết nối độc lập,"Khóa dòng đơn rồi gửi hai request admin hủy qua hai cổng, kiểm số đơn, trạng thái và tồn.","{""before"": {""product_id"": 28, ""variant_id"": 52, ""stock_before"": 4, ""order_id"": 28}, ""after"": {""stock"": 5, ""orders"": 1, ""states"": [""cancelled""], ""order_ids"": [28]}, ""http"": [302, 302], ""mysql_session_ids"": [18, 80, 81, 82], ""requests"": [8091, 8093]}",evidence/concurrency.json mục 3,Đạt
+Ca bổ sung,AUDIT_STALE_CART,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"SKU 0, SKU tắt, cha ẩn hoặc xóa mềm sau khi đã vào giỏ; POST qua web và API, đọc đơn và tồn cả hai dòng.","8 tổ hợp bị từ chối. Web trả lỗi giỏ, API 422, số đơn của khách giữ 0 và SKU kiểm soát giữ nguyên tồn.",evidence/laravel-mysql.json · test_tc_chk_007_008_rejects_unavailable_cart_without_partial_inventory,Đạt
+Ca bổ sung,AUDIT_QUEUE_AFTER_COMMIT,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Dùng fixture commit thật rồi mô phỏng lỗi enqueue sau ghi đơn, kiểm response web và API.","Web trả chuyển hướng thành công, API 201, mỗi giỏ tạo đúng một đơn dù enqueue lỗi.",evidence/laravel-mysql.json · test_tc_chk_008_queue_failure_after_commit_keeps_success_response,Đạt
+Ca bổ sung,AUDIT_ADMIN_ATOMIC_EDIT,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,Sửa SP A với thumbnail mới và biến thể A hợp lệ trước ID từ SP B; so dữ liệu và tập ảnh sau lỗi.,Lỗi variants.1.id. Tên A và tồn không thay đổi. Ảnh cũ còn; không còn ảnh tải mới sau rollback.,evidence/laravel-mysql.json · test_tc_ap_009_foreign_variant_after_valid_row_is_atomic_including_files,Đạt
+Ca bổ sung,AUDIT_GALLERY_ROLLBACK,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,Mô phỏng lỗi insert gallery sau khi tải thumbnail/gallery; đối chiếu DB và Storage fake.,Lưu thất bại và rollback. Đường dẫn và file thumbnail cũ giữ nguyên; ảnh vừa tải được dọn.,evidence/laravel-mysql.json · test_tc_ap_007_failed_gallery_insert_cleans_new_files_and_keeps_old_files,Đạt
+Ca bổ sung,AUDIT_REVIEW_CANCELLED,Laravel/PHPUnit + MySQL,sneakershop_qa_phpunit_20261121:3307 · transaction fixture,"Gửi khi chưa mua, sau khi có đơn cancelled, rồi gửi trùng. Đọc số review.","Chưa mua tạo 0. Đơn cancelled cho phép tạo 1. Lần trùng bị từ chối, số review vẫn 1.",evidence/laravel-mysql.json · test_tc_rev_002_003_cancelled_purchase_is_currently_eligible_and_duplicate_rejected,Đạt
+Ca bổ sung,AUDIT_REVIEW_CACHE,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Làm nóng PDP khi 0 review; gửi review web với khách đã mua; đọc lại trình duyệt và MySQL
+Làm nóng PDP khi 0 review; gửi review api với khách đã mua; đọc lại trình duyệt và MySQL","{""slug"": ""qa-review-web-5bcdca95"", ""before"": 0, ""postStatus"": 302, ""uiCount"": 0, ""dbCount"": 1, ""dbRating"": 4, ""commentVisible"": false, ""defect"": true, ""image"": ""web-review-state.png""}
+{""slug"": ""qa-review-api-5bcdca95"", ""before"": 0, ""postStatus"": 201, ""uiCount"": 0, ""dbCount"": 1, ""dbRating"": 4, ""commentVisible"": false, ""defect"": true, ""image"": ""api-review-state.png""}","evidence/review-gallery.json mục 5 | evidence/web-review-state.png
+evidence/review-gallery.json mục 6 | evidence/api-review-state.png",Không đạt
+Ca bổ sung,AUDIT_BOT_PENDING,Playwright / Chromium,"MySQL QA 3307 · 1440x900 · Phản hồi nhà cung cấp được mô phỏng ở trình duyệt
+MySQL QA 3307 · 390x844 · Phản hồi nhà cung cấp được mô phỏng ở trình duyệt
+MySQL QA 3307 · 320x568 · Phản hồi nhà cung cấp được mô phỏng ở trình duyệt","Giữ phản hồi mock 503, quan sát nút chờ; trả lỗi và gửi lại để nhận 200","{""provider"": ""browser mock"", ""pendingDisabled"": true, ""serviceError"": true, ""requests"": 2, ""retryDisplayed"": true, ""keyboardClose"": true, ""image"": ""1440x900-bot-pending.png""}
+{""provider"": ""browser mock"", ""pendingDisabled"": true, ""serviceError"": true, ""requests"": 2, ""retryDisplayed"": true, ""keyboardClose"": true, ""image"": ""390x844-bot-pending.png""}
+{""provider"": ""browser mock"", ""pendingDisabled"": true, ""serviceError"": true, ""requests"": 2, ""retryDisplayed"": true, ""keyboardClose"": true, ""image"": ""320x568-bot-pending.png""}","evidence/chatbot-ui.json mục 2 | evidence/1440x900-bot-pending.png
+evidence/chatbot-ui.json mục 4 | evidence/390x844-bot-pending.png
+evidence/chatbot-ui.json mục 6 | evidence/320x568-bot-pending.png",Đạt
+Ca bổ sung,AUDIT_REVIEW_CACHE_POST_CLEAR,Laravel/MySQL + HTTP,8091 · fixture riêng,"GET PDP, xóa duy nhất cache key PDP của fixture, GET lại","{""slug"": ""qa-review-web-5bcdca95"", ""beforeShows"": false, ""afterShows"": true, ""cacheRemoved"": true}
+{""slug"": ""qa-review-api-5bcdca95"", ""beforeShows"": false, ""afterShows"": true, ""cacheRemoved"": true}","evidence/final-db-check.json mục 2
+evidence/final-db-check.json mục 3",Đạt
+Ca bổ sung,AUDIT_ORDER_MODAL_A11Y,Playwright / Chromium,"MySQL QA 3307 · 1440x900
+MySQL QA 3307 · 390x844
+MySQL QA 3307 · 320x568","Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy","{""choices"": [""processing"", ""cancelled""], ""visibleBeforeEscape"": true, ""ariaHidden"": ""true"", ""accessibleDialogCount"": 0, ""stillOpenAfterEscape"": true, ""closedByClick"": true, ""defect"": true, ""image"": ""1440x900-order-modal-a11y.png""}
+{""choices"": [""processing"", ""cancelled""], ""visibleBeforeEscape"": true, ""ariaHidden"": ""true"", ""accessibleDialogCount"": 0, ""stillOpenAfterEscape"": true, ""closedByClick"": true, ""defect"": true, ""image"": ""390x844-order-modal-a11y.png""}
+{""choices"": [""processing"", ""cancelled""], ""visibleBeforeEscape"": true, ""ariaHidden"": ""true"", ""accessibleDialogCount"": 0, ""stillOpenAfterEscape"": true, ""closedByClick"": true, ""defect"": true, ""image"": ""320x568-order-modal-a11y.png""}","evidence/supplement.json mục 3 | evidence/1440x900-order-modal-a11y.png
+evidence/supplement.json mục 4 | evidence/390x844-order-modal-a11y.png
+evidence/supplement.json mục 5 | evidence/320x568-order-modal-a11y.png",Không đạt
+Ca bổ sung,AUDIT_ORDER_HISTORY_ADMIN,Playwright / Chromium,MySQL QA 3307 · 1440x900,"Mở đúng đơn chứa sản phẩm đã xóa mềm và so người nhận, snapshot và lựa chọn trạng thái với MySQL.","{""orderId"": 36, ""recipientMatched"": true, ""originalSku"": ""UI-SKU-1440-1795222802826"", ""size"": ""42"", ""color"": ""Black"", ""total"": 529999, ""current"": ""pending"", ""statuses"": [""cancelled"", ""completed"", ""pending"", ""processing""], ""choices"": [""processing"", ""cancelled""], ""deletedProduct"": true}",evidence/last-targeted.json mục 3,Đạt
+Ca bổ sung,AUDIT_RT_TRANSPORT,Playwright / Chromium + HTTP,"Bundle đang phục vụ trên Laravel QA, 1440×900","Ba phiên; theo dõi socket thật, thử auth kênh khách và admin, bấm chuông","{""states"": {""a"": {""echo"": false, ""state"": null}, ""b"": {""echo"": false, ""state"": null}, ""admin"": {""echo"": false, ""state"": null}}, ""ws"": [], ""errors"": [], ""acl"": {""a"": {""customer"": 200, ""admin"": 403}, ""b"": {""customer"": 403, ""admin"": 403}, ""admin"": {""customer"": 200, ""admin"": 200}}, ""notification"": {""opened"": false, ""closed"": true}}",evidence/integrations.json mục 1,Bị chặn
+Ca bổ sung,AUDIT_SKU_PRICE_EMAIL,Queue worker Laravel + Mailpit + MySQL,8091/3307/8026 · 2 × 650.000đ,Đọc job/QA inbox trước; chạy worker thật đến hết; đối chiếu số job và tìm email của đơn 2 × 650.000đ,"{""before"": {""jobs"": 14, ""failed_jobs"": 0, ""orders"": 33, ""reviews"": 0}, ""after"": {""jobs"": 0, ""failed_jobs"": 0, ""orders"": 35, ""reviews"": 2}, ""workerDone"": 14, ""workerFailed"": 0, ""mailpitBefore"": 0, ""mailpitAfter"": 7, ""priceMail"": {""id"": ""6QR8ohnocugKmAwSyk5N3E"", ""codeMatches"": true, ""toFixture"": true, ""skuMatches"": true, ""unitMatches"": true, ""totalMatches"": true, ""recipientMatchesSyntheticPrice"": true}}",evidence/integrations.json mục 2 | evidence/queue-worker.log,Đạt
+Ca bổ sung,AUDIT_RT_QA_BUILD,Playwright + Reverb,"Bundle QA build riêng, 1440×900","Nạp asset JS chứa cấu hình realtime của QA, kiểm chứng kết nối và đăng ký kênh admin.","{""websocket"": ""connected"", ""channel"": ""private-admin.orders"", ""subscribed"": true, ""prior_failed_jobs"": 0, ""backlog_failures_during_setup"": 0}",evidence/realtime-final.json mục 1 | evidence/realtime-bundle-identity.json,Đạt

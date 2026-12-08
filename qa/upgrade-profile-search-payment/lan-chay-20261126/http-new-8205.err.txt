@@ -1,0 +1,306 @@
+[Thu Nov 26 16:59:19 2026] PHP 8.3.30 Development Server (http://127.0.0.1:8205) started
+[Thu Nov 26 16:59:31 2026] 127.0.0.1:54526 Accepted
+[Thu Nov 26 16:59:32 2026] 127.0.0.1:54526 Closing
+[Thu Nov 26 16:59:32 2026] 127.0.0.1:54528 Accepted
+[Thu Nov 26 16:59:33 2026] 127.0.0.1:54528 Closing
+[Thu Nov 26 16:59:33 2026] 127.0.0.1:54530 Accepted
+[Thu Nov 26 16:59:34 2026] 127.0.0.1:54530 Closing
+[Thu Nov 26 16:59:34 2026] 127.0.0.1:54533 Accepted
+[Thu Nov 26 16:59:35 2026] 127.0.0.1:54533 Closing
+[Thu Nov 26 16:59:35 2026] 127.0.0.1:54535 Accepted
+[Thu Nov 26 16:59:35 2026] 127.0.0.1:54535 Closing
+[Thu Nov 26 16:59:35 2026] 127.0.0.1:54538 Accepted
+[Thu Nov 26 16:59:36 2026] 127.0.0.1:54538 Closing
+[Thu Nov 26 16:59:36 2026] 127.0.0.1:54540 Accepted
+[Thu Nov 26 16:59:37 2026] 127.0.0.1:54540 Closing
+[Thu Nov 26 16:59:37 2026] 127.0.0.1:54543 Accepted
+[Thu Nov 26 16:59:38 2026] 127.0.0.1:54543 Closing
+[Thu Nov 26 16:59:38 2026] 127.0.0.1:52875 Accepted
+[Thu Nov 26 16:59:39 2026] 127.0.0.1:52875 Closing
+[Thu Nov 26 16:59:39 2026] 127.0.0.1:63014 Accepted
+[Thu Nov 26 16:59:40 2026] 127.0.0.1:63014 Closing
+[Thu Nov 26 16:59:40 2026] 127.0.0.1:60402 Accepted
+[Thu Nov 26 16:59:41 2026] 127.0.0.1:60402 Closing
+[Thu Nov 26 16:59:41 2026] 127.0.0.1:53700 Accepted
+[Thu Nov 26 16:59:41 2026] 127.0.0.1:53700 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:41 2026] 127.0.0.1:56679 Accepted
+[Thu Nov 26 16:59:41 2026] 127.0.0.1:56679 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:41 2026] 127.0.0.1:53700 Closing
+[Thu Nov 26 16:59:41 2026] 127.0.0.1:56679 Closing
+[Thu Nov 26 16:59:41 2026] 127.0.0.1:54961 Accepted
+[Thu Nov 26 16:59:41 2026] 127.0.0.1:54961 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:41 2026] 127.0.0.1:54961 Closing
+[Thu Nov 26 16:59:43 2026] 127.0.0.1:59176 Accepted
+[Thu Nov 26 16:59:43 2026] 127.0.0.1:59176 Closing
+[Thu Nov 26 16:59:43 2026] 127.0.0.1:54665 Accepted
+[Thu Nov 26 16:59:43 2026] 127.0.0.1:54665 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:43 2026] 127.0.0.1:59570 Accepted
+[Thu Nov 26 16:59:43 2026] 127.0.0.1:59570 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:43 2026] 127.0.0.1:54665 Closing
+[Thu Nov 26 16:59:44 2026] 127.0.0.1:59570 Closing
+[Thu Nov 26 16:59:44 2026] 127.0.0.1:58761 Accepted
+[Thu Nov 26 16:59:44 2026] 127.0.0.1:58761 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:44 2026] 127.0.0.1:58761 Closing
+[Thu Nov 26 16:59:44 2026] 127.0.0.1:63205 Accepted
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:63205 Closing
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:53827 Accepted
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:53827 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:56651 Accepted
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:56651 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:53827 Closing
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:56651 Closing
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:50178 Accepted
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:50178 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:50178 Closing
+[Thu Nov 26 16:59:45 2026] 127.0.0.1:49346 Accepted
+[Thu Nov 26 16:59:46 2026] 127.0.0.1:49346 Closing
+[Thu Nov 26 16:59:46 2026] 127.0.0.1:65479 Accepted
+[Thu Nov 26 16:59:46 2026] 127.0.0.1:65479 Closing
+[Thu Nov 26 16:59:46 2026] 127.0.0.1:54003 Accepted
+[Thu Nov 26 16:59:46 2026] 127.0.0.1:54003 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:46 2026] 127.0.0.1:59133 Accepted
+[Thu Nov 26 16:59:46 2026] 127.0.0.1:58851 Accepted
+[Thu Nov 26 16:59:46 2026] 127.0.0.1:59133 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:47 2026] 127.0.0.1:58851 Closing
+[Thu Nov 26 16:59:47 2026] 127.0.0.1:54003 Closing
+[Thu Nov 26 16:59:47 2026] 127.0.0.1:59133 Closing
+[Thu Nov 26 16:59:47 2026] 127.0.0.1:60667 Accepted
+[Thu Nov 26 16:59:47 2026] 127.0.0.1:60667 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:47 2026] 127.0.0.1:60667 Closing
+[Thu Nov 26 16:59:47 2026] 127.0.0.1:49411 Accepted
+[Thu Nov 26 16:59:48 2026] 127.0.0.1:49411 Closing
+[Thu Nov 26 16:59:48 2026] 127.0.0.1:57983 Accepted
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:57983 Closing
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:49566 Accepted
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:63142 Accepted
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:49566 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:63142 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:49566 Closing
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:63142 Closing
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:54073 Accepted
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:54073 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:54073 Closing
+[Thu Nov 26 16:59:49 2026] 127.0.0.1:53936 Accepted
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:53936 Closing
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:53066 Accepted
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:53066 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:64698 Accepted
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:62983 Accepted
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:64698 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:62983 [200]: GET /storage/products/nike-air-zoom-pegasus-40.jpg
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:53066 Closing
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:62983 Closing
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:64698 Closing
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:62364 Accepted
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:62364 [200]: GET /images/product-placeholder.svg
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:62364 Closing
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:62380 Accepted
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:62380 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:62380 Closing
+[Thu Nov 26 16:59:50 2026] 127.0.0.1:64797 Accepted
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:64797 Closing
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:59851 Accepted
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:58703 Accepted
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:59851 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:58703 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:59851 Closing
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:58703 Closing
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:54106 Accepted
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:54106 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:54106 Closing
+[Thu Nov 26 16:59:51 2026] 127.0.0.1:57161 Accepted
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:57161 Closing
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:56820 Accepted
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:56820 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:55560 Accepted
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:55560 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:56820 Closing
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:55560 Closing
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:60024 Accepted
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:60024 [200]: GET /storage/products/nike-air-zoom-pegasus-40.jpg
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:60024 Closing
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:62222 Accepted
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:62222 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:62222 Closing
+[Thu Nov 26 16:59:52 2026] 127.0.0.1:52654 Accepted
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:52654 Closing
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:63270 Accepted
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:63270 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:64507 Accepted
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:64507 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:63270 Closing
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:64507 Closing
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:62090 Accepted
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:62090 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:62090 Closing
+[Thu Nov 26 16:59:53 2026] 127.0.0.1:60503 Accepted
+[Thu Nov 26 16:59:54 2026] 127.0.0.1:60503 Closing
+[Thu Nov 26 16:59:55 2026] 127.0.0.1:55338 Accepted
+[Thu Nov 26 16:59:56 2026] 127.0.0.1:55338 Closing
+[Thu Nov 26 16:59:56 2026] 127.0.0.1:49732 Accepted
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:49732 Closing
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:58160 Accepted
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:58160 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:53775 Accepted
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:53775 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:58160 Closing
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:53775 Closing
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:53504 Accepted
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:53504 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:53504 Closing
+[Thu Nov 26 16:59:57 2026] 127.0.0.1:51792 Accepted
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:51792 Closing
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:64058 Accepted
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:64058 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:53489 Accepted
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:59249 Accepted
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:53489 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:59249 [200]: GET /storage/products/nike-air-zoom-pegasus-40.jpg
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:64058 Closing
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:59249 Closing
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:53489 Closing
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:52260 Accepted
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:52260 [200]: GET /favicon.ico
+[Thu Nov 26 16:59:58 2026] 127.0.0.1:52260 Closing
+[Thu Nov 26 17:00:00 2026] 127.0.0.1:63450 Accepted
+[Thu Nov 26 17:00:01 2026] 127.0.0.1:63450 Closing
+[Thu Nov 26 17:00:01 2026] 127.0.0.1:58572 Accepted
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:58572 Closing
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:59499 Accepted
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:59499 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:53099 Accepted
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:53099 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:59499 Closing
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:53099 Closing
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:57654 Accepted
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:57654 [200]: GET /favicon.ico
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:57654 Closing
+[Thu Nov 26 17:00:02 2026] 127.0.0.1:54519 Accepted
+[Thu Nov 26 17:00:03 2026] 127.0.0.1:54519 Closing
+[Thu Nov 26 17:00:03 2026] 127.0.0.1:63302 Accepted
+[Thu Nov 26 17:00:04 2026] 127.0.0.1:63302 Closing
+[Thu Nov 26 17:00:04 2026] 127.0.0.1:61136 Accepted
+[Thu Nov 26 17:00:04 2026] 127.0.0.1:61136 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 17:00:04 2026] 127.0.0.1:63427 Accepted
+[Thu Nov 26 17:00:04 2026] 127.0.0.1:63427 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 17:00:04 2026] 127.0.0.1:61136 Closing
+[Thu Nov 26 17:00:04 2026] 127.0.0.1:63427 Closing
+[Thu Nov 26 17:00:04 2026] 127.0.0.1:60968 Accepted
+[Thu Nov 26 17:00:04 2026] 127.0.0.1:60969 Accepted
+[Thu Nov 26 17:00:04 2026] 127.0.0.1:60968 [200]: GET /favicon.ico
+[Thu Nov 26 17:00:05 2026] 127.0.0.1:60969 Closing
+[Thu Nov 26 17:00:05 2026] 127.0.0.1:60968 Closing
+[Thu Nov 26 17:00:05 2026] 127.0.0.1:55947 Accepted
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:55947 Closing
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:63469 Accepted
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:63469 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:50486 Accepted
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:50486 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:63469 Closing
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:50486 Closing
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:57844 Accepted
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:57844 [200]: GET /favicon.ico
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:57844 Closing
+[Thu Nov 26 17:00:06 2026] 127.0.0.1:60940 Accepted
+[Thu Nov 26 17:00:07 2026] 127.0.0.1:60940 Closing
+[Thu Nov 26 17:00:07 2026] 127.0.0.1:54308 Accepted
+[Thu Nov 26 17:00:08 2026] 127.0.0.1:54308 Closing
+[Thu Nov 26 17:00:08 2026] 127.0.0.1:61751 Accepted
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:61751 Closing
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:52239 Accepted
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:52239 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:52100 Accepted
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:52100 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:52239 Closing
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:52100 Closing
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:58102 Accepted
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:58102 [200]: GET /favicon.ico
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:58102 Closing
+[Thu Nov 26 17:00:09 2026] 127.0.0.1:55170 Accepted
+[Thu Nov 26 17:00:10 2026] 127.0.0.1:55170 Closing
+[Thu Nov 26 17:00:10 2026] 127.0.0.1:56590 Accepted
+[Thu Nov 26 17:00:11 2026] 127.0.0.1:56590 Closing
+[Thu Nov 26 17:00:11 2026] 127.0.0.1:53721 Accepted
+[Thu Nov 26 17:00:11 2026] 127.0.0.1:52060 Accepted
+[Thu Nov 26 17:00:11 2026] 127.0.0.1:53721 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 17:00:11 2026] 127.0.0.1:52060 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 17:00:11 2026] 127.0.0.1:53721 Closing
+[Thu Nov 26 17:00:11 2026] 127.0.0.1:52060 Closing
+[Thu Nov 26 17:00:11 2026] 127.0.0.1:59358 Accepted
+[Thu Nov 26 17:00:11 2026] 127.0.0.1:59358 [200]: GET /favicon.ico
+[Thu Nov 26 17:00:11 2026] 127.0.0.1:59358 Closing
+[Thu Nov 26 17:00:12 2026] 127.0.0.1:49363 Accepted
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:49363 Closing
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:50787 Accepted
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:50787 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:49772 Accepted
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:53489 Accepted
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:49772 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:53489 [200]: GET /storage/products/nike-air-zoom-pegasus-40.jpg
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:50787 Closing
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:53489 Closing
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:49772 Closing
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:64866 Accepted
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:64866 [200]: GET /favicon.ico
+[Thu Nov 26 17:00:13 2026] 127.0.0.1:64866 Closing
+[Thu Nov 26 17:00:14 2026] 127.0.0.1:63117 Accepted
+[Thu Nov 26 17:00:15 2026] 127.0.0.1:63117 Closing
+[Thu Nov 26 17:00:15 2026] 127.0.0.1:50169 Accepted
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:50169 Closing
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:53917 Accepted
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:53917 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:62890 Accepted
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:62890 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:53917 Closing
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:62890 Closing
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:58516 Accepted
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:58516 [200]: GET /favicon.ico
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:58516 Closing
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:51281 Accepted
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:51281 Closing
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:63829 Accepted
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:63829 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 17:00:16 2026] 127.0.0.1:55726 Accepted
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:63703 Accepted
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:55726 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:63703 [200]: GET /storage/products/nike-air-zoom-pegasus-40.jpg
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:63829 Closing
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:63703 Closing
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:55726 Closing
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:61273 Accepted
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:61273 [200]: GET /favicon.ico
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:62713 Accepted
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:62713 Closing
+[Thu Nov 26 17:00:17 2026] 127.0.0.1:61273 Closing
+[Thu Nov 26 17:00:18 2026] 127.0.0.1:61680 Accepted
+[Thu Nov 26 17:00:18 2026] 127.0.0.1:61680 Closing
+[Thu Nov 26 17:00:18 2026] 127.0.0.1:54373 Accepted
+[Thu Nov 26 17:00:19 2026] 127.0.0.1:54373 Closing
+[Thu Nov 26 17:00:54 2026] 127.0.0.1:51303 Accepted
+[Thu Nov 26 17:00:55 2026] 127.0.0.1:51303 Closing
+[Thu Nov 26 17:00:55 2026] 127.0.0.1:51309 Accepted
+[Thu Nov 26 17:00:55 2026] 127.0.0.1:51309 Closing
+[Thu Nov 26 17:00:55 2026] 127.0.0.1:51315 Accepted
+[Thu Nov 26 17:00:56 2026] 127.0.0.1:51315 Closing
+[Thu Nov 26 17:00:56 2026] 127.0.0.1:51322 Accepted
+[Thu Nov 26 17:00:57 2026] 127.0.0.1:51322 Closing
+[Thu Nov 26 17:00:57 2026] 127.0.0.1:51332 Accepted
+[Thu Nov 26 17:00:57 2026] 127.0.0.1:51332 Closing
+[Thu Nov 26 19:10:01 2026] 127.0.0.1:57909 Accepted
+[Thu Nov 26 19:10:01 2026] 127.0.0.1:57909 Closing
+[Thu Nov 26 19:10:01 2026] 127.0.0.1:57911 Accepted
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57911 Closing
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57913 Accepted
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57913 [200]: GET /qa-feature-build/assets/app-DVXGPpnu.css
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57913 Closing
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57914 Accepted
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57914 [200]: GET /qa-feature-build/assets/app-oi5hmXtO.js
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57914 Closing
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57915 Accepted
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57915 [200]: GET /storage/products/nike-air-zoom-pegasus-40.jpg
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57915 Closing
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57916 Accepted
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57916 [200]: GET /storage/products/nike-air-zoom-pegasus-40.jpg
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57916 Closing
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57917 Accepted
+[Thu Nov 26 19:10:02 2026] 127.0.0.1:57917 Closing

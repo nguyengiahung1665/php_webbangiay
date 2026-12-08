@@ -1,0 +1,11 @@
+mysql-data/
+baseline/
+node_modules/
+*.pid
+fixture-private.json
+mailpit.db*
+
+npm-cache/
+
+lock-ready.json
+private/

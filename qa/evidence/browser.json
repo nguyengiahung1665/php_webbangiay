@@ -1,0 +1,608 @@
+[
+  {
+    "id": "LAYOUT /admin",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/san-pham",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/tao",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/31/sua",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc/tao",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu/tao",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/don-hang",
+    "viewport": "1440x900",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 1440,
+      "width": 1440
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "1440x900",
+    "steps": "Verify Chart instance and drawn canvas pixels",
+    "actual": {
+      "width": 697,
+      "height": 464,
+      "nonblank": true,
+      "points": 7
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "1440x900",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "123\t\n\tQA shoe\tQA category\tQA brand\t900,000₫\t—\tHiện\t—\tSửa Xóa",
+      "after": "47\t\n\tQA shoe 17\tQA category 17\tQA brand 17\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "1440x900",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "QA-SEED-8\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t20/11/2026 10:36\tChi tiết",
+      "after": "QA-SEED-23\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t20/11/2026 10:36\tChi tiết",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "1440x900",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "90\tQA brand\tbrand6b002758af5b0\t1\tHiện\tSửa Xóa",
+      "after": "32\tQA brand 17\tqa-brand-17\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AC_001",
+    "viewport": "1440x900",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "94\tQA category\tcat6b002758af243\t1\tHiện\tSửa Xóa",
+      "after": "36\tQA category 17\tqa-category-17\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/san-pham",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/tao",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/31/sua",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc/tao",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu/tao",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/don-hang",
+    "viewport": "390x844",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 390,
+      "width": 390
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "390x844",
+    "steps": "Verify Chart instance and drawn canvas pixels",
+    "actual": {
+      "width": 248,
+      "height": 200,
+      "nonblank": true,
+      "points": 7
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "390x844",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "123\t\n\tQA shoe\tQA category\tQA brand\t900,000₫\t—\tHiện\t—\tSửa Xóa",
+      "after": "47\t\n\tQA shoe 17\tQA category 17\tQA brand 17\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "390x844",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "QA-SEED-8\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t20/11/2026 10:36\tChi tiết",
+      "after": "QA-SEED-23\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t20/11/2026 10:36\tChi tiết",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "390x844",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "90\tQA brand\tbrand6b002758af5b0\t1\tHiện\tSửa Xóa",
+      "after": "32\tQA brand 17\tqa-brand-17\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AC_001",
+    "viewport": "390x844",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "94\tQA category\tcat6b002758af243\t1\tHiện\tSửa Xóa",
+      "after": "36\tQA category 17\tqa-category-17\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/san-pham",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/tao",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/san-pham/31/sua",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/danh-muc/tao",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/thuong-hieu/tao",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "LAYOUT /admin/don-hang",
+    "viewport": "320x568",
+    "steps": "Load; measure full document width; screenshot",
+    "actual": {
+      "viewport": 320,
+      "width": 320
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_DASH_001",
+    "viewport": "320x568",
+    "steps": "Verify Chart instance and drawn canvas pixels",
+    "actual": {
+      "width": 178,
+      "height": 201,
+      "nonblank": true,
+      "points": 7
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AP_001",
+    "viewport": "320x568",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "123\t\n\tQA shoe\tQA category\tQA brand\t900,000₫\t—\tHiện\t—\tSửa Xóa",
+      "after": "47\t\n\tQA shoe 17\tQA category 17\tQA brand 17\t900,000₫\t—\tHiện\t⭐\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AO_001",
+    "viewport": "320x568",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "QA-SEED-8\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t20/11/2026 10:36\tChi tiết",
+      "after": "QA-SEED-23\tQA <b>Customer A</b>\ta@qa.example\t0912345678\t499,999₫\tHoàn thành\t20/11/2026 10:36\tChi tiết",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AB_001",
+    "viewport": "320x568",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "90\tQA brand\tbrand6b002758af5b0\t1\tHiện\tSửa Xóa",
+      "after": "32\tQA brand 17\tqa-brand-17\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  },
+  {
+    "id": "TC_AC_001",
+    "viewport": "320x568",
+    "steps": "Apply search/status filter; click real page 2; compare query and rows; scroll table and open action; inspect create/edit form",
+    "actual": {
+      "before": "94\tQA category\tcat6b002758af243\t1\tHiện\tSửa Xóa",
+      "after": "36\tQA category 17\tqa-category-17\t1\tHiện\tSửa Xóa",
+      "page": 2
+    },
+    "status": "Đạt",
+    "build": {
+      "source_sha256": "86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c",
+      "frontend_manifest_sha256": "2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78"
+    }
+  }
+]

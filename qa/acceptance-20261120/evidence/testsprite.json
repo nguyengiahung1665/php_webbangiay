@@ -1,0 +1,8 @@
+{
+    "bootstrap":  "MCP tool timed out after 300 seconds; config initialized",
+    "generation":  "MCP returned terminal execution command for AUDIT_TS_SMOKE",
+    "execution":  "Node.js EPERM: operation not permitted, lstat user npm-cache/_npx",
+    "executedBrowser":  false,
+    "runId":  null,
+    "historicalAuth":  "Existing log had earlier 401 AUTH_FAILED. Current calls did not yield 401."
+}

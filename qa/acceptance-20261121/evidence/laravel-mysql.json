@@ -1,0 +1,320 @@
+﻿[
+    {
+        "test":  "test_that_true_is_true",
+        "assertions":  1,
+        "seconds":  0.001402,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_aa_001_002_003_004_005_real_token_lifecycle_and_profile",
+        "assertions":  19,
+        "seconds":  0.390772,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_acat_001_004_public_catalog_and_hidden_slug",
+        "assertions":  13,
+        "seconds":  0.204005,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart",
+        "assertions":  32,
+        "seconds":  0.168698,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_ar_001_002_rev_004_rating_and_comment_boundaries",
+        "assertions":  14,
+        "seconds":  0.077136,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_ao_003_005_007_and_admin_acl",
+        "assertions":  17,
+        "seconds":  0.102108,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_reg_003_004_reset_003_004_and_password_change",
+        "assertions":  21,
+        "seconds":  0.394917,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_cart_009_chk_005_web_uses_sku_sale_price_and_shipping_boundary",
+        "assertions":  16,
+        "seconds":  0.163273,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_chk_006_api_500000_free_shipping_and_immutable_snapshot",
+        "assertions":  7,
+        "seconds":  0.07136,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_chk_007_008_rejects_unavailable_cart_without_partial_inventory",
+        "assertions":  32,
+        "seconds":  0.213653,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent",
+        "assertions":  8,
+        "seconds":  0.364324,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_chk_008_queue_failure_after_commit_keeps_success_response",
+        "assertions":  5,
+        "seconds":  0.91458,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_chk_005_both_shipping_boundaries_on_both_checkout_channels",
+        "assertions":  20,
+        "seconds":  0.164142,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_ap_009_foreign_variant_after_valid_row_is_atomic_including_files",
+        "assertions":  5,
+        "seconds":  0.172438,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_ac_005_ab_005_soft_deleted_products_preserve_orders_and_images",
+        "assertions":  6,
+        "seconds":  0.089896,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_rev_005_guest_is_redirected_to_login",
+        "assertions":  3,
+        "seconds":  0.044881,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_bot_003_006_validation_is_json_and_service_is_mocked",
+        "assertions":  6,
+        "seconds":  0.051371,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_bot_007_dev_route_is_not_public",
+        "assertions":  3,
+        "seconds":  0.08754,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_ap_005_duplicate_sku_and_negative_fractional_stock_are_atomic",
+        "assertions":  16,
+        "seconds":  0.091117,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_ap_007_failed_gallery_insert_cleans_new_files_and_keeps_old_files",
+        "assertions":  4,
+        "seconds":  0.109776,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_acart_003_put_is_422_delete_is_404_for_another_customer",
+        "assertions":  3,
+        "seconds":  0.049654,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_rev_002_003_cancelled_purchase_is_currently_eligible_and_duplicate_rejected",
+        "assertions":  5,
+        "seconds":  0.0625,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_bot_004_005_mocked_unavailable_and_throttle_contract",
+        "assertions":  41,
+        "seconds":  0.201817,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_cli_003_repeated_force_preserves_ids_prices_stock_retired_rows_and_references",
+        "assertions":  10,
+        "seconds":  0.278263,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_pdp_001_database_cache_can_read_variant_models_on_second_request",
+        "assertions":  3,
+        "seconds":  0.069516,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_cli_001_002_generation_and_skip_preserve_the_full_variant_state",
+        "assertions":  9,
+        "seconds":  0.071688,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_tc_ap_008_010_remove_all_variants_and_explicit_hidden_status",
+        "assertions":  7,
+        "seconds":  0.055479,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_admin_can_login_with_correct_credentials_even_when_an_old_session_exists",
+        "assertions":  6,
+        "seconds":  0.041107,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_wrong_password_does_not_login",
+        "assertions":  5,
+        "seconds":  0.052815,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_unknown_email_does_not_login",
+        "assertions":  5,
+        "seconds":  0.041485,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_regular_user_can_login",
+        "assertions":  5,
+        "seconds":  0.048506,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_admin_can_access_dashboard_after_login",
+        "assertions":  1,
+        "seconds":  0.039692,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_guest_cannot_access_admin_dashboard",
+        "assertions":  2,
+        "seconds":  0.033701,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_logout_invalidates_session_and_user_can_login_again",
+        "assertions":  11,
+        "seconds":  0.040853,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_api_login_is_not_blocked_by_an_existing_web_session",
+        "assertions":  4,
+        "seconds":  0.045293,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_checkout_uses_structured_address_fields_and_prefills_profile_address",
+        "assertions":  8,
+        "seconds":  0.063684,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_checkout_requires_each_structured_address_field",
+        "assertions":  6,
+        "seconds":  0.043011,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_checkout_rejects_ward_outside_selected_province",
+        "assertions":  4,
+        "seconds":  0.05193,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_checkout_stores_full_address_and_keeps_inventory_flow",
+        "assertions":  10,
+        "seconds":  0.134521,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_the_application_returns_a_successful_response",
+        "assertions":  1,
+        "seconds":  0.087297,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_test_suite_runs_on_mysql_with_database_driver_tables",
+        "assertions":  7,
+        "seconds":  0.040563,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_customer_can_browse_products_and_add_a_variant_to_the_cart",
+        "assertions":  13,
+        "seconds":  0.11244,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_sanctum_token_authenticates_an_api_request_on_mysql",
+        "assertions":  23,
+        "seconds":  0.803181,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_user_can_register_on_mysql",
+        "assertions":  4,
+        "seconds":  0.027971,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_admin_can_create_update_and_deactivate_a_product_with_variants_on_mysql",
+        "assertions":  27,
+        "seconds":  0.140399,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_filter_options_and_combinations_use_sellable_product_variants",
+        "assertions":  29,
+        "seconds":  0.180268,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_search_price_sale_and_sort_keep_working_together",
+        "assertions":  18,
+        "seconds":  0.180457,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_pagination_preserves_active_filters",
+        "assertions":  6,
+        "seconds":  0.119537,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_api_uses_variants_and_image_hierarchy_is_safe",
+        "assertions":  16,
+        "seconds":  0.102971,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_user_can_update_structured_profile_address",
+        "assertions":  6,
+        "seconds":  0.078898,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_profile_rejects_ward_outside_selected_province",
+        "assertions":  4,
+        "seconds":  0.038074,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_product_detail_has_editable_stock_bound_quantity_and_variant_controls",
+        "assertions":  5,
+        "seconds":  0.05921,
+        "status":  "Đạt"
+    },
+    {
+        "test":  "test_admin_order_status_requires_explicit_modal_confirmation",
+        "assertions":  4,
+        "seconds":  0.03266,
+        "status":  "Đạt"
+    }
+]

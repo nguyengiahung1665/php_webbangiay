@@ -1,0 +1,6 @@
+câu lệnh cho codex trên git bash:
+cd /c/laragon/www/LTMNM_WebBanGiay-main && codex
+
+
+lệnh chạy:
+php artisan serve --host=127.0.0.1 --port=8000

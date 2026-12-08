@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\laragon\www\LTMNM_WebBanGiay-main\qa\upgrade\evidence\phpunit.xml" tests="28" assertions="323" errors="0" failures="2" skipped="0" time="8.828146">
+    <testsuite name="Feature" tests="28" assertions="323" errors="0" failures="2" skipped="0" time="8.828146">
+      <testsuite name="Tests\Feature\AcceptanceContractsTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" tests="6" assertions="102" errors="0" failures="1" skipped="0" time="1.043279">
+        <testcase name="test_tc_aa_001_002_003_004_005_real_token_lifecycle_and_profile" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="37" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="19" time="0.349394"/>
+        <testcase name="test_tc_acat_001_004_public_catalog_and_hidden_slug" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="56" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="13" time="0.094972"/>
+        <testcase name="test_tc_acart_001_002_aw_001_002_order_ownership_and_empty_cart" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="71" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="32" time="0.158176"/>
+        <testcase name="test_tc_ar_001_002_rev_004_rating_and_comment_boundaries" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="101" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="14" time="0.081622"/>
+        <testcase name="test_tc_ao_003_005_007_and_admin_acl" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="117" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="3" time="0.076789">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceContractsTest::test_tc_ao_003_005_007_and_admin_acl&#13;
+Failed asserting that two strings are identical.
+--- Expected
++++ Actual
+@@ @@
+-'processing'
++'pending'
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php:128</failure>
+        </testcase>
+        <testcase name="test_tc_reg_003_004_reset_003_004_and_password_change" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceContractsTest.php" line="142" class="Tests\Feature\AcceptanceContractsTest" classname="Tests.Feature.AcceptanceContractsTest" assertions="21" time="0.282327"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\AcceptanceRegressionTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" tests="11" assertions="108" errors="0" failures="1" skipped="0" time="3.965079">
+        <testcase name="test_tc_cart_009_chk_005_web_uses_sku_sale_price_and_shipping_boundary" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="46" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="16" time="2.530411"/>
+        <testcase name="test_tc_chk_006_api_500000_free_shipping_and_immutable_snapshot" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="65" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="7" time="0.090490"/>
+        <testcase name="test_tc_chk_007_008_rejects_unavailable_cart_without_partial_inventory" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="76" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="32" time="0.302696"/>
+        <testcase name="test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="99" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="5" time="0.146683">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\AcceptanceRegressionTest::test_tc_ao_006_restore_rolls_back_all_lines_and_cancel_is_idempotent&#13;
+Session is missing expected key [error].
+Failed asserting that false is true.&#13;
+&#13;
+The following errors occurred during the last request:
+
+Không thể chuyển đơn hàng sang trạng thái đã chọn.
+&#13;
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\laragon\www\LTMNM_WebBanGiay-main\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1584
+C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php:111</failure>
+        </testcase>
+        <testcase name="test_tc_chk_008_queue_failure_after_commit_keeps_success_response" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="117" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="5" time="0.129571"/>
+        <testcase name="test_tc_chk_005_both_shipping_boundaries_on_both_checkout_channels" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="132" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="20" time="0.240972"/>
+        <testcase name="test_tc_ap_009_foreign_variant_after_valid_row_is_atomic_including_files" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="150" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="5" time="0.140713"/>
+        <testcase name="test_tc_ac_005_ab_005_soft_deleted_products_preserve_orders_and_images" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="168" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="6" time="0.124293"/>
+        <testcase name="test_tc_rev_005_guest_is_redirected_to_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="183" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="3" time="0.052430"/>
+        <testcase name="test_tc_bot_003_006_validation_is_json_and_service_is_mocked" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="190" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="6" time="0.063344"/>
+        <testcase name="test_tc_bot_007_dev_route_is_not_public" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\AcceptanceRegressionTest.php" line="197" class="Tests\Feature\AcceptanceRegressionTest" classname="Tests.Feature.AcceptanceRegressionTest" assertions="3" time="0.143477"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeGovernanceTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php" tests="2" assertions="14" errors="0" failures="0" skipped="0" time="2.466743">
+        <testcase name="test_tracking_deduplicates_refresh_excludes_bots_and_does_not_retain_query" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php" line="15" class="Tests\Feature\UpgradeGovernanceTest" classname="Tests.Feature.UpgradeGovernanceTest" assertions="8" time="0.157310"/>
+        <testcase name="test_audit_is_restricted_and_participates_in_the_write_transaction" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeGovernanceTest.php" line="29" class="Tests\Feature\UpgradeGovernanceTest" classname="Tests.Feature.UpgradeGovernanceTest" assertions="6" time="2.309433"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeInteractionTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" tests="4" assertions="38" errors="0" failures="0" skipped="0" time="0.402261">
+        <testcase name="test_guest_wishlist_merges_without_duplicates_and_stays_private_after_logout" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="17" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="11" time="0.115595"/>
+        <testcase name="test_guest_chat_is_claimed_and_only_owner_and_admin_can_read" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="33" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="16" time="0.130414"/>
+        <testcase name="test_admin_account_protected_and_customer_lock_revokes_token_and_login" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="55" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="6" time="0.082864"/>
+        <testcase name="test_ai_faq_marks_source_and_offers_handoff_for_unknown_policy" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeInteractionTest.php" line="69" class="Tests\Feature\UpgradeInteractionTest" classname="Tests.Feature.UpgradeInteractionTest" assertions="5" time="0.073388"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradeOrderFlowTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" tests="3" assertions="45" errors="0" failures="0" skipped="0" time="0.601314">
+        <testcase name="test_completion_requires_shop_and_owner_and_is_idempotent" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="20" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="22" time="0.253055"/>
+        <testcase name="test_early_customer_confirmation_waits_for_shop" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="47" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="8" time="0.151827"/>
+        <testcase name="test_cancel_validates_restocks_once_and_reorder_preserves_cart" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradeOrderFlowTest.php" line="62" class="Tests\Feature\UpgradeOrderFlowTest" classname="Tests.Feature.UpgradeOrderFlowTest" assertions="15" time="0.196431"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UpgradePricingTest" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" tests="2" assertions="16" errors="0" failures="0" skipped="0" time="0.349470">
+        <testcase name="test_coupon_is_capped_snapshotted_idempotent_and_cannot_exceed_limit" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="23" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="10" time="0.123841"/>
+        <testcase name="test_loyalty_accrues_once_after_both_sides_and_applies_next_order" file="C:\laragon\www\LTMNM_WebBanGiay-main\tests\Feature\UpgradePricingTest.php" line="50" class="Tests\Feature\UpgradePricingTest" classname="Tests.Feature.UpgradePricingTest" assertions="6" time="0.225629"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

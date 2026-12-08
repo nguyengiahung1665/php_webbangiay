@@ -1,0 +1,4 @@
+﻿0.18.0
+Auth status
+Error: EPERM: operation not permitted, open 'C:\Users\ADMIN\.testsprite\credentials'
+Auth exit 1

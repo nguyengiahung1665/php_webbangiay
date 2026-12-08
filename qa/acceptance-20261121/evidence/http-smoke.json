@@ -1,0 +1,146 @@
+﻿[
+    {
+        "port":  8000,
+        "method":  "GET",
+        "path":  "/",
+        "status":  200
+    },
+    {
+        "port":  8000,
+        "method":  "GET",
+        "path":  "/dang-nhap",
+        "status":  200
+    },
+    {
+        "port":  8000,
+        "method":  "GET",
+        "path":  "/login",
+        "status":  404
+    },
+    {
+        "port":  8000,
+        "method":  "GET",
+        "path":  "/san-pham",
+        "status":  200
+    },
+    {
+        "port":  8000,
+        "method":  "GET",
+        "path":  "/san-pham/qa-shoe-1",
+        "status":  404
+    },
+    {
+        "port":  8000,
+        "method":  "GET",
+        "path":  "/images/product-placeholder.svg",
+        "status":  200
+    },
+    {
+        "port":  8091,
+        "method":  "GET",
+        "path":  "/",
+        "status":  200
+    },
+    {
+        "port":  8091,
+        "method":  "GET",
+        "path":  "/dang-nhap",
+        "status":  200
+    },
+    {
+        "port":  8091,
+        "method":  "GET",
+        "path":  "/login",
+        "status":  404
+    },
+    {
+        "port":  8091,
+        "method":  "GET",
+        "path":  "/san-pham",
+        "status":  200
+    },
+    {
+        "port":  8091,
+        "method":  "GET",
+        "path":  "/san-pham/qa-shoe-1",
+        "status":  200
+    },
+    {
+        "port":  8091,
+        "method":  "GET",
+        "path":  "/images/product-placeholder.svg",
+        "status":  200
+    },
+    {
+        "port":  8093,
+        "method":  "GET",
+        "path":  "/",
+        "status":  200
+    },
+    {
+        "port":  8093,
+        "method":  "GET",
+        "path":  "/dang-nhap",
+        "status":  200
+    },
+    {
+        "port":  8093,
+        "method":  "GET",
+        "path":  "/login",
+        "status":  404
+    },
+    {
+        "port":  8093,
+        "method":  "GET",
+        "path":  "/san-pham",
+        "status":  200
+    },
+    {
+        "port":  8093,
+        "method":  "GET",
+        "path":  "/san-pham/qa-shoe-1",
+        "status":  200
+    },
+    {
+        "port":  8093,
+        "method":  "GET",
+        "path":  "/images/product-placeholder.svg",
+        "status":  200
+    },
+    {
+        "port":  8094,
+        "method":  "GET",
+        "path":  "/",
+        "status":  200
+    },
+    {
+        "port":  8094,
+        "method":  "GET",
+        "path":  "/dang-nhap",
+        "status":  200
+    },
+    {
+        "port":  8094,
+        "method":  "GET",
+        "path":  "/login",
+        "status":  404
+    },
+    {
+        "port":  8094,
+        "method":  "GET",
+        "path":  "/san-pham",
+        "status":  200
+    },
+    {
+        "port":  8094,
+        "method":  "GET",
+        "path":  "/san-pham/qa-shoe-1",
+        "status":  404
+    },
+    {
+        "port":  8094,
+        "method":  "GET",
+        "path":  "/images/product-placeholder.svg",
+        "status":  200
+    }
+]

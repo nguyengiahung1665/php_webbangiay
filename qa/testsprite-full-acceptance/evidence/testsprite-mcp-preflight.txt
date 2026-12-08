@@ -1,0 +1,5 @@
+MCP account authentication: succeeded; Free plan; 150 remaining credits at preflight.
+MCP bootstrap target: dedicated QA project directory, localPort=8206.
+MCP bootstrap result: tool call timed out awaiting tools/call after 300s.
+MCP generate_code_and_execute result: instructed a terminal call to generateCodeAndExecute; no execution result or Run ID in the tool response.
+No credentials were included in this record.

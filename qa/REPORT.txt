@@ -1,0 +1,111 @@
+SNEAKERSHOP QA — 2026-11-20T18:33:14+07:00
+
+KẾT QUẢ
+159 mã TC: 93 Đạt / 0 Không đạt / 1 Bị chặn / 65 Chưa chạy.
+53 test Laravel, 556 assertions, không failure/error. 88 lượt kiểm tra Chromium/HTTP trong các log riêng; đây không phải 88 mã TC khác nhau.
+CSV case-results.csv có đủ mã, sheet/dòng gốc, build, fixture/viewport, bước đã thực hiện, quan sát thực tế, bằng chứng và trạng thái. Ca mới chạy một phần vẫn ghi Chưa chạy. Không suy ra trạng thái từ toàn bộ suite xanh.
+Excel gốc không bị sửa, không thay kỳ vọng để hợp thức hóa kết quả. CSV UTF-8 BOM dành cho đối chiếu/cập nhật bản sao Excel.
+
+BẢN NGHIỆM THU
+Không có .git: git status báo “not a git repository”; không thể ghi branch/commit.
+ZIP SHA256: a35a02426e76ade6d71812d3bc44583a1646a25e8cb2e202e20930ba485987c6
+Trước sửa, 166 file ứng dụng/test/config được đối chiếu với ZIP: 0 file khác. Bản trước sửa ở qa/baseline; hash ở baseline.json.
+Source cuối: 86198224cbf3aa4615dfda1dbd60166e1b1d4d3defe34c98709e3a86eec4e16c
+Manifest Vite cuối: 2db98f1dbe2d1e8aeb1ffcdda18ce91f97cc313adb63d158a2a1e3886712cc78
+PHP 8.3.30; Laravel v13.20.0; MySQL 8.4.3; Node v24.18.0; npm 11.16.0; Vite 8.1.5; Playwright 1.62.1; Chromium 153.0.8010.12.
+MySQL QA riêng: 127.0.0.1:3307 / sneakershop_qa, datadir qa/mysql-data. DB thực tại 3306 không được dùng. Tests khóa cấu hình QA và kiểm tra host/port/database/URL trước khi RefreshDatabase chạy.
+HTTP QA: 8091/8093, Reverb 8092, Mailpit HTTP 8026 / SMTP 1026. A/B/admin riêng; viewport 1440x900, 390x844, 320x568.
+Không in .env hay token; không sử dụng khóa Gemini trong ZIP. Tài khoản/fixture tái tạo qua qa/seed.php; token QA chỉ ở fixture-private.json (gitignored).
+
+SỬA LỖI ĐÃ XÁC NHẬN
+1. Web giỏ/checkout dùng giá cha 900000 thay vì giá sale SKU 499999. Đã dùng một OrderService chung cho web/API, giữ phí ship 30000 dưới 500000 và miễn phí từ 500000.
+2. Snapshot SKU/size/color bị bỏ do OrderItem fillable thiếu cột. Đã lưu snapshot cho cả web/API, dùng snapshot trong lịch sử/email và giữ null của đơn cũ thay vì tự điền dữ liệu hiện tại.
+3. Web checkout đọc giỏ bên ngoài transaction, bỏ qua SKU/parent ngừng bán. Đã khóa khách/giỏ/sản phẩm/SKU, kiểm trạng thái và tồn trong transaction; reject không tạo đơn/trừ kho dở dang. Hai request cùng giỏ chỉ tạo một đơn.
+4. Hủy đơn đọc trạng thái trước transaction. Đã đọc lại dưới lockForUpdate; hủy đồng thời hoàn kho một lần, khôi phục nhiều dòng thiếu tồn rollback tất cả.
+5. Lỗi queue sau commit làm web báo đặt thất bại. Đã tách notification khỏi transaction/response kết quả đặt hàng và ghi nhận lỗi delivery. Web vẫn success, API vẫn 201 khi enqueue lỗi. Chưa có transactional outbox: enqueue thất bại cần vận hành gửi lại từ log.
+6. Sửa sản phẩm có thể ghi một phần trước khi gặp SKU ngoại/duplicate. Đã bao DB transaction; cleanup file mới khi rollback, chỉ xóa file cũ sau commit. Chặn SKU trùng và tồn âm/thập phân. Có validation summary và marker khi xóa hết dòng SKU.
+7. Xóa mềm sản phẩm xóa ảnh và xóa category/brand có thể cascade vào lịch sử. Đã giữ ảnh/quan hệ withTrashed và chặn xóa cha còn sản phẩm kể cả soft-deleted.
+8. Guest review POST 500 do dereference Auth::user() null. Đã thêm auth middleware; real guest CSRF session trả 302 đăng nhập, không phải 419.
+9. /chatbot-test trả 500 vì thiếu view. Đã bỏ route dev; 404 và widget chính vẫn hoạt động. Validation của request Accept JSON giờ trả JSON 422; mock 503/429 và text-only HTML được kiểm riêng.
+10. Inline thông báo đơn admin dùng innerHTML với full_name. Đã dùng textContent và mở đúng đơn, kiểm tên QA có markup không sinh HTML.
+11. products:generate-variants --force soft-delete rồi insert cùng tổ hợp gây unique violation. Đã bỏ xóa/tạo lại ID; bổ sung tổ hợp thiếu, giữ giá/tồn/ID/bản ghi đã nghỉ bán và cart/order references. Không dùng current SKU để backfill lịch sử.
+12. Database cache thiếu ProductVariant trong allowlist: mở PDP lần hai 500. Đã bổ sung đúng class và test cold/warm database cache.
+13. Dashboard phụ thuộc CDN Chart.js bị chặn và layout mobile tràn. Đã bundle Chart.js 4.4.8, kiểm chart instance/pixel thật, sửa min-width, form SKU, filter và pagination wrap; thêm focus trap/restore cho modal.
+14. Admin pagination mất filter; đã giữ query string. Đã bấm trang 2 thật và kiểm query/dữ liệu, cuộn bảng đến nút thao tác, mở form/đơn ở ba viewport.
+15. public/storage là thư mục sao chép, ảnh upload mới không có URL hoạt động. Đã đối chiếu 22 file cũ, giữ bản sao qa/baseline/public-storage và tạo junction tới storage/app/public. Ảnh mới 200, ảnh cũ sau thay không còn trên disk (HTTP 403 do storage route khi thiếu file); ảnh của sản phẩm soft-delete vẫn 200.
+
+BẰNG CHỨNG CHÍNH
+before.xml/before.log, before-corrected.xml, cli-before.xml, cache-before.xml: tái hiện trước sửa. Các lỗi assertion/harness đã được sửa được phân biệt trong before-corrected; không đếm mọi lỗi harness là lỗi ứng dụng.
+full.xml/full.log: 53 test Laravel / 556 assertions.
+build-result.json/build.log: npm run build exit 0. Có cảnh báo tùy chọn fontaine; bundle vẫn build thành công.
+browser.json: layout/chart/pagination/action links. admin-actions.json: modal, bàn phím, Hủy form. admin-crud.json: form/ảnh/SKU/xóa mềm và snapshot. shop.json: PDP/giỏ/COD/chatbot/mobile. Bằng chứng UI là ảnh PNG trước/sau có viewport, JSON và HTTP/test log; các trace thô đã bỏ để giảm dung lượng và tránh giữ session/token trong gói bàn giao.
+concurrency.json: hai PHP server độc lập, request payload/status, số đơn/tồn trước-sau, ID kết nối MySQL Execute chờ cùng một khóa. Tranh SKU cuối: 201/422, 1->0, một đơn. Cùng giỏ: 201/422, 5->4, một đơn. Hủy đồng thời: 302/302, 4->5.
+realtime.json và worker.log: tách channel auth khỏi WebSocket, A/admin 200 và B 403; admin mở đúng đơn, A badge đổi, B không nhận payload. Email được kiểm riêng ở mức job queued, worker DONE và message có thật trong Mailpit, có nội dung SKU/giá.
+Reverb từng dừng trong lúc thu bằng chứng; realtime-service-interruption.log lưu lần lỗi. Snapshot failed-jobs-summary.json và qa/private/failed-before-recovery.sql giữ bằng chứng 29 job lỗi trước khôi phục. Lượt realtime cuối có failed_jobs 29 trước/sau, không phát sinh thêm lỗi. Sau đó queue:retry all và worker xử lý thực sự: jobs=0, failed_jobs=0; đọc queue-recovery.json/log để đối chiếu.
+
+GIỚI HẠN / PHẦN CÒN LẠI
+TC_BOT_002 Bị chặn: chưa có khóa Gemini QA được chỉ định. Kết quả mock không phải smoke test Gemini thật.
+TC_BOT_007 được đổi định nghĩa thành route dev không công khai; case-amendments.json ghi bước/kỳ vọng mới theo lựa chọn đã được yêu cầu, giữ nguyên mã TC. Excel gốc chưa sửa.
+Bundle hiện tại build với VITE_REVERB QA tại 127.0.0.1:8092; khi chuyển môi trường cần build lại với VITE tương ứng. .env gốc giữ nguyên.
+Ca Chưa chạy và phần chạy dở được ghi riêng ở CSV, gồm các luồng không thuộc hồi quy trọng tâm như newsletter, một số home/auth/profile/wishlist UI, dashboard reconciliation và các tổ hợp filter/sort chưa chạy đủ. Không xác nhận toàn bộ Excel Đạt.
+Đơn cancelled hiện vẫn đủ điều kiện đánh giá nếu có dòng mua hàng; giữ nguyên vì chưa có chính sách trạng thái khác được chỉ định.
+PUT /api/cart của người khác vẫn 422, DELETE vẫn 404; không thay hợp đồng API chỉ để khớp nhãn Excel.
+Không điền snapshot của đơn lịch sử thiếu dữ liệu. Không sửa DB thực, không dùng migrate:fresh/--force trên DB thực.
+
+LỆNH / TÁI LẬP
+powershell -NoProfile -ExecutionPolicy Bypass -File qa/setup.ps1
+  Chỉ dùng datadir/cổng QA được kiểm tra; migrate không fresh; seed QA. Không cần đổi execution policy toàn máy.
+powershell -NoProfile -ExecutionPolicy Bypass -File qa/start.ps1 serve
+node qa/build.mjs
+php artisan test --without-tty --log-junit=qa/evidence/full.xml
+node qa/final-run.mjs
+node qa/http-boundaries.mjs
+  Playwright dùng Chromium đã có sẵn; qa/node_modules là junction tới runtime dependencies. npm dependency ứng dụng chỉ thêm Chart.js khóa phiên bản, package-lock được cập nhật.
+QA fixture/backup: seed.php, race-fixture.php, tests/Feature/Acceptance*.php; snapshot SQL QA ở qa/private/acceptance.sql (gitignored, không đưa vào gói bằng chứng công khai). Full test dùng RefreshDatabase trên QA; giữ/khôi phục snapshot nếu cần giữ ID dùng trong ảnh.
+
+FILE ĐÃ SỬA
+app/Console/Commands/GenerateProductVariants.php
+app/Http/Controllers/Admin/BrandController.php
+app/Http/Controllers/Admin/CategoryController.php
+app/Http/Controllers/Admin/OrderController.php
+app/Http/Controllers/Admin/ProductController.php
+app/Http/Controllers/CartController.php
+app/Http/Controllers/CheckoutController.php
+app/Models/CartItem.php
+app/Models/OrderItem.php
+app/Services/CartService.php
+app/Services/OrderNotifications.php
+app/Services/OrderService.php
+app/Services/OrderStatusService.php
+app/Services/ProductService.php
+bootstrap/app.php
+config/cache.php
+package-lock.json
+package.json
+phpunit.xml
+public/build (rebuilt assets)
+public/storage (directory preserved; Windows junction created)
+resources/css/app.css
+resources/js/app.js
+resources/js/product-detail.js
+resources/js/ui.js
+resources/views/admin/brands/create.blade.php
+resources/views/admin/brands/edit.blade.php
+resources/views/admin/categories/create.blade.php
+resources/views/admin/categories/edit.blade.php
+resources/views/admin/dashboard.blade.php
+resources/views/admin/layouts/admin.blade.php
+resources/views/admin/orders/index.blade.php
+resources/views/admin/orders/show.blade.php
+resources/views/admin/products/create.blade.php
+resources/views/admin/products/edit.blade.php
+resources/views/cart/index.blade.php
+resources/views/emails/order-placed.blade.php
+resources/views/orders/show.blade.php
+resources/views/products/show.blade.php
+routes/web.php
+tests/Feature/AcceptanceContractsTest.php
+tests/Feature/AcceptanceRegressionTest.php
+tests/Feature/AcceptanceValidationTest.php
+tests/Feature/MySqlCompatibilityTest.php
+tests/TestCase.php

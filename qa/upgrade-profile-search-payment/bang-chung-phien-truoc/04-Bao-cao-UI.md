@@ -1,0 +1,7 @@
+# Báo cáo giao diện
+
+- Hồ sơ đặt điều hướng tài khoản trước banner, avatar nằm trên ranh giới banner, tên và dữ liệu khách nằm cạnh ảnh. Cấp thường dùng nền than trung tính. VIP chỉ xuất hiện theo hạng đã đạt có cờ VIP, gradient 7 màu chu kỳ 15 giây và badge shimmer. Chế độ reduced motion hiển thị gradient tĩnh. [VIP desktop](screenshots/profile-vip-1440.jpg) · [VIP mobile](screenshots/profile-vip-390.jpg) · [Hồ sơ thường 320 px](screenshots/profile-standard-320.jpg)
+- Kiểm tra ảnh mobile ban đầu phát hiện tên thành viên bị ép thành một cột ký tự. Chuyển bố cục sang grid và bổ sung phép đo chiều rộng, chiều cao vùng thông tin. [Ảnh đại diện ở hồ sơ](screenshots/profile-avatar-390.jpg)
+- Camera nằm cạnh thao tác tìm kiếm desktop và trong thanh tìm kiếm mở rộng trên mobile. Ảnh có preview, nút chọn lại và danh sách kết quả dùng card hiện hữu. [Preview](screenshots/image-search-preview-390.jpg) · [Kết quả](screenshots/image-search-results-390.jpg)
+- Trợ lý nêu nguồn dữ liệu tự động tại header. Kết quả từ DB hiển thị tên, giá SKU, tồn, size/màu và liên kết nội bộ. [Trợ lý mobile](screenshots/assistant-results-390.jpg)
+- Checkout có hai radio card. COD hiển thị chờ thu. Chuyển khoản có thông tin nhận tiền và hạn giữ hàng. Kích cỡ mã đơn được điều chỉnh sau khi ảnh mobile cho thấy tràn ngang. [Checkout](screenshots/checkout-bank_transfer-390.jpg) · [Hướng dẫn chuyển khoản](screenshots/transfer-instructions-390.jpg) · [Quản trị đối soát](screenshots/admin-transfer-paid-1440.jpg)

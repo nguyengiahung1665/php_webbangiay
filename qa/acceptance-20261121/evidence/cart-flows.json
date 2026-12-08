@@ -1,0 +1,111 @@
+[
+  {
+    "id": "TC_CART_002 TC_CART_003",
+    "steps": "Thêm cùng SKU hai lần rồi thêm SKU size 43/White từ PDP; đọc tên, nhãn, tổng và API giỏ",
+    "viewport": "390x844",
+    "status": "Đạt",
+    "actual": {
+      "firstVariant": "42/Black",
+      "secondVariant": "43/White",
+      "quantities": [
+        1,
+        2
+      ],
+      "displayed": "Tổng cộng\n1,499,998₫",
+      "notice": "✓\nĐã thêm vào giỏ hàng!\n×"
+    }
+  },
+  {
+    "id": "TC_CART_004",
+    "steps": "Chọn dòng 42/Black, cập nhật từ 2 lên 3 bằng form; đối chiếu dòng còn lại và tổng",
+    "viewport": "390x844",
+    "status": "Đạt",
+    "actual": {
+      "q": [
+        1,
+        3
+      ],
+      "subtotal": "1,499,997₫",
+      "total": "Tổng cộng\n1,999,997₫"
+    }
+  },
+  {
+    "id": "TC_CART_005 TC_CART_006",
+    "steps": "Gửi web update số lượng 0 và 51, gửi add thiếu biến thể và ID SKU của sản phẩm khác với CSRF hợp lệ; đọc giỏ trước/sau",
+    "viewport": "390x844",
+    "status": "Đạt",
+    "actual": {
+      "outcomes": [
+        {
+          "endpoint": "/gio-hang/cap-nhat/6",
+          "http": 422,
+          "errors": [
+            "quantity"
+          ]
+        },
+        {
+          "endpoint": "/gio-hang/cap-nhat/6",
+          "http": 422,
+          "errors": [
+            "quantity"
+          ]
+        },
+        {
+          "endpoint": "/gio-hang/them",
+          "http": 422,
+          "errors": [
+            "product_variant_id"
+          ]
+        },
+        {
+          "endpoint": "/gio-hang/them",
+          "http": 422,
+          "errors": [
+            "product_variant_id"
+          ]
+        }
+      ],
+      "rowsBefore": 2,
+      "rowsAfter": 2
+    }
+  },
+  {
+    "id": "TC_CART_008 TC_ACART_003",
+    "steps": "B dùng token API và phiên web riêng thử cập nhật và xóa dòng A, khách GET giỏ; đọc lại dữ liệu A",
+    "viewport": "390x844",
+    "status": "Đạt",
+    "actual": {
+      "http": {
+        "guest": 302,
+        "webUpdate": 404,
+        "webDelete": 404,
+        "apiPut": 422,
+        "apiDelete": 404
+      },
+      "originalLines": 2,
+      "ownerUnchanged": true
+    }
+  },
+  {
+    "id": "TC_CART_007",
+    "steps": "Bấm xóa rồi xác nhận hộp thoại; theo dõi dòng còn lại và tổng",
+    "viewport": "390x844",
+    "status": "Đạt",
+    "actual": {
+      "remaining": "43/White",
+      "lines": 1,
+      "total": "Tổng cộng\n500,000₫"
+    }
+  },
+  {
+    "id": "TC_PDP_003",
+    "steps": "Chọn size 42 rồi tìm màu White của size 43; kiểm không thể chọn tổ hợp và giỏ không đổi",
+    "viewport": "390x844",
+    "status": "Đạt",
+    "actual": {
+      "whiteDisabled": true,
+      "rowsBefore": 1,
+      "rowsAfter": 1
+    }
+  }
+]

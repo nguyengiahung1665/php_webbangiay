@@ -1,0 +1,147 @@
+﻿[
+    {
+        "id": 1,
+        "failed_at": "2026-11-20 11:13:44",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 2,
+        "failed_at": "2026-11-20 11:13:46",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 3,
+        "failed_at": "2026-11-20 11:13:48",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 4,
+        "failed_at": "2026-11-20 11:13:50",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 5,
+        "failed_at": "2026-11-20 11:13:52",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 6,
+        "failed_at": "2026-11-20 11:13:54",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 7,
+        "failed_at": "2026-11-20 11:13:56",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 8,
+        "failed_at": "2026-11-20 11:13:58",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 9,
+        "failed_at": "2026-11-20 11:14:00",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 10,
+        "failed_at": "2026-11-20 11:14:03",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 11,
+        "failed_at": "2026-11-20 11:14:05",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 12,
+        "failed_at": "2026-11-20 11:14:07",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 13,
+        "failed_at": "2026-11-20 11:14:09",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 14,
+        "failed_at": "2026-11-20 11:14:11",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 15,
+        "failed_at": "2026-11-20 11:14:13",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 16,
+        "failed_at": "2026-11-20 11:14:15",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 17,
+        "failed_at": "2026-11-20 11:14:17",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 18,
+        "failed_at": "2026-11-20 11:14:19",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 19,
+        "failed_at": "2026-11-20 11:14:21",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 20,
+        "failed_at": "2026-11-20 11:14:23",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 21,
+        "failed_at": "2026-11-20 11:14:25",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 22,
+        "failed_at": "2026-11-20 11:14:27",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 23,
+        "failed_at": "2026-11-20 11:14:29",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 24,
+        "failed_at": "2026-11-20 11:14:32",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 25,
+        "failed_at": "2026-11-20 11:14:34",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 26,
+        "failed_at": "2026-11-20 11:14:36",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 27,
+        "failed_at": "2026-11-20 11:14:38",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 28,
+        "failed_at": "2026-11-20 11:14:40",
+        "category": "Reverb connection refused"
+    },
+    {
+        "id": 29,
+        "failed_at": "2026-11-20 11:17:34",
+        "category": "Other worker failure"
+    }
+]

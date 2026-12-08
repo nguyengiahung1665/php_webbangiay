@@ -1,0 +1,132 @@
+[
+  {
+    "scenario": "last",
+    "before": {
+      "product_id": 25,
+      "variant_id": 49,
+      "stock_before": 1
+    },
+    "after": {
+      "stock": 0,
+      "orders": 1,
+      "states": [
+        "pending"
+      ],
+      "order_ids": [
+        25
+      ]
+    },
+    "responses": [
+      422,
+      201
+    ],
+    "serverPorts": [
+      8111,
+      8113
+    ],
+    "mysql": [
+      {
+        "session": 2047,
+        "state": "",
+        "command": "Sleep"
+      },
+      {
+        "session": 2049,
+        "state": "statistics",
+        "command": "Execute"
+      },
+      {
+        "session": 2050,
+        "state": "statistics",
+        "command": "Execute"
+      }
+    ]
+  },
+  {
+    "scenario": "duplicate",
+    "before": {
+      "product_id": 26,
+      "variant_id": 50,
+      "stock_before": 5
+    },
+    "after": {
+      "stock": 4,
+      "orders": 1,
+      "states": [
+        "pending"
+      ],
+      "order_ids": [
+        26
+      ]
+    },
+    "responses": [
+      422,
+      201
+    ],
+    "serverPorts": [
+      8111,
+      8113
+    ],
+    "mysql": [
+      {
+        "session": 2054,
+        "state": "",
+        "command": "Sleep"
+      },
+      {
+        "session": 2055,
+        "state": "statistics",
+        "command": "Execute"
+      },
+      {
+        "session": 2056,
+        "state": "statistics",
+        "command": "Execute"
+      }
+    ]
+  },
+  {
+    "scenario": "cancel",
+    "before": {
+      "product_id": 27,
+      "variant_id": 51,
+      "stock_before": 4,
+      "order_id": 27
+    },
+    "after": {
+      "stock": 5,
+      "orders": 1,
+      "states": [
+        "cancelled"
+      ],
+      "order_ids": [
+        27
+      ]
+    },
+    "responses": [
+      302,
+      302
+    ],
+    "serverPorts": [
+      8111,
+      8113
+    ],
+    "mysql": [
+      {
+        "session": 2060,
+        "state": "",
+        "command": "Sleep"
+      },
+      {
+        "session": 2061,
+        "state": "statistics",
+        "command": "Execute"
+      },
+      {
+        "session": 2062,
+        "state": "statistics",
+        "command": "Execute"
+      }
+    ]
+  }
+]

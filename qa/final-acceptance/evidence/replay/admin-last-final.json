@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TC_AC_002",
+    "viewport": "1440x900",
+    "steps": "Tạo qua form admin; đọc thông báo, dòng danh sách; mở landing shop và kiểm bộ lọc có phần tử mới",
+    "observed": "{\"notice\":\"✓\\nThêm danh mục thành công!\\n×\",\"adminRow\":1,\"apiListed\":true,\"shaSlug\":\"qa-category-af7e2e58\",\"landingHttp\":200,\"selected\":false,\"emptyCategoryOrBrandUnlistedInFilter\":true,\"cards\":0}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:01:22.144338+00:00"
+  },
+  {
+    "id": "TC_AC_003",
+    "viewport": "1440x900",
+    "steps": "Sửa tên và tắt trạng thái; tải lại danh sách admin và kiểm phần tử biến mất khỏi danh sách/bộ lọc công khai",
+    "observed": "{\"edited\":true,\"status\":\"Ẩn\",\"missingFromPublicApi\":true,\"missingFromFilter\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:01:22.144338+00:00"
+  },
+  {
+    "id": "TC_AB_002",
+    "viewport": "1440x900",
+    "steps": "Tạo qua form admin; đọc thông báo, dòng danh sách; mở landing shop và kiểm bộ lọc có phần tử mới",
+    "observed": "{\"notice\":\"✓\\nThêm thương hiệu thành công!\\n×\",\"adminRow\":1,\"apiListed\":true,\"shaSlug\":\"qa-brand-97ca27e9\",\"landingHttp\":200,\"selected\":false,\"emptyCategoryOrBrandUnlistedInFilter\":true,\"cards\":0}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:01:22.144338+00:00"
+  },
+  {
+    "id": "TC_AB_003",
+    "viewport": "1440x900",
+    "steps": "Sửa tên và tắt trạng thái; tải lại danh sách admin và kiểm phần tử biến mất khỏi danh sách/bộ lọc công khai",
+    "observed": "{\"edited\":true,\"status\":\"Ẩn\",\"missingFromPublicApi\":true,\"missingFromFilter\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:01:22.144338+00:00"
+  },
+  {
+    "id": "TC_AO_002",
+    "viewport": "1440x900",
+    "steps": "Đọc bốn đơn QA có bốn trạng thái; so người nhận/địa chỉ/SKU/màu/size/tổng với SQL. Mở hộp đổi và dùng nút Hủy",
+    "observed": "{\"statuses\":[{\"id\":44,\"state\":\"pending\",\"detailMatchesSql\":true},{\"id\":23,\"state\":\"processing\",\"detailMatchesSql\":true},{\"id\":41,\"state\":\"completed\",\"detailMatchesSql\":true},{\"id\":27,\"state\":\"cancelled\",\"detailMatchesSql\":true}],\"visibleModal\":true,\"closedByPointer\":true,\"keyboardAccessibilityCheckedSeparately\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T03:01:22.144338+00:00"
+  }
+]

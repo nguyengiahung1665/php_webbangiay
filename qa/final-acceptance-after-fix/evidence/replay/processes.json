@@ -1,0 +1,146 @@
+[
+  {
+    "script": "smoke",
+    "started": "2026-11-21T04:23:42.486059+00:00",
+    "finished": "2026-11-21T04:24:44.416692+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "navigation",
+    "started": "2026-11-21T04:24:44.417692+00:00",
+    "finished": "2026-11-21T04:26:44.201237+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "catalog",
+    "started": "2026-11-21T04:26:44.202238+00:00",
+    "finished": "2026-11-21T04:29:00.482645+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "catalog-followup",
+    "started": "2026-11-21T04:29:00.482645+00:00",
+    "finished": "2026-11-21T04:29:39.284361+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "catalog-matrix",
+    "started": "2026-11-21T04:29:39.284361+00:00",
+    "finished": "2026-11-21T04:31:11.662335+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "shop",
+    "started": "2026-11-21T04:31:11.663331+00:00",
+    "finished": "2026-11-21T04:32:51.675853+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "price",
+    "started": "2026-11-21T04:32:51.675853+00:00",
+    "finished": "2026-11-21T04:33:09.133709+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "cart-flows",
+    "started": "2026-11-21T04:33:09.133709+00:00",
+    "finished": "2026-11-21T04:33:48.853220+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "accounts-retry",
+    "started": "2026-11-21T04:33:48.854208+00:00",
+    "finished": "2026-11-21T04:36:08.883969+00:00",
+    "process_exit": "timeout"
+  },
+  {
+    "script": "password-flow",
+    "started": "2026-11-21T04:36:08.883969+00:00",
+    "finished": "2026-11-21T04:36:54.120357+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "admin-filter",
+    "started": "2026-11-21T04:36:54.121346+00:00",
+    "finished": "2026-11-21T04:37:18.855987+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "admin-actions",
+    "started": "2026-11-21T04:37:18.856978+00:00",
+    "finished": "2026-11-21T04:37:57.072668+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "admin-crud",
+    "started": "2026-11-21T04:37:57.072668+00:00",
+    "finished": "2026-11-21T04:39:17.411606+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "review-gallery",
+    "started": "2026-11-21T04:39:17.411606+00:00",
+    "finished": "2026-11-21T04:39:32.259408+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "dashboard-orders",
+    "started": "2026-11-21T04:39:32.259408+00:00",
+    "finished": "2026-11-21T04:40:10.986326+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "final-ui",
+    "started": "2026-11-21T04:40:10.986326+00:00",
+    "finished": "2026-11-21T04:40:53.555911+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "last-checks",
+    "started": "2026-11-21T04:40:53.556910+00:00",
+    "finished": "2026-11-21T04:41:57.973427+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "last-targeted",
+    "started": "2026-11-21T04:41:57.974425+00:00",
+    "finished": "2026-11-21T04:42:47.113599+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "admin-last-final",
+    "started": "2026-11-21T04:42:47.114598+00:00",
+    "finished": "2026-11-21T04:42:48.343270+00:00",
+    "process_exit": 1
+  },
+  {
+    "script": "supplement",
+    "started": "2026-11-21T04:42:48.343270+00:00",
+    "finished": "2026-11-21T04:43:07.601152+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "chatbot-ui",
+    "started": "2026-11-21T04:43:07.601152+00:00",
+    "finished": "2026-11-21T04:43:11.660450+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "mailto",
+    "started": "2026-11-21T04:43:11.660450+00:00",
+    "finished": "2026-11-21T04:43:14.366573+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "concurrency",
+    "started": "2026-11-21T04:43:14.367575+00:00",
+    "finished": "2026-11-21T04:43:40.215948+00:00",
+    "process_exit": 0
+  },
+  {
+    "script": "http-boundaries",
+    "started": "2026-11-21T04:43:40.216931+00:00",
+    "finished": "2026-11-21T04:43:40.287960+00:00",
+    "process_exit": 1
+  }
+]

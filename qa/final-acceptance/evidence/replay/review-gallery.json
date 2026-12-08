@@ -1,0 +1,50 @@
+[
+  {
+    "id": "TC_PDP_001 TC_PDP_004",
+    "viewport": "1440x900",
+    "steps": "Mở PDP, bấm hai ảnh gallery, chờ ảnh decode; kiểm mô tả/sản phẩm liên quan, giảm số lượng hai lần tại biên 1",
+    "observed": "page.goto: Timeout 7000ms exceeded.",
+    "assertion": "Chưa chạy",
+    "recordedAt": "2026-11-21T02:56:13.059315+00:00"
+  },
+  {
+    "id": "TC_PDP_001 TC_PDP_004",
+    "viewport": "390x844",
+    "steps": "Mở PDP, bấm hai ảnh gallery, chờ ảnh decode; kiểm mô tả/sản phẩm liên quan, giảm số lượng hai lần tại biên 1",
+    "observed": "{\"http\":200,\"gallerySources\":[\"/storage/qa-acceptance/cc587d8a/0.png\",\"/storage/qa-acceptance/cc587d8a/1.png\"],\"thumbnailCount\":3,\"quantity\":1,\"width\":390,\"image\":\"390x844-pdp-gallery.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:56:13.059315+00:00"
+  },
+  {
+    "id": "TC_PDP_001 TC_PDP_004",
+    "viewport": "320x568",
+    "steps": "Mở PDP, bấm hai ảnh gallery, chờ ảnh decode; kiểm mô tả/sản phẩm liên quan, giảm số lượng hai lần tại biên 1",
+    "observed": "{\"http\":200,\"gallerySources\":[\"/storage/qa-acceptance/cc587d8a/0.png\",\"/storage/qa-acceptance/cc587d8a/1.png\"],\"thumbnailCount\":3,\"quantity\":1,\"width\":320,\"image\":\"320x568-pdp-gallery.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:56:13.059315+00:00"
+  },
+  {
+    "id": "TC_REV_004",
+    "viewport": "1440x900",
+    "steps": "POST web có CSRF hợp lệ với rating 0, 6 và comment 501; kiểm maxlength và số bản ghi",
+    "observed": "{\"statuses\":[422,422,422],\"uiMaxLength\":\"500\",\"reviewsAfter\":0}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:56:13.059315+00:00"
+  },
+  {
+    "id": "TC_REV_002 AUDIT_REVIEW_CACHE",
+    "viewport": "1440x900",
+    "steps": "Làm nóng PDP khi 0 review; gửi review web với khách đã mua; đọc lại trình duyệt và MySQL",
+    "observed": "{\"slug\":\"qa-review-web-cc587d8a\",\"before\":0,\"postStatus\":302,\"uiCount\":1,\"dbCount\":1,\"dbRating\":4,\"commentVisible\":true,\"defect\":false,\"image\":\"web-review-state.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:56:13.059315+00:00"
+  },
+  {
+    "id": "TC_AR_001 AUDIT_REVIEW_CACHE",
+    "viewport": "1440x900",
+    "steps": "Làm nóng PDP khi 0 review; gửi review api với khách đã mua; đọc lại trình duyệt và MySQL",
+    "observed": "{\"slug\":\"qa-review-api-cc587d8a\",\"before\":0,\"postStatus\":201,\"uiCount\":1,\"dbCount\":1,\"dbRating\":4,\"commentVisible\":true,\"defect\":false,\"image\":\"api-review-state.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:56:13.059315+00:00"
+  }
+]

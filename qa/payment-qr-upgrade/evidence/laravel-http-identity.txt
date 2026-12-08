@@ -1,0 +1,1 @@
+﻿{"schema_name":"sneakershop_qa_payment_qr","port":3307,"datadir":"C:\\laragon\\www\\LTMNM_WebBanGiay-main\\qa\\mysql-data\\"}

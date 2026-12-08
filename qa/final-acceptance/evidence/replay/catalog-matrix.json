@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TC_CAT_008",
+    "viewport": "1440x900",
+    "steps": "Kiểm tập sale và featured theo fixture; kiểm sản phẩm status=0 vắng trong danh sách và PDP trả 404",
+    "observed": "{\"sale\":[\"alpha\",\"zulu\"],\"featured\":[\"beta\"],\"publicSlugs\":[\"alpha\",\"beta\",\"zulu\"],\"hiddenHttp\":404}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:40+00:00"
+  },
+  {
+    "id": "TC_CAT_009",
+    "viewport": "1440x900",
+    "steps": "Chọn đủ năm cách sắp xếp trong select, so thứ tự với dữ liệu giá/bán/ngày fixture và kiểm giữ search",
+    "observed": "{\"latest\":[\"alpha\",\"beta\",\"zulu\"],\"price_asc\":[\"zulu\",\"alpha\",\"beta\"],\"price_desc\":[\"beta\",\"alpha\",\"zulu\"],\"name_asc\":[\"alpha\",\"beta\",\"zulu\"],\"best_selling\":[\"beta\",\"alpha\",\"zulu\"]}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:40+00:00"
+  },
+  {
+    "id": "TC_ACAT_001",
+    "viewport": "1440x900",
+    "steps": "GET /api/products dùng search + size + màu; đọc links/meta; theo links.next và so slug/tập khả dụng, thử SKU ẩn riêng",
+    "observed": "{\"http\":[200,200,404],\"pageOne\":12,\"pageTwo\":12,\"variantsMatched\":24,\"perPage\":12}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:40+00:00"
+  },
+  {
+    "id": "TC_AP_010",
+    "viewport": "1440x900",
+    "steps": "Mở form sửa QA, ẩn fixture và xác minh 404; bật lại và tick Nổi bật, kiểm cả PDP lẫn kết quả lọc",
+    "observed": "{\"product\":\"qa-sort-701419f2-alpha\",\"hiddenPdp\":404,\"restoredPdp\":200,\"featuredVisible\":true}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:40+00:00"
+  },
+  {
+    "id": "TC_ACL_003",
+    "viewport": "1440x900",
+    "steps": "Bấm sáu liên kết sidebar và kiểm active cùng trang đích, bấm Về cửa hàng",
+    "observed": "{\"paths\":[\"/admin\",\"/admin/san-pham\",\"/admin/danh-muc\",\"/admin/thuong-hieu\",\"/admin/don-hang\",\"/admin/nguoi-dung\"],\"active\":6,\"storefront\":\"/\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T02:40:40+00:00"
+  }
+]

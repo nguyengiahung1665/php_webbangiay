@@ -1,0 +1,58 @@
+[
+  {
+    "id": "TC_DASH_002",
+    "viewport": "1440x900",
+    "steps": "So bốn KPI và dataset canvas 7 ngày với truy vấn QA MySQL cùng lúc",
+    "observed": "Expected values to be strictly deep-equal:",
+    "assertion": "Chưa chạy",
+    "recordedAt": "2026-11-21T04:43:07.601152+00:00"
+  },
+  {
+    "id": "TC_DASH_003",
+    "viewport": "1440x900",
+    "steps": "Đếm và đối chiếu 5 mã đơn gần đây; bấm Xem và kiểm đúng mã tiêu đề",
+    "observed": "{\"codes\":[\"QAF-NEW-c8a934ca575ec3\",\"QAF-NEW-76c9dd594a7c49\",\"QAF-NEW-c144a57f4a5965\",\"QAF-NEW-6313b7b2201749\",\"QAF-NEW-6dd539eebd04f5\"],\"target\":\"/admin/don-hang/232\",\"expected\":[\"QAF-NEW-c8a934ca575ec3\",\"QAF-NEW-76c9dd594a7c49\",\"QAF-NEW-c144a57f4a5965\",\"QAF-NEW-6313b7b2201749\",\"QAF-NEW-6dd539eebd04f5\"]}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:43:07.601152+00:00"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_MODAL_A11Y",
+    "viewport": "1440x900",
+    "steps": "Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy",
+    "observed": "{\"choices\":[\"processing\",\"cancelled\"],\"visibleBeforeEscape\":true,\"ariaHidden\":null,\"accessibleDialogCount\":1,\"stillOpenAfterEscape\":false,\"closedByClick\":true,\"defect\":false,\"image\":\"1440x900-order-modal-a11y.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:43:07.601152+00:00"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_MODAL_A11Y",
+    "viewport": "390x844",
+    "steps": "Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy",
+    "observed": "{\"choices\":[\"processing\",\"cancelled\"],\"visibleBeforeEscape\":true,\"ariaHidden\":null,\"accessibleDialogCount\":1,\"stillOpenAfterEscape\":false,\"closedByClick\":true,\"defect\":false,\"image\":\"390x844-order-modal-a11y.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:43:07.601152+00:00"
+  },
+  {
+    "id": "TC_AO_002 AUDIT_ORDER_MODAL_A11Y",
+    "viewport": "320x568",
+    "steps": "Mở đơn pending, đối chiếu dòng và hai lựa chọn được phép; thử Escape, đọc aria-hidden và nút Hủy",
+    "observed": "{\"choices\":[\"processing\",\"cancelled\"],\"visibleBeforeEscape\":true,\"ariaHidden\":null,\"accessibleDialogCount\":1,\"stillOpenAfterEscape\":false,\"closedByClick\":true,\"defect\":false,\"image\":\"320x568-order-modal-a11y.png\"}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:43:07.601152+00:00"
+  },
+  {
+    "id": "TC_CHK_002",
+    "viewport": "390x844",
+    "steps": "Tạo cart A bằng SKU QA, mở checkout, chọn tỉnh/phường rồi đổi tỉnh và quan sát phường được làm rỗng",
+    "observed": "{\"initialProvince\":\"01\",\"changedTo\":\"04\",\"wardAfter\":\"\",\"oldOptions\":126,\"newOptions\":56,\"commonWardIds\":0}",
+    "assertion": "Đạt",
+    "recordedAt": "2026-11-21T04:43:07.601152+00:00"
+  },
+  {
+    "id": "TC_AORD_001",
+    "viewport": "",
+    "steps": "Đối chiếu danh sách API đơn của A đúng order QA tạo qua API và kiểm server/API còn lưu snapshot",
+    "observed": "ENOENT: no such file or directory, open 'C:\\Users\\ADMIN\\AppData\\Local\\Temp\\sneakershop-final-acceptance-qa\\after-fix\\execution\\replay\\evidence\\realtime-qa-bundle.json'",
+    "assertion": "Chưa chạy",
+    "recordedAt": "2026-11-21T04:43:07.601152+00:00"
+  }
+]

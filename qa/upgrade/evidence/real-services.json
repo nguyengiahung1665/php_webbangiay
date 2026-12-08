@@ -1,0 +1,38 @@
+[
+  {
+    "id": "UP-RT-01",
+    "role": "Admin / Customer A",
+    "status": "Đạt",
+    "actual": "Reverb truyền sự kiện đặt đơn đến admin và trạng thái đã giao tới chủ đơn. Mailpit có thư đặt đơn và thư trạng thái."
+  },
+  {
+    "id": "FA-092",
+    "status": "Đạt",
+    "role": "QA",
+    "actual": "Bốn KPI, biểu đồ và bảng đọc được, không đè nhau ở 1440 px và 390 px."
+  },
+  {
+    "id": "FA-215",
+    "status": "Đạt",
+    "role": "QA",
+    "actual": "A có quyền kênh đơn của mình, B nhận 403, admin có kênh riêng, guest và A sau logout nhận 401."
+  },
+  {
+    "id": "FA-271",
+    "status": "Đạt",
+    "role": "QA",
+    "actual": "Thư lấy từ Mailpit, nội dung và bố cục đọc được ở cả năm viewport."
+  },
+  {
+    "id": "FA-272",
+    "status": "Đạt",
+    "role": "QA",
+    "actual": "Thư lấy từ Mailpit, nội dung và bố cục đọc được ở cả năm viewport."
+  },
+  {
+    "id": "FA-273",
+    "status": "Đạt",
+    "role": "QA",
+    "actual": "Thư lấy từ Mailpit, nội dung và bố cục đọc được ở cả năm viewport."
+  }
+]

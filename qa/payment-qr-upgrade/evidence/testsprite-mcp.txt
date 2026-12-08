@@ -1,0 +1,3 @@
+﻿MCP account check authenticated successfully.
+MCP terminal runner metadata: UnauthorizedAccessException
+The terminal runner was not launched because its package was inaccessible. No tunnel or TestSprite Run ID.

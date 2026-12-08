@@ -1,0 +1,7 @@
+{
+    "last_stock": 0,
+    "retry_stock": 2,
+    "last_order_items": 1,
+    "retry_orders": 1,
+    "retry_payment_rows": 1
+}
